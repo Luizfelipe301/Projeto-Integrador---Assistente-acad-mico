@@ -5,3 +5,4 @@
 # ================================================================================
 
 445|Eduardo Ambrósio Silva|eduardoambrosio@gmail.com|092.710.111-47|Inteligência Artificial|7ad29e3be0237337229bef14e8b44f9206c9c5343d88b8cd599b8980bc8d532e|2025-11-03 21:00:06
+251|Frederico Melo|fredericomelo007@gmail.com|700.111.222-50|Engenharia de Software|c02a5dcb43a9efddfa9d2c53b32def10208f8f782e3b91a7cdaf3107701e5468|2025-11-06 19:14:29

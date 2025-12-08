@@ -66,3 +66,22 @@ Fundamentos matemáticos para computação|1|8.5|Aprovado
 Fundamentos de computação e infraestrutura|2|9.5|Cursando
 Fundamentos de engenharia de dados|2|8.0|Cursando
 [FIM]
+[RA:251]
+NOME: Frederico Melo
+CURSO: Engenharia de Software
+GRUPO: Não atribuído
+
+NOTAS:
+Ciclo 1|AFE - Avaliação Final de entrega|0.00
+Ciclo 1|VRAU - Verificação Regular|0.00
+Ciclo 1|PI - Projeto Integrador|0.00
+Ciclo 1|Avaliação 360°|0.00
+
+HISTORICO:
+Cidadania ética e espiritualidade|1|0.0|Cursando
+Introdução a engenharia de soluções|1|0.0|Cursando
+Fundamentos matemáticos para computação|1|0.0|Cursando
+Fundamentos de computação e infraestrutura|1|0.0|Cursando
+Fundamentos de engenharia de dados|1|0.0|Cursando
+[FIM]
+

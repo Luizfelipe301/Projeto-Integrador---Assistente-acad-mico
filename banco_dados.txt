@@ -11,7 +11,7 @@ SEXTA-FEIRA; Fundamento de engenharia de dados; 19:00; 22:40
 EAD; Introdução a língua portuguesa;
 --------------------------------------------------------------------------------
 
-# LISTA DE COMPONENTES INTEGRADO 
+# LISTA DE COMPONENTES INTEGRADO
 # As matérias listadas abaixo podem ser usadas para outros requisitos (Ex: Histórico de Notas)
 
 COMPONENTE: Cidadania ética e espiritualidade
@@ -56,47 +56,11 @@ ALUNO: Enzo Lopes Garcia
 ALUNO: João Pedro da Silva Reis
 ALUNO: Mateus Ribeiro Basilio Dos Santos
 ALUNO: Luiz Felipe Mendes Oliveira
-ALUNO: 
-ALUNO: 
-
---------------------------------------------------------------------------------
-# RELAÇÃO DE ALUNOS GRUPO 2
-# A turma está divida em 4 grupos
-
-ALUNO: Youssef Tahan Cury Porto
-ALUNO: João Pedro Propercio de Carvalho
-ALUNO: João Gabriel Neres Araújo da Hora
-ALUNO: João Victor Domingues Paulo
-ALUNO: João Vitor de Freitas Lobo
-ALUNO: Nicolas Barcellos dos Reis
-ALUNO: Tales Ferreira Soares Barbosa Neves 
+ALUNO:
+ALUNO:
 
 --------------------------------------------------------------------------------
 
-# RELAÇÃO DE ALUNOS GRUPO 3
-# A turma está divida em 4 grupos
-
-ALUNO: Emily Silva Rodrigues 
-ALUNO: Francielle Gonçalves 
-ALUNO: Jordan Vidal Fernandes de Carvalho
-ALUNO: Rafael Ferreira de Oliveira
-ALUNO: João Pedro Carlos Indalecio dos Santos 
-ALUNO: Lavínia Carvalhaes Ferreira  
-ALUNO: Samuell Faleiro de Sá
-
---------------------------------------------------------------------------------
-
-# RELAÇÃO DE ALUNOS GRUPO 4
-# A turma está divida em 4 grupos
-
-ALUNO: Matheus Felipe da Silva Ferreira 
-ALUNO: Isadora Marques Gonçalves 
-ALUNO: João Pedro 
-ALUNO: Paula Tomazzelli Falcão
-ALUNO: Iram Luiz Soares Filho 
-ALUNO: Felippe Almeida Rodrigues 
-ALUNO: Raidson Costa Ferreira 
-ALUNO: Guilherme Henrique Carvalhal de Oliveira 
 
 --------------------------------------------------------------------------------
 
@@ -178,19 +142,19 @@ Ciclo 1; Avaliação 360°; 9,30;
 
 # LEGENDA E INFORMAÇÕES ADICIONAIS
 # Situações:
-# Aprovado: Nota final igual ou superior a 6.0 
+# Aprovado: Nota final igual ou superior a 6.0
 # Reprovado: Nota final inferior a 6.0
 # Cursando: Matéria em andamento (notas parciais, sem nota final)
 # Pendente: Aguardando lançamento de nota ou situação de dependência
 
 -------------------------------------------------------------------------------
 
->CONTEÚDO DE CADA COMPONENTE INTEGRADO 
+>CONTEÚDO DE CADA COMPONENTE INTEGRADO
 >ESTES CONTEÚDO É APLICADO EM SALA DE AULA
 
 #COMPONENTE: Cidadania ética e espiritualidade
 
---- 
+---
 
 ##CICLO: 01
 
@@ -202,6 +166,19 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://youtu.be/PmMk2ZNiJqY?si=9WpjrhA5ru7ih4bI
  **DESCRIÇÃO:**Sabia que um dia eu vou crescer e tudo vai ficar diferente porque por mais que a gente não perceba e ás vezes se recusa acreditar o tempo voa e com ele mais que a minha imagem o risco é deixar de lado minhas idéias meus sonhos minhas vontades minha essência . Esquecer quem eu sou. E você nem perceber. Você já pensou nisso? O problema é que a vida passa diante dos nossos olhos e a gente nem percebe e depois tarde de mais vai querer saber o que fez. Bom, sem ter tempo de recuperar. Enquanto da tempo faça a sua vida valer a pena, ANTES QUE SEJA TARDE DE MAIS
 
+ **CONTEÚDO EXTRA - SEMANA 01**
+ **TIPO:** Texto
+ **TEMA:** Faça sua vida valer a pena, antes que seja tarde.
+ **CONTEÚDO:**A vida é um presente que passa diante dos nossos olhos sem que a gente perceba. O vídeo “Faça sua vida valer a pena, antes que seja tarde” traz uma importante reflexão sobre o valor do tempo e sobre a necessidade de viver de forma consciente, aproveitando cada momento.
+
+Muitas vezes, estamos tão presos à rotina, às obrigações e aos medos que deixamos nossos sonhos e vontades de lado. Sem perceber, nos afastamos de quem realmente somos e daquilo que um dia acreditamos. O tempo, silenciosamente, continua passando — e quando nos damos conta, pode ser tarde demais para voltar atrás.
+
+A mensagem do vídeo nos convida a despertar agora. A entender que o futuro é construído com as escolhas que fazemos hoje. Que não devemos esperar o “momento certo” para começar algo importante, pois o momento certo é o presente. É preciso valorizar as pessoas, correr atrás dos sonhos, cuidar da própria essência e não deixar que a correria da vida nos roube o que temos de mais precioso: a oportunidade de viver intensamente.
+
+Portanto, antes que o tempo leve nossas chances, que possamos agir, amar, aprender e crescer. Que possamos fazer a nossa vida valer a pena — antes que seja tarde demais.
+
+
+
  ###SEMANA 02
  **CONTEÚDO:** INTELIGÊNCIA ESPIRITUAL
 
@@ -209,6 +186,15 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/XT9XYRz2WvY?si=XX2LrAol2wFx7oK3
  **DESCRIÇÃO:** TER INTELIGÊNCIA ESPIRITUAL AO MEIO DAS TEMPESTADES DA VIDA, ALEGRIA E PERDAS
+
+ **CONTEÚDO EXTRA - SEMANA 02 **
+ **TIPO:** Texto
+ **TEMA:** INTELIGÊNCIA ESPIRITUAL
+ **CONTEÚDO:** A Inteligência Espiritual é a capacidade de compreender o sentido mais profundo da vida e agir de acordo com valores e princípios que transcendem o material. Ela envolve autoconhecimento, propósito e conexão com algo maior — seja fé, espiritualidade ou missão pessoal. Diferente das outras formas de inteligência, a espiritual nos ajuda a lidar com o sofrimento, encontrar equilíbrio em meio às dificuldades e manter uma visão positiva mesmo diante dos desafios.
+
+Para desenvolver e aplicar a Inteligência Espiritual no dia a dia, é importante cultivar momentos de reflexão, meditação ou oração, e buscar coerência entre o que se acredita e o que se pratica. Essa inteligência nos orienta a agir com empatia, compaixão e sabedoria, fortalecendo nossa paz interior e nossos relacionamentos.
+
+
 
 ###SEMANA 03
  **CONTEÚDO:** COSMOVISÃO, O QUE É?
@@ -218,6 +204,14 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://youtu.be/eBH-U5JDwrY?si=zyRuWCixX7VIkAJT
  **DESCRIÇÃO:** Estudos sobre cosmovisão estão em alta nos dias de hoje e têm se tornado muito popular no meio teológico. Mas o que é cosmovisão? De onde veio o conceito?
 
+ **CONTEÚDO EXTRA - SEMANA 03**
+ **TIPO:** Texto
+ **TEMA:**  COSMOVISÃO, O QUE É?
+ **CONTEÚDO:** Cosmovisão é o modo como cada pessoa enxerga e interpreta o mundo ao seu redor. É o conjunto de crenças, valores e princípios que formam nossa visão da realidade — influenciando como pensamos, sentimos e agimos. Nossa cosmovisão é moldada por fatores como família, cultura, experiências de vida e fé, e serve como uma “lente” pela qual enxergamos tudo: as pessoas, a sociedade, o bem e o mal, o propósito da vida e até mesmo o que consideramos verdade.
+
+Compreender a própria cosmovisão é essencial, pois ela determina nossas decisões e comportamentos. Quando temos consciência dela, podemos ajustá-la, alinhando nossas crenças aos valores que desejamos viver. Desenvolver uma cosmovisão sólida e coerente ajuda a dar sentido à existência e orienta nossas escolhas com mais clareza e propósito.
+
+
 ###SEMANA 04
  **CONTEÚDO:**
 
@@ -225,6 +219,18 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1IGlyEQI80drhDEisTrWlwsQ1P6H3HgFn/view?usp=drive_link
  **DESCRIÇÃO:** SUMARIO DE COSMOVISAO
+
+ **CONTEÚDO EXTRA - SEMANA 04 **
+ **TIPO:** Texto
+ **TEMA:** sumario de cosmovisao
+ **CONTEÚDO:** A cosmovisão é o conjunto de ideias, valores e crenças que formam a maneira como uma pessoa interpreta a realidade. Ela funciona como uma lente por meio da qual enxergamos o mundo, influenciando nossas decisões, comportamentos e relacionamentos.
+
+Cada indivíduo desenvolve sua cosmovisão a partir de fatores como educação, cultura, experiências pessoais e fé. Por isso, diferentes pessoas podem ver a mesma situação de formas distintas.
+
+Compreender a própria cosmovisão é essencial para viver de forma coerente e consciente. Quando entendemos por que pensamos e agimos de determinada maneira, conseguimos alinhar nossos princípios com nossos objetivos e nos tornamos mais firmes diante das incertezas da vida.
+
+Em suma, a cosmovisão define quem somos, o que acreditamos e como interagimos com o mundo.
+
 
 ---
 
@@ -237,6 +243,16 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/BKVhhtnHRqs?si=uIwUW74DJ7wv-QWe
  **DESCRIÇÃO:** A primeira lição visa a apresentar o conceito de cosmovisão à luz do enigma da vida, tal como sugeriu Wilhelm Dilthey, em “Teoria da cosmovisão” (1911)
+
+ **CONTEÚDO EXTRA - SEMANA 05 **
+ **TIPO:** Texto
+ **TEMA:** cosmovisão
+ **CONTEÚDO:** Cosmovisão é o conjunto de crenças, valores e percepções que cada pessoa possui sobre a realidade, a vida, o ser humano e o mundo. É a maneira como interpretamos tudo o que existe e atribuímos significado às nossas experiências.
+
+Em outras palavras, a cosmovisão funciona como uma lente através da qual enxergamos a vida — ela orienta nossas escolhas, atitudes, prioridades e até o modo como compreendemos temas como moralidade, propósito e espiritualidade.
+
+Cada indivíduo ou grupo social constrói sua cosmovisão a partir de fatores como educação, cultura, religião, ambiente familiar e vivências pessoais. Por isso, entender qual é a sua própria cosmovisão é um passo fundamental para agir de forma consciente e coerente com seus princípios.
+
 
 ###SEMANA 08
  **CONTEÚDO:** COSMOVISÃO
@@ -251,6 +267,16 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://youtu.be/K8jSXfP7bhU?si=gxmeVTVJfMyWH0xF
  **DESCRIÇÃO:** KARNAL: VOLUNTARIADO É UMA CHANCE MUITO GRANDE  NA VIDA
 
+ **CONTEÚDO EXTRA - SEMANA 08**
+ **TIPO:** Texto
+ **TEMA:** cosmovisão
+ **CONTEÚDO:** O livro O Universo ao Lado apresenta a ideia de que cada pessoa vive dentro de um “universo particular”, construído por sua cosmovisão — o modo como enxerga a realidade, interpreta a existência e compreende o sentido da vida. Entender a cosmovisão é perceber que todos possuem formas diferentes de ver o mundo, e que essas visões moldam nossas escolhas, atitudes e relacionamentos.
+
+Quando conectamos esse conceito ao voluntariado, percebemos que ajudar o próximo é mais do que uma ação isolada: é o reflexo de uma cosmovisão pautada em empatia, amor e propósito. Ser voluntário é abrir espaço dentro do próprio “universo” para enxergar o outro e fazer parte da transformação de realidades.
+
+O voluntariado é uma oportunidade única de crescimento pessoal e espiritual. Ele amplia nossa percepção sobre o mundo, ensina a valorizar o que temos e nos faz compreender que pequenas ações podem gerar grandes impactos. Servir de forma voluntária é viver uma cosmovisão que acredita na solidariedade como força capaz de mudar vidas — inclusive a nossa.
+
+
 ---
 
 ##CICLO: 03
@@ -261,6 +287,16 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://youtu.be/HnDbpr1A01o?si=jWd-SzXDS2wOY1Z4
  **DESCRIÇÃO:** COMO DESCOBRIR O SEU PROPOSITO DE VIDA COM FLÁVIO AUGUSTO
 
+ **CONTEÚDO EXTRA - SEMANA 09 **
+ **TIPO:** Texto
+ **TEMA:** PROPÓSITO DE VIDA
+ **CONTEÚDO:** O propósito de vida é a razão pela qual existimos — o motivo que dá sentido às nossas ações, escolhas e sonhos. Ele vai além de metas ou desejos momentâneos; é aquilo que conecta o que somos com o que fazemos e com o impacto que deixamos no mundo. Ter um propósito é compreender que cada pessoa possui dons e talentos únicos, capazes de contribuir para algo maior do que si mesma.
+
+Descobrir o propósito exige autoconhecimento, reflexão e paciência. Não é algo que se encontra de um dia para o outro, mas que se constrói ao longo do tempo, à medida que aprendemos com as experiências e amadurecemos emocional e espiritualmente.
+
+Para viver o propósito na prática, é importante alinhar suas atitudes diárias com seus valores e paixões. Perguntas como “O que me faz sentir realizado?” ou “De que forma posso servir aos outros com o que sei?” ajudam a encontrar direção. Quando vivemos com propósito, nossas ações ganham significado, e mesmo os desafios se tornam parte de um caminho maior e mais consciente
+
+
 ###SEMANA 10
  **CONTEÚDO:** VOCAÇÃO PROFISSIONAL
 
@@ -269,6 +305,15 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:**https://youtu.be/e09QrMZB7gU?si=Owx8n3yK3anqr9Ly
  **DESCRIÇÃO:** COMO DESCOBRIR SUA VOCAÇÃO PROFISSIONAL
 
+  **CONTEÚDO EXTRA - SEMANA 10 **
+ **TIPO:** Texto
+ **TEMA:** VOCAÇÃO PROFISSIONAL
+ **CONTEÚDO:** A vocação profissional é o chamado interior que direciona cada pessoa para uma atividade ou área na qual ela possa expressar seus talentos, habilidades e valores de forma significativa. Mais do que escolher uma profissão, trata-se de descobrir para o que se nasceu para fazer — algo que une satisfação pessoal e contribuição para o mundo.
+
+Identificar a vocação exige autoconhecimento e reflexão. É necessário observar o que desperta entusiasmo, onde estão suas maiores competências e quais atividades fazem você se sentir útil e realizado. Muitas vezes, a vocação está relacionada a algo que você faria mesmo sem recompensa imediata, simplesmente porque lhe traz sentido e propósito.
+
+Na prática, seguir a vocação profissional é alinhar trabalho e propósito de vida. Quando isso acontece, o esforço diário se transforma em realização, e o sucesso deixa de ser apenas material — passa a ser também emocional e espiritual. Buscar sua vocação é, portanto, um passo essencial para viver de maneira autêntica, plena e coerente com quem você realmente é.
+
 ###SEMANA 11
  **CONTEÚDO:** GERAÇÕES X,Y(MILLENIALS)
 
@@ -276,6 +321,17 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/HkJFwUVzyfg?si=EL9SLzZjV7auzpez
  **DESCRIÇÃO:** DIFERNÇAS ENTRE A GERAÇÕES DA HUMANIDADE
+
+  **CONTEÚDO EXTRA - SEMANA 11 **
+ **TIPO:** Texto
+ **TEMA:**  GERAÇÕES X,Y(MILLENIALS)
+ **CONTEÚDO:** As gerações da humanidade representam grupos de pessoas que nasceram em diferentes períodos históricos e foram moldadas por contextos sociais, culturais e tecnológicos distintos. Cada geração desenvolve suas próprias formas de pensar, se comunicar e enxergar o mundo, de acordo com as experiências e influências de sua época.
+
+Por exemplo, a Geração Baby Boomer (nascidos entre 1946 e 1964) cresceu em um período de reconstrução e valorização do trabalho; a Geração X (1965–1980) viveu o surgimento da tecnologia e da globalização; a Geração Y ou Millennials (1981–1996) cresceu com a internet e valoriza propósito e flexibilidade; a Geração Z (1997–2012) nasceu em um mundo totalmente digital e busca autenticidade e inovação; e a Geração Alpha (a partir de 2013) está crescendo em meio à inteligência artificial e à hiperconectividade.
+
+Compreender essas diferenças é fundamental para promover respeito, empatia e diálogo entre as gerações. Cada grupo possui qualidades e desafios próprios, e aprender a valorizar essa diversidade ajuda a construir ambientes mais colaborativos, tanto na vida pessoal quanto profissional.
+
+Na prática, reconhecer o ponto de vista das outras gerações amplia nossa cosmovisão, favorece o aprendizado mútuo e fortalece a convivência humana. Afinal, o progresso surge quando diferentes perspectivas se unem em busca de um mesmo propósito.
 
 ----------------------------------------------------------------
 
@@ -290,7 +346,7 @@ Ciclo 1; Avaliação 360°; 9,30;
  **CONTEÚDO:** INTELIGÊNCIA ARTIFICIAL NO TRABALHO
 
  **MATERIAL 1**
- **TIPO:** VIDEO 
+ **TIPO:** VIDEO
  **LINK:** https://youtu.be/nC7_jjPZ3ys?si=iu2UocBe8z0MWF0F
  **DESCRIÇÃO:** Você precisa mapear processos, mas quer fugir do caminho mais demorado e burocrático?
 
@@ -298,6 +354,15 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDE
  **LINK:** https://drive.google.com/file/d/1peR1Xrwn2ggUVQ2lzvc1GY8J_qTDZDU9/view?usp=drive_link
  **DESCRIÇÃO:** Ciclo de Vida de Soluções em Inteligência Artificial
+
+  **CONTEÚDO EXTRA - SEMANA  01**
+ **TIPO:** Texto
+ **TEMA:** INTELIGÊNCIA ARTIFICIAL NO TRABALHO
+ **CONTEÚDO:** A Inteligência Artificial (IA) tem transformado o mundo do trabalho ao automatizar tarefas, otimizar processos e ampliar as capacidades humanas. Ela permite que empresas e profissionais alcancem resultados mais rápidos e precisos, utilizando tecnologias como aprendizado de máquina, análise de dados e assistentes virtuais. Em vez de substituir o ser humano, a IA se torna uma aliada poderosa, ajudando a tomar decisões mais informadas e a direcionar o foco para atividades criativas, estratégicas e humanas.
+
+No ambiente profissional, compreender e aprender a usar a Inteligência Artificial é essencial. Ferramentas de IA podem apoiar na organização de informações, na comunicação com clientes, no gerenciamento de tempo e até na criação de novos produtos e soluções. Contudo, o uso consciente dessa tecnologia requer ética, responsabilidade e discernimento, lembrando que a inteligência emocional e o senso de propósito continuam sendo diferenciais humanos que nenhuma máquina pode substituir.
+
+Adotar a IA no trabalho é abrir-se para um novo modo de pensar: mais colaborativo entre pessoas e tecnologia. O futuro do trabalho será construído por quem souber equilibrar competência técnica e sabedoria humana, unindo inovação à essência do que nos torna verdadeiramente humanos.
 
 
 ###SEMANA 02
@@ -317,6 +382,15 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1l_kDaMan8O6nva22UqIFJuOoxOYlWWSq/view?usp=drive_link
  **DESCRIÇÃO:** Design Thinking e Mapas de Empatia: Uma Abordagem Centrada no Usuário
+
+ **CONTEÚDO EXTRA - SEMANA 02**
+ **TIPO:** Texto
+ **TEMA:** Aplicação de Design Thinking e Mapas de Empatia
+ **CONTEÚDO:** O Design Thinking é uma metodologia voltada para a solução criativa de problemas, com foco nas necessidades reais das pessoas. Ele estimula a empatia, a experimentação e a colaboração em equipe, permitindo desenvolver ideias inovadoras de forma prática e eficiente. A metodologia costuma ser aplicada em etapas: compreender o problema, definir desafios, gerar ideias, prototipar soluções e testá-las, ajustando o que for necessário.
+
+Dentro desse processo, o Mapa de Empatia é uma ferramenta essencial. Ele ajuda a entender profundamente o público-alvo, identificando o que a pessoa pensa, sente, fala e faz, além de suas dores e necessidades. Essa compreensão permite criar soluções mais humanas, relevantes e eficazes.
+
+Na prática, o Design Thinking e o Mapa de Empatia podem ser usados em empresas, projetos sociais, educação ou qualquer situação que exija inovação e entendimento das pessoas envolvidas. Aplicar essas ferramentas é colocar o ser humano no centro das decisões — transformando ideias em soluções que realmente fazem sentido e geram impacto positivo.
 
 ###SEMANA 03
  **CONTEÚDO:** Requisitos e Histórias de Usuário
@@ -341,6 +415,21 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1PiM4QTAOCURNSsLlqV49v7qGi1hOTlEY/view?usp=drive_link
  **DESCRIÇÃO:** Requisitos e Histórias de Usuário
 
+  **CONTEÚDO EXTRA - SEMANA 03**
+ **TIPO:** Texto
+ **TEMA:** Requisitos e Histórias de Usuário
+ **CONTEÚDO:** Os requisitos e as histórias de usuário são elementos essenciais no desenvolvimento de projetos, especialmente em metodologias ágeis. Eles garantem que a solução final atenda às necessidades reais das pessoas e aos objetivos do projeto.
+
+Os requisitos descrevem o que um sistema, produto ou serviço precisa fazer para funcionar corretamente. Eles podem ser funcionais (ações que o sistema executa, como “o usuário deve conseguir fazer login”) ou não funcionais (características como desempenho, segurança e usabilidade). Definir bem os requisitos ajuda a alinhar as expectativas da equipe e do cliente.
+
+Já as histórias de usuário são uma forma simples e humanizada de representar essas necessidades. Elas descrevem, do ponto de vista do usuário, o que ele deseja e por quê. Seguem geralmente o formato:
+
+“Como [tipo de usuário], quero [ação desejada] para [benefício esperado].”
+
+Essa estrutura incentiva o pensamento centrado no usuário e facilita a comunicação entre as partes envolvidas.
+
+Na prática, combinar requisitos e histórias de usuário permite criar soluções mais completas, coerentes e orientadas à experiência real das pessoas. É uma forma de garantir que a tecnologia sirva ao ser humano — e não o contrário.
+
 ###SEMANA 04
  **CONTEÚDO:** METODOLOGIAS ÁGEIS
 
@@ -358,11 +447,28 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1vC05OY8WCg88zazhnolFc5FWE67_gvbE/view?usp=drive_link
  **DESCRIÇÃO:** O QUE PRIORIZAR NO BACKLOG
- 
+
  **MATERIAL 4**
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1SOFWZn5Nnhi-_IuuCU1Lt_XVaWJZPhEq/view?usp=sharing
  **DESCRIÇÃO:** ESTRUTURA ANALITICA DE UM PROJETO
+
+ **CONTEÚDO EXTRA - SEMANA 04**
+ **TIPO:** Texto
+ **TEMA:** METODOLOGIAS ÁGEIS
+ **CONTEÚDO:** As Metodologias Ágeis são formas de gerenciar projetos que priorizam colaboração, flexibilidade e entregas contínuas de valor. Elas surgiram como uma resposta aos métodos tradicionais, que eram mais rígidos e demorados, trazendo uma nova visão: em vez de planejar tudo antecipadamente, as equipes passam a trabalhar em ciclos curtos, adaptando-se rapidamente às mudanças e feedbacks.
+
+Entre as principais metodologias ágeis estão o Scrum, o Kanban e o Lean.
+
+Scrum: organiza o trabalho em períodos chamados sprints, com metas claras e revisões constantes.
+
+Kanban: usa quadros visuais para acompanhar o fluxo de tarefas, tornando o processo mais transparente.
+
+Lean: busca eliminar desperdícios e aumentar a eficiência, focando no que realmente gera valor.
+
+Na prática, aplicar metodologias ágeis significa incentivar a comunicação aberta, o aprendizado contínuo e a entrega de resultados de forma progressiva. Isso permite que os projetos evoluam conforme as necessidades reais do cliente e da equipe, mantendo a qualidade e reduzindo retrabalhos.
+
+Mais do que um conjunto de ferramentas, o pensamento ágil é uma mudança de mentalidade — coloca as pessoas e a colaboração no centro do processo, tornando o trabalho mais humano, dinâmico e eficiente.
 
 ---
 
@@ -375,7 +481,22 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDE
  **LINK:** https://drive.google.com/file/d/1xAnHJTA39DLdmIyGqUy_hmw31GhJLo9y/view?usp=drive_link
  **DESCRIÇÃO:** PROTÓTIPOS VISUAIS-DE-BAIXA-FIDELIDADE
- 
+
+ **CONTEÚDO EXTRA - SEMANA 05 **
+ **TIPO:** Texto
+ **TEMA:** PROTÓTIPOS
+ **CONTEÚDO:** Os protótipos são versões iniciais de um produto, serviço ou sistema criadas para testar ideias antes da implementação final. Eles permitem visualizar e validar conceitos, identificar falhas e melhorar soluções de forma prática e econômica. No processo de design e inovação, os protótipos são fundamentais para transformar ideias abstratas em algo tangível.
+
+Existem dois tipos principais:
+
+Protótipos de baixa fidelidade: são representações simples e rápidas, feitas geralmente em papel, quadros ou ferramentas básicas. Servem para testar a estrutura, o fluxo e a usabilidade geral da ideia, sem se preocupar com detalhes visuais. Por exemplo, rascunhos de telas, fluxos de navegação ou modelos feitos com materiais simples.
+
+Protótipos de alta fidelidade: são versões mais próximas do produto final, com detalhes de design, cores, textos e interatividade real. Eles ajudam a testar a aparência, a funcionalidade e a experiência do usuário de forma mais realista, sendo ideais para apresentações e testes avançados.
+
+Na prática, o ideal é começar com protótipos de baixa fidelidade para explorar ideias e, conforme o projeto evolui, passar para os de alta fidelidade. Essa progressão economiza tempo e recursos, além de garantir que o resultado final seja realmente útil e alinhado às necessidades do usuário.
+
+Prototipar é, acima de tudo, aprender fazendo — uma etapa essencial para transformar boas ideias em soluções reais e eficazes.
+
 
 ###SEMANA 06
  **CONTEÚDO:**
@@ -395,8 +516,25 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/15dl8Hrph2nH7prdriL05yy9l9vJtis95/view?usp=drive_link
  **DESCRIÇÃO:** DEFINIÇÃO DO MVP E PRIMEIRA LOGICA EM PYTHON
 
+  **CONTEÚDO EXTRA - SEMANA **
+ **TIPO:** Texto
+ **TEMA:** python
+ **CONTEÚDO:** O PyCharm é um ambiente de desenvolvimento integrado (IDE) usado para programar em Python de forma prática e organizada. Ele oferece ferramentas automáticas de correção, execução de código, gerenciamento de bibliotecas e interface intuitiva para facilitar o aprendizado e a produtividade.
+
+Passos principais:
+
+Instalar o PyCharm: baixe a versão Community (gratuita) no site da JetBrains e siga as instruções de instalação.
+
+Configurar o ambiente: ao abrir o PyCharm, crie um novo projeto e selecione a versão do Python instalada no computador. Isso garante que o código será executado corretamente.
+
+Criar o MVP: o MVP (Produto Mínimo Viável) é uma versão simples de um projeto, criada para testar se uma ideia funciona na prática. Pode ser um pequeno programa, como uma calculadora, um menu interativo ou um sistema de cadastro básico.
+
+Primeiras lógicas em Python: aprenda e aplique conceitos fundamentais, como variáveis, tipos de dados, estruturas condicionais (if, else), loops (for, while) e funções. Essas são as bases para qualquer projeto futuro em programação.
+
+O objetivo desta etapa é compreender a estrutura de desenvolvimento, aprender a configurar o ambiente corretamente e começar a pensar logicamente em código. A prática constante e a experimentação são essenciais para evoluir — afinal, programar é transformar ideias em soluções reais, um passo de cada vez.
+
 ###SEMANA 07
- **CONTEÚDO:**
+ **CONTEÚDO:** Git, GitHub e Pycharm
 
  **MATERIAL 1**
  **TIPO:** VIDEO
@@ -418,8 +556,43 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/19IhAsG2zopAMDN2RdcqM2NHdDsFjVxgc/view?usp=sharing
  **DESCRIÇÃO:** Estruturação de Software e Modularidade
 
-###SEMANA 
- **CONTEÚDO:**
+ **CONTEÚDO EXTRA - SEMANA 07**
+ **TIPO:** Texto
+ **TEMA:**git, github, pycharm
+ **CONTEÚDO:** Nesta semana, o foco é aprender a criar, versionar e organizar projetos de software utilizando Git, GitHub e o PyCharm, além de compreender os princípios de estruturação e modularidade no desenvolvimento.
+
+O Git é um sistema de controle de versão que registra todas as alterações feitas no código, permitindo restaurar versões anteriores e trabalhar em equipe com segurança. Já o GitHub é uma plataforma online que hospeda esses repositórios, facilitando a colaboração, o backup e o compartilhamento de projetos.
+
+1. Criando e subindo repositórios:
+
+No GitHub, crie um novo repositório (público ou privado).
+
+No PyCharm, abra seu projeto e vá em VCS → Enable Version Control Integration → Git para ativar o controle de versão.
+
+Use as opções Commit e Push para enviar os arquivos locais para o repositório online. Assim, o código fica salvo e acessível de qualquer lugar.
+
+2. Trabalhando com GitHub dentro do PyCharm:
+O PyCharm tem integração direta com o GitHub, permitindo clonar repositórios, criar branches, fazer commits e enviar alterações sem precisar usar o terminal. Basta fazer login na sua conta GitHub dentro do PyCharm e gerenciar tudo visualmente.
+
+3. Usando Git e GitHub da forma mais fácil possível:
+
+Pense no Git como um “salvamento inteligente” do seu código.
+
+Faça commits frequentes, com mensagens claras.
+
+Use branches para testar novas ideias sem afetar o projeto principal.
+
+E sempre puxe (Pull) as atualizações antes de começar a editar, para evitar conflitos.
+
+4. Estruturação de Software e Modularidade:
+A estruturação de software consiste em organizar o código de forma clara, separando as funções e responsabilidades de cada parte do sistema. A modularidade é o princípio de dividir o programa em partes menores — chamadas módulos — que podem ser desenvolvidas, testadas e reutilizadas de forma independente.
+
+Na prática, modularizar o código facilita a manutenção, reduz erros e permite que várias pessoas trabalhem no mesmo projeto sem interferências.
+
+Esta semana é dedicada a colocar tudo em prática: organizar o ambiente de desenvolvimento, versionar o código e aplicar boas práticas de estruturação. Essas habilidades são a base para qualquer projeto profissional de software e aproximam o estudante do modo de trabalho usado em equipes reais de tecnologia.
+
+###SEMANA 08
+ **CONTEÚDO:** git e github
 
  **MATERIAL 1**
  **TIPO:** VIDEO
@@ -430,6 +603,39 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/hwqInUI9rc8?si=R1CtHjiWxkYBbFlr
  **DESCRIÇÃO:** Tutorial GitHub PyCharm
+
+ **CONTEÚDO EXTRA - SEMANA 08**
+ **TIPO:** Texto
+ **TEMA:** git e github
+ **CONTEÚDO:** Nesta semana, o foco é aprofundar o aprendizado sobre Git e GitHub, utilizando tutoriais práticos e diretos que mostram como aplicar o controle de versão e a colaboração em projetos reais. Além disso, será visto como integrar o PyCharm ao GitHub, tornando o fluxo de trabalho mais simples e eficiente.
+
+O curso “Git e GitHub [Completo] – Aprenda o Essencial em 2 Horas” oferece uma introdução prática aos principais comandos e conceitos do Git, como:
+
+Criar e clonar repositórios;
+
+Fazer commits e entender o histórico de alterações;
+
+Trabalhar com branches e merges;
+
+Enviar e atualizar projetos no GitHub;
+
+Corrigir erros e reverter mudanças.
+
+Esse conteúdo ensina a dominar o essencial do versionamento de código, permitindo que o aluno salve, organize e compartilhe seus projetos com segurança.
+
+Além disso, o Tutorial GitHub PyCharm demonstra passo a passo como:
+
+Conectar o PyCharm à sua conta GitHub;
+
+Criar repositórios diretamente pelo ambiente de desenvolvimento;
+
+Realizar commit, push, pull e merge sem precisar usar o terminal;
+
+Gerenciar branches e acompanhar o histórico de alterações visualmente.
+
+A combinação entre o GitHub e o PyCharm oferece uma maneira moderna e acessível de trabalhar com código, facilitando o aprendizado e a colaboração.
+
+O objetivo desta semana é colocar em prática o que foi aprendido sobre controle de versão e modularidade, usando ferramentas profissionais do mercado de tecnologia. Com esses recursos, o aluno passa a trabalhar de forma organizada, segura e alinhada às boas práticas da engenharia de software.
 
 ---
 
@@ -444,6 +650,28 @@ Ciclo 1; Avaliação 360°; 9,30;
  **DESCRIÇÃO:** Funcionalidades Avançadas e APIs Simuladas
 
 
+ **CONTEÚDO EXTRA - SEMANA **
+ **TIPO:** Texto
+ **TEMA:** APIs SIMULADAS
+ Nesta semana, o foco está em compreender e utilizar APIs simuladas, um recurso essencial para o desenvolvimento e o teste de aplicações, especialmente quando o sistema real ainda não está disponível.
+
+A API (Interface de Programação de Aplicações) é um conjunto de regras e definições que permite que diferentes sistemas e softwares se comuniquem entre si. Em outras palavras, é como uma “ponte” que conecta aplicações distintas, trocando informações e executando funções automaticamente.
+
+Uma API simulada (ou mock API) é uma versão de teste dessa interface. Ela imita o comportamento de uma API real, permitindo que desenvolvedores criem, testem e validem suas aplicações mesmo sem acesso ao servidor ou banco de dados definitivo. Isso acelera o desenvolvimento, evita dependências externas e possibilita experimentação com segurança.
+
+Essas APIs podem ser criadas de forma simples, utilizando ferramentas como JSON Server, Mocky, Beeceptor ou até Postman Mock Server, que simulam respostas reais de uma API.
+
+Como aplicar na prática:
+
+Configure uma API simulada com respostas em formato JSON (por exemplo: lista de usuários, produtos ou mensagens).
+
+Use o endereço da API simulada no seu código para testar requisições e integrações.
+
+Observe o funcionamento das rotas e dos retornos, garantindo que o sistema consiga lidar corretamente com as respostas.
+
+As APIs simuladas são um passo fundamental antes da integração com sistemas reais. Elas ajudam o desenvolvedor a entender a lógica das requisições, o fluxo de dados e a preparar o software para o ambiente de produção.
+
+Em resumo, aprender a usar APIs simuladas é aprender a construir pontes — conectando ideias, sistemas e pessoas de forma inteligente, segura e eficiente.
 ----------------------------------------------------------------
 
 #FUNDAMENTOS MATEMÁTICOS PARA COMPUTAÇÃO
@@ -466,6 +694,41 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1-9hZejOjCUYNv70CsCSJ9w7lvcfjLvQb/view?usp=drive_link
  **DESCRIÇÃO:** Lógica Proposicional: Conectivos e Tabelas-Verdade
 
+ **CONTEÚDO EXTRA - SEMANA 01**
+ **TIPO:** Texto
+ **TEMA:** RACIOCÍNIO LÓGICO - PROPOSIÇÕES E TABELA VERDADE
+ **CONTEÚDO:** Nesta semana, o foco é desenvolver o raciocínio lógico, compreendendo o funcionamento das proposições, conectivos lógicos e tabelas-verdade — ferramentas fundamentais para a lógica matemática, a programação e a resolução de problemas.
+
+Uma proposição é uma sentença declarativa que pode ser classificada como verdadeira (V) ou falsa (F), mas nunca as duas ao mesmo tempo. Exemplos:
+
+“O sol é uma estrela.” → Verdadeira
+
+“5 é maior que 10.” → Falsa
+
+Os conectivos lógicos são palavras ou símbolos que unem proposições, formando expressões mais complexas. Os principais são:
+
+Negação (~ ou ¬): inverte o valor lógico. Ex: se P é verdadeiro, ¬P é falso.
+
+Conjunção (∧): “e” — só é verdadeira se ambas as proposições forem verdadeiras.
+
+Disjunção (∨): “ou” — é verdadeira se pelo menos uma proposição for verdadeira.
+
+Condicional (→): “se... então...” — só é falsa quando a primeira é verdadeira e a segunda é falsa.
+
+Bicondicional (↔): “se e somente se” — é verdadeira quando as duas proposições têm o mesmo valor lógico.
+
+A tabela-verdade é uma ferramenta usada para verificar o resultado lógico de uma proposição composta, mostrando todas as combinações possíveis de valores (V ou F). Ela permite analisar a validade de argumentos e compreender como diferentes proposições se relacionam.
+
+Exemplo simples:
+P: “Hoje é sexta-feira.”
+Q: “Vou ao cinema.”
+Proposição composta: “Se hoje é sexta-feira, então vou ao cinema.” (P → Q)
+A tabela-verdade mostrará em quais casos essa proposição é verdadeira ou falsa.
+
+Estudar proposições e tabelas-verdade desenvolve o pensamento estruturado, ajuda na resolução de problemas e serve de base para a lógica de programação, onde decisões são tomadas de acordo com condições lógicas.
+
+Compreender a lógica é compreender o raciocínio — e isso torna qualquer área de estudo, especialmente a tecnologia, mais clara, coerente e eficaz.
+
 ###SEMANA 02
  **CONTEÚDO:** RACIOCÍNIO LÓGICO
 
@@ -478,6 +741,39 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1O5LlvUB09dEmd4KKEmOOeHArk9huhN93/view?usp=drive_link
  **DESCRIÇÃO:** Lógica Proposicional: tautologias, equivalências e inferências
+
+ **CONTEÚDO EXTRA - SEMANA 02 **
+ **TIPO:** Texto
+ **TEMA:** RACIOCÍNIO LÓGICO - TAUTOLOGIA, CONTRADIÇÃO E CONTIGÊNCIA
+ **CONTEÚDO:** Nesta semana, o estudo do raciocínio lógico avança para três conceitos fundamentais: tautologia, contradição e contingência. Eles ajudam a analisar a validade de proposições e argumentos, sendo essenciais tanto na lógica formal quanto na programação e na filosofia.
+
+Uma tautologia é uma proposição composta que sempre é verdadeira, independentemente dos valores lógicos de suas partes.
+👉 Exemplo: “Se está chovendo, então está chovendo.”
+Matematicamente: P → P
+Em qualquer situação, o resultado será Verdadeiro (V).
+Tautologias são usadas para validar raciocínios, já que representam verdades universais.
+
+A contradição (ou contradição lógica) é o oposto da tautologia: uma proposição que é sempre falsa.
+👉 Exemplo: “Está chovendo e não está chovendo ao mesmo tempo.”
+Matematicamente: P ∧ ¬P
+Independentemente do valor de P, o resultado será Falso (F).
+As contradições são importantes para detectar erros de lógica e incoerências em argumentos.
+
+Já a contingência é uma proposição que pode ser verdadeira ou falsa, dependendo da situação.
+👉 Exemplo: “Está chovendo ou está ensolarado.”
+O resultado varia conforme a realidade — por isso é chamada de contingente.
+
+Esses três tipos de proposições podem ser identificados por meio da tabela-verdade, onde analisamos todas as combinações possíveis de valores lógicos.
+
+Se todas as linhas forem verdadeiras → Tautologia
+
+Se todas forem falsas → Contradição
+
+Se houver mistura de valores → Contingência
+
+Compreender essas classificações é essencial para o pensamento lógico, pois permite distinguir entre raciocínios válidos, falsos e condicionais. Na computação, essa lógica é aplicada em algoritmos, testes de condição e controle de fluxo (como if/else).
+
+Em resumo, dominar esses conceitos fortalece a clareza mental, o raciocínio dedutivo e a capacidade de argumentar com coerência — habilidades fundamentais para qualquer área do conhecimento.
 
 ###SEMANA 03
  **CONTEÚDO:** LÓGICA DE PREDICADOS
@@ -492,6 +788,48 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1oVSMwC8Cocyz3A3_dS6mjl1K5OZDcqBX/view?usp=drive_link
  **DESCRIÇÃO:** Lógica de Predicados: entendendo o “para todo” e o “existe”
 
+ **CONTEÚDO EXTRA - SEMANA 03**
+ **TIPO:** Texto
+ **TEMA:**  LÓGICA DE PREDICADOS - PEDRICADOS, QUANTIFICADORES E FUNÇÕES
+ **CONTEÚDO:**Nesta semana, o foco é compreender a Lógica de Predicados, um avanço em relação à lógica proposicional. Ela permite representar e analisar sentenças mais complexas, envolvendo predicados, quantificadores e funções — elementos fundamentais para expressar relações entre objetos e propriedades.
+
+🔹 Predicados:
+Um predicado é uma expressão que descreve uma característica, propriedade ou relação de um elemento.
+Exemplo:
+
+“x é um número par.” → P(x)
+O predicado P(x) só será verdadeiro para valores de x que forem pares.
+Enquanto a lógica proposicional analisa frases inteiras como verdadeiras ou falsas, a lógica de predicados avalia parte por parte, com base nos objetos envolvidos.
+
+🔹 Quantificadores:
+Os quantificadores indicam a quantidade de elementos do domínio para os quais uma proposição é verdadeira.
+Os dois principais são:
+
+Quantificador Universal (∀): significa “para todo” ou “para qualquer”.
+Exemplo: ∀x (x > 0 → x² > 0) → “Para todo x maior que 0, o quadrado de x é maior que 0.”
+
+Quantificador Existencial (∃): significa “existe pelo menos um”.
+Exemplo: ∃x (x < 0) → “Existe algum x que é menor que 0.”
+
+Esses símbolos permitem expressar leis gerais e afirmações específicas, tornando a lógica mais próxima da linguagem matemática e científica.
+
+🔹 Funções:
+Na lógica de predicados, uma função é uma relação que associa elementos de um conjunto a outro, produzindo resultados.
+Exemplo:
+f(x) = x + 2 → a função retorna o valor de x somado a 2.
+As funções ajudam a representar processos e transformações lógicas, permitindo modelar raciocínios complexos e algoritmos.
+
+🔹 Aplicações práticas:
+A lógica de predicados é amplamente utilizada em:
+
+Programação: nas estruturas condicionais e de repetição;
+
+Bancos de dados: em consultas SQL (por exemplo, “selecionar todos os alunos com nota maior que 7”);
+
+Inteligência Artificial: na representação de conhecimento e inferência lógica.
+
+Em resumo, a lógica de predicados permite descrever o mundo com mais precisão, indo além do “verdadeiro” ou “falso” e alcançando relações, quantidades e propriedades. É uma das bases do pensamento analítico moderno e da construção de sistemas inteligentes.
+
  ###SEMANA 04
  **CONTEÚDO:** INTRODUÇÃO A PROGRAMAÇÃO COM PYTHON
 
@@ -504,6 +842,75 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1wdNubCGEgkXLalDUl3eJ65y8iHQpfWT9/view?usp=drive_link
  **DESCRIÇÃO:** Conjuntos: definições, operações e produto cartesiano
+
+ **CONTEÚDO EXTRA - SEMANA 04 **
+ **TIPO:** Texto
+ **TEMA:**  INTRODUÇÃO A PROGRAMAÇÃO COM PYTHON - O QUE SÃO SETS - Conjuntos: definições, operações e produto cartesiano
+ **CONTEÚDO:** esta semana, o objetivo é compreender o conceito de conjuntos (sets) em Python, explorando suas definições, operações e o produto cartesiano. Os conjuntos são uma estrutura de dados inspirada na matemática, usada para representar coleções de elementos únicos, ou seja, sem repetições.
+
+🔹 O que são Sets (Conjuntos):
+Em Python, um set é um grupo de valores não ordenados e sem duplicatas. Ele é criado com chaves {} ou pela função set().
+Exemplo:
+
+numeros = {1, 2, 3, 4, 5}
+
+
+Se tentarmos adicionar um número repetido, ele será automaticamente ignorado.
+
+Os conjuntos são muito úteis para comparar, agrupar ou eliminar duplicatas em coleções de dados.
+
+🔹 Principais Operações com Conjuntos:
+Python oferece várias operações inspiradas na teoria dos conjuntos matemáticos:
+
+União (| ou .union()): junta elementos de dois conjuntos, sem repetições.
+
+A = {1, 2, 3}
+B = {3, 4, 5}
+print(A | B)  # {1, 2, 3, 4, 5}
+
+
+Interseção (& ou .intersection()): retorna apenas os elementos comuns.
+
+print(A & B)  # {3}
+
+
+Diferença (- ou .difference()): mostra elementos que estão em A mas não em B.
+
+print(A - B)  # {1, 2}
+
+
+Diferença Simétrica (^ ou .symmetric_difference()): elementos que estão em um conjunto, mas não em ambos.
+
+print(A ^ B)  # {1, 2, 4, 5}
+
+
+Essas operações são muito úteis em análises de dados, filtragem de informações e lógica computacional.
+
+🔹 Produto Cartesiano:
+O produto cartesiano é a combinação de todos os elementos de um conjunto com todos os elementos de outro.
+Em Python, ele pode ser feito com a função product() da biblioteca itertools:
+
+from itertools import product
+
+A = {1, 2}
+B = {'a', 'b'}
+print(list(product(A, B)))
+# [(1, 'a'), (1, 'b'), (2, 'a'), (2, 'b')]
+
+
+Cada par representa uma possível combinação entre os elementos dos dois conjuntos.
+
+🔹 Aplicações práticas:
+
+Comparar listas de usuários, itens ou dados únicos;
+
+Remover duplicatas em coleções grandes;
+
+Criar combinações e relações entre dados;
+
+Apoiar algoritmos que dependem de lógica matemática.
+
+Em resumo, os conjuntos (sets) unem a simplicidade da matemática com o poder da programação, tornando o código mais limpo, rápido e eficiente para lidar com informações únicas e relacionamentos entre dados.
 
 ---
 
@@ -522,6 +929,172 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/12PGT7anhjVgmCr6mqjtJswm102H1nAK8/view?usp=drive_link
  **DESCRIÇÃO:** Relações e Funções — Composta e Inversa
 
+ **CONTEÚDO EXTRA - SEMANA 05 **
+ **TIPO:** Texto
+ **TEMA:** FUNÇÕES - COMPOSTA E FUNÇÃO INVERSA - Relações e Funções — Composta e Inversa
+ **CONTEÚDO:** Nesta semana, o estudo se concentra em relações e funções, com foco especial nas funções compostas e funções inversas. Esses conceitos mostram como diferentes relações entre variáveis podem ser combinadas e revertidas, formando a base de diversos processos matemáticos e computacionais.
+
+🔹 Relações e Funções:
+Uma relação é qualquer correspondência entre elementos de dois conjuntos.
+Uma função é um tipo especial de relação onde cada elemento do conjunto de entrada (domínio) está associado a um único elemento de saída (contradomínio).
+Exemplo:
+
+𝑓
+(
+𝑥
+)
+=
+𝑥
++
+2
+f(x)=x+2 → para cada valor de x, existe exatamente um resultado.
+
+🔹 Função Composta:
+A função composta é o resultado da aplicação de uma função dentro de outra.
+Em outras palavras, o resultado da primeira função serve de entrada para a segunda.
+Matematicamente:
+
+(
+𝑓
+∘
+𝑔
+)
+(
+𝑥
+)
+=
+𝑓
+(
+𝑔
+(
+𝑥
+)
+)
+(f∘g)(x)=f(g(x))
+
+Exemplo:
+Se
+𝑓
+(
+𝑥
+)
+=
+2
+𝑥
+f(x)=2x e
+𝑔
+(
+𝑥
+)
+=
+𝑥
++
+3
+g(x)=x+3, então:
+
+(
+𝑓
+∘
+𝑔
+)
+(
+𝑥
+)
+=
+𝑓
+(
+𝑔
+(
+𝑥
+)
+)
+=
+2
+(
+𝑥
++
+3
+)
+=
+2
+𝑥
++
+6
+(f∘g)(x)=f(g(x))=2(x+3)=2x+6
+
+Em Python, isso pode ser representado assim:
+
+def f(x):
+    return 2 * x
+
+def g(x):
+    return x + 3
+
+def composicao(x):
+    return f(g(x))
+
+print(composicao(5))  # Resultado: 16
+
+
+Funções compostas são muito usadas em programação, pois permitem encadear operações e simplificar o raciocínio em algoritmos.
+
+🔹 Função Inversa:
+A função inversa “desfaz” o efeito de uma função original.
+Ou seja, se uma função f transforma x em y, a função inversa
+𝑓
+−
+1
+f
+−1
+ transforma y de volta em x.
+Exemplo:
+Se
+𝑓
+(
+𝑥
+)
+=
+𝑥
++
+2
+f(x)=x+2, então a inversa é
+𝑓
+−
+1
+(
+𝑥
+)
+=
+𝑥
+−
+2
+f
+−1
+(x)=x−2.
+
+Para que uma função tenha inversa, ela precisa ser bijetora — ou seja, injetora (valores de saída diferentes para entradas diferentes) e sobrejetora (todos os valores do contradomínio são atingidos).
+
+Em Python, é possível representar essa ideia matematicamente com expressões simples:
+
+def f(x):
+    return x + 2
+
+def f_inversa(x):
+    return x - 2
+
+print(f_inversa(f(5)))  # Resultado: 5
+
+
+🔹 Aplicações práticas:
+
+Em programação, funções compostas otimizam cálculos e transformações de dados.
+
+Em banco de dados e IA, funções inversas são usadas para reverter processamentos ou normalizações.
+
+Em matemática, esses conceitos são essenciais em modelagem, gráficos e equações.
+
+Compreender funções compostas e inversas ajuda a enxergar como diferentes processos se conectam e se complementam, tornando o raciocínio mais preciso e analítico — tanto na lógica matemática quanto na criação de algoritmos.
+
 ###SEMANA 06
  **CONTEÚDO:** MATRIZES
 
@@ -534,6 +1107,217 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1ssccNVpxvWbNfiHI5WHVfrezoxQSULvD/view?usp=drive_link
  **DESCRIÇÃO:** Introdução a Matrizes, Determinantes e Sistemas Lineares
+
+ **CONTEÚDO EXTRA - SEMANA 06**
+ **TIPO:** Texto
+ **TEMA:** MATRIZES -  Demonstração das Propriedades dos Determinantes - Introdução a Sistemas Lineares
+ **CONTEÚDO:** Nesta semana, o foco é compreender os conceitos de matrizes, determinantes e sistemas lineares — três pilares da Álgebra Linear amplamente utilizados em diversas áreas, como engenharia, ciência de dados, inteligência artificial e programação científica.
+
+🔹 Introdução a Matrizes:
+Uma matriz é uma forma organizada de representar dados ou coeficientes numéricos em linhas e colunas.
+Ela é usada para expressar sistemas de equações, armazenar dados e realizar cálculos de forma estruturada.
+
+Exemplo de matriz 2x3 (duas linhas e três colunas):
+
+𝐴
+=
+[
+1
+
+2
+
+3
+
+
+4
+
+5
+
+6
+]
+A=[
+1
+4
+	​
+
+2
+5
+	​
+
+3
+6
+	​
+
+]
+
+Matrizes podem ser somadas, subtraídas e multiplicadas, desde que obedeçam certas regras de dimensão. Elas são a base para resolver problemas lineares e representar transformações no espaço.
+
+🔹 Determinantes:
+O determinante é um valor numérico associado a uma matriz quadrada (mesmo número de linhas e colunas).
+Ele indica se uma matriz é invertível e se um sistema linear possui solução única.
+
+Exemplo simples (matriz 2x2):
+
+𝐴
+=
+[
+𝑎
+
+𝑏
+
+
+𝑐
+
+𝑑
+]
+⇒
+det
+(
+𝐴
+)
+=
+𝑎
+𝑑
+−
+𝑏
+𝑐
+A=[
+a
+c
+	​
+
+b
+d
+	​
+
+]⇒det(A)=ad−bc
+
+O determinante também é interpretado geometricamente: ele mede a “área” (em 2D) ou o “volume” (em 3D) da transformação linear representada pela matriz.
+
+🔹 Principais Propriedades dos Determinantes:
+
+Determinante da Matriz Identidade:
+
+det
+(
+𝐼
+)
+=
+1
+det(I)=1
+A matriz identidade é o “elemento neutro” das multiplicações.
+
+Troca de Linhas:
+Trocar duas linhas (ou colunas) inverte o sinal do determinante.
+
+Linha ou Coluna com Zeros:
+Se uma linha ou coluna é composta apenas de zeros, o determinante é zero.
+
+Proporcionalidade:
+Se uma linha é múltiplo de outra, o determinante também será zero.
+
+Multiplicação por Escalar:
+Multiplicar uma linha por um número
+𝑘
+k faz o determinante ser multiplicado por
+𝑘
+k.
+
+Determinante de uma Matriz Transposta:
+
+det
+(
+𝐴
+𝑇
+)
+=
+det
+(
+𝐴
+)
+det(A
+T
+)=det(A)
+A transposição não altera o determinante.
+
+🔹 Introdução aos Sistemas Lineares:
+Um sistema linear é um conjunto de equações em que as variáveis aparecem apenas na primeira potência (sem expoentes ou multiplicações entre elas).
+
+Exemplo:
+
+{
+2
+𝑥
++
+𝑦
+=
+8
+
+
+𝑥
+−
+𝑦
+=
+4
+{
+2x+y=8
+x−y=4
+	​
+
+
+Esse sistema pode ser representado de forma matricial:
+
+𝐴
+⋅
+𝑋
+=
+𝐵
+A⋅X=B
+
+onde:
+
+𝐴
+A é a matriz dos coeficientes,
+
+𝑋
+X é o vetor das incógnitas,
+e
+𝐵
+B é o vetor dos resultados.
+
+O determinante da matriz
+𝐴
+A indica o tipo de solução:
+
+Se
+det
+(
+𝐴
+)
+≠
+0
+det(A)
+
+=0: o sistema tem solução única.
+
+Se
+det
+(
+𝐴
+)
+=
+0
+det(A)=0: o sistema pode ser impossível (sem solução) ou indeterminado (infinitas soluções).
+
+🔹 Aplicações práticas:
+
+Em programação, matrizes são usadas para processar imagens, representar redes neurais e manipular grandes volumes de dados.
+
+Em engenharia e física, resolvem equações de equilíbrio, forças e movimentos.
+
+Em ciência de dados, são a base de cálculos estatísticos e transformações de variáveis.
+
+Compreender matrizes, determinantes e sistemas lineares é essencial para o pensamento lógico e analítico, pois eles formam a base da resolução de problemas complexos e da modelagem de fenômenos reais.
 
 ###SEMANA 07
  **CONTEÚDO:** PERMUTAÇÃO, ARRANJO E COMBINAÇÃO
@@ -548,6 +1332,241 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1zaghZC9CrNaVtIZRrU5wwIQzdcR83Bgh/view?usp=drive_link
  **DESCRIÇÃO:**Princípios de Contagem: Arranjos, Permutações e Combinações
 
+ **CONTEÚDO EXTRA - SEMANA **
+ **TIPO:** Texto
+ **TEMA:** ANÁLISE PERMUTAÇÃO, ARRANJO E COMBINAÇÃO  e Princípios de Contagem
+ **CONTEÚDO:** Nesta semana, o foco é compreender os Princípios de Contagem, as Permutações, os Arranjos e as Combinações — conceitos que formam a base da Análise Combinatória. Eles são usados para calcular quantas maneiras diferentes existem de organizar ou escolher elementos de um conjunto, sem precisar listar todas as possibilidades.
+
+🔹 Princípios de Contagem:
+Os princípios fundamentais da contagem são regras que ajudam a determinar o número total de resultados possíveis em uma sequência de eventos.
+
+Princípio Aditivo:
+Se uma ação pode ser feita de m maneiras e outra de n maneiras, sem ocorrer ao mesmo tempo, o total de formas é:
+
+𝑚
++
+𝑛
+m+n
+
+Exemplo: Se há 3 pratos de carne e 2 pratos de peixe, há
+3
++
+2
+=
+5
+3+2=5 opções no cardápio.
+
+Princípio Multiplicativo:
+Se uma ação pode ser feita de m maneiras e, para cada uma delas, outra ação pode ser feita de n maneiras, o total de formas é:
+
+𝑚
+×
+𝑛
+m×n
+
+Exemplo: Se há 3 camisas e 2 calças, há
+3
+×
+2
+=
+6
+3×2=6 combinações possíveis.
+
+Esses princípios são a base para entender permutações, arranjos e combinações.
+
+🔹 Permutação:
+A permutação representa o número de formas diferentes de organizar todos os elementos de um conjunto, sem repetição.
+A fórmula é:
+
+𝑃
+𝑛
+=
+𝑛
+!
+P
+n
+	​
+
+=n!
+
+(onde
+𝑛
+!
+n! significa “n fatorial” — o produto de todos os números de 1 até n).
+
+Exemplo:
+Quantas formas existem de organizar as letras A, B e C?
+
+𝑃
+3
+=
+3
+!
+=
+3
+×
+2
+×
+1
+=
+6
+P
+3
+	​
+
+=3!=3×2×1=6
+
+Logo, há 6 ordens possíveis: ABC, ACB, BAC, BCA, CAB e CBA.
+
+🔹 Arranjo:
+O arranjo indica o número de maneiras de organizar parte dos elementos de um conjunto, levando em conta a ordem.
+A fórmula é:
+
+𝐴
+𝑛
+,
+𝑝
+=
+𝑛
+!
+(
+𝑛
+−
+𝑝
+)
+!
+A
+n,p
+	​
+
+=
+(n−p)!
+n!
+	​
+
+
+onde:
+
+𝑛
+n é o número total de elementos;
+
+𝑝
+p é o número de elementos escolhidos.
+
+Exemplo:
+De 5 alunos, quantos grupos de 3 podem ser formados considerando a ordem?
+
+𝐴
+5
+,
+3
+=
+5
+!
+(
+5
+−
+3
+)
+!
+=
+120
+2
+=
+60
+A
+5,3
+	​
+
+=
+(5−3)!
+5!
+	​
+
+=
+2
+120
+	​
+
+=60
+
+🔹 Combinação:
+A combinação mostra o número de maneiras de escolher elementos de um conjunto sem se importar com a ordem.
+A fórmula é:
+
+𝐶
+𝑛
+,
+𝑝
+=
+𝑛
+!
+𝑝
+!
+(
+𝑛
+−
+𝑝
+)
+!
+C
+n,p
+	​
+
+=
+p!(n−p)!
+n!
+	​
+
+
+Exemplo:
+De 5 alunos, quantos grupos de 3 podem ser formados sem considerar a ordem?
+
+𝐶
+5
+,
+3
+=
+5
+!
+3
+!
+×
+2
+!
+=
+120
+12
+=
+10
+C
+5,3
+	​
+
+=
+3!×2!
+5!
+	​
+
+=
+12
+120
+	​
+
+=10
+
+🔹 Aplicações práticas:
+
+Permutações: senhas, códigos, ordens de chegada, anagramas;
+
+Arranjos: competições com classificação, filas, ordenações parciais;
+
+Combinações: sorteios, grupos de trabalho, estatísticas;
+
+Princípios de contagem: cálculo de possibilidades em sistemas ou algoritmos.
+
+A análise combinatória é uma ferramenta essencial para resolver problemas de contagem, probabilidade e otimização. Ela estimula o pensamento lógico e a capacidade de planejar estratégias eficientes — habilidades indispensáveis em áreas como ciência de dados, engenharia e programação.
+
 ###SEMANA 08
  **CONTEÚDO:** PRINCÍPIO DA INCLUSÃO E EXCLUSÃO
 
@@ -560,6 +1579,144 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/16UTn-1tE_3dDoqMIXlpQWIeEVpk0WMbI/view?usp=sharing
  **DESCRIÇÃO:** Princípio da Inclusão- Exclusão (PIE) na prática
+
+ **CONTEÚDO EXTRA - SEMANA 08 **
+ **TIPO:** Texto
+ **TEMA:**PRINCÍPIO DA INCLUSÃO E EXCLUSÃO
+ **CONTEÚDO:** O Princípio da Inclusão e Exclusão (PIE) é um dos fundamentos da Análise Combinatória e da Teoria dos Conjuntos, usado para contar corretamente elementos quando há sobreposição entre grupos ou categorias.
+
+Antes de entendermos o PIE, é importante compreender o que significa incluir e excluir em termos de contagem.
+
+🔹 Princípio da Inclusão e Exclusão — o conceito
+
+Quando contamos elementos de diferentes conjuntos, podemos cometer o erro de contar duas vezes os itens que aparecem em mais de um conjunto.
+O princípio da inclusão e exclusão resolve esse problema por meio de uma lógica simples:
+
+Inclusão: somamos os elementos de cada conjunto, pois queremos todos.
+
+Exclusão: subtraímos os elementos que pertencem a mais de um conjunto, pois foram contados mais de uma vez.
+
+Esse processo de incluir e depois excluir garante que cada elemento seja contado apenas uma vez.
+
+🔹 Aplicando o PIE (Princípio da Inclusão-Exclusão)
+
+O PIE é a aplicação prática desse princípio em fórmulas matemáticas, permitindo calcular com precisão o número total de elementos em uniões de conjuntos.
+
+Para dois conjuntos (A e B):
+
+∣
+𝐴
+∪
+𝐵
+∣
+=
+∣
+𝐴
+∣
++
+∣
+𝐵
+∣
+−
+∣
+𝐴
+∩
+𝐵
+∣
+∣A∪B∣=∣A∣+∣B∣−∣A∩B∣
+
+Aqui, subtrai-se a interseção (
+𝐴
+∩
+𝐵
+A∩B) para corrigir a contagem duplicada.
+
+Exemplo:
+Em uma turma, 25 alunos gostam de Matemática e 20 de Física; 10 gostam das duas.
+
+∣
+𝐴
+∪
+𝐵
+∣
+=
+25
++
+20
+−
+10
+=
+35
+∣A∪B∣=25+20−10=35
+
+✅ Logo, 35 alunos gostam de pelo menos uma das duas matérias.
+
+Para três conjuntos (A, B e C), o princípio se estende:
+
+∣
+𝐴
+∪
+𝐵
+∪
+𝐶
+∣
+=
+∣
+𝐴
+∣
++
+∣
+𝐵
+∣
++
+∣
+𝐶
+∣
+−
+∣
+𝐴
+∩
+𝐵
+∣
+−
+∣
+𝐴
+∩
+𝐶
+∣
+−
+∣
+𝐵
+∩
+𝐶
+∣
++
+∣
+𝐴
+∩
+𝐵
+∩
+𝐶
+∣
+∣A∪B∪C∣=∣A∣+∣B∣+∣C∣−∣A∩B∣−∣A∩C∣−∣B∩C∣+∣A∩B∩C∣
+
+Observe que, após subtrair as interseções duplas, é preciso somar novamente a interseção tripla, pois ela foi excluída mais de uma vez.
+
+🔹 Por que o PIE é importante:
+
+Evita erros de contagem em situações complexas;
+
+É aplicado em probabilidade, estatística, banco de dados, lógica e computação;
+
+Ajuda a organizar informações quando há cruzamento de categorias ou conjuntos.
+
+🔹 Resumo prático:
+O Princípio da Inclusão-Exclusão (PIE) é uma técnica de contagem inteligente:
+
+Soma-se tudo o que interessa (inclusão) e, em seguida, subtrai-se o que foi contado mais de uma vez (exclusão).
+
+Assim, garantimos uma contagem precisa, sem repetições — essencial para problemas com sobreposição de informações.
+
 
 ---
 
@@ -578,6 +1735,70 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/18WBJqC3wjdsU3seGvrWPHKURgT_t5r75/view?usp=drive_link
  **DESCRIÇÃO:** Teoria dos Grafos 4 Vértices, Arestas, Caminhos e Ciclos
 
+ **CONTEÚDO EXTRA - SEMANA 09**
+ **TIPO:** Texto
+ **TEMA:** GRAFOS
+ **CONTEÚDO:** Nesta semana, estudaremos a Teoria dos Grafos, um campo fascinante da matemática que analisa relações entre objetos por meio de vértices (ou nós) e arestas (ou ligações).
+Os grafos estão presentes em praticamente tudo: redes sociais, mapas, algoritmos de busca, circuitos, biologia e IA.
+
+🔹 O que é um grafo?
+Um grafo é uma estrutura formada por:
+
+Vértices (ou nós): representam os elementos ou pontos;
+
+Arestas: representam as ligações entre esses elementos.
+
+Exemplo simples: imagine cidades (vértices) conectadas por estradas (arestas).
+
+Um grafo pode ser:
+
+Não direcionado: quando as ligações são bidirecionais (ex.: amizade no Facebook);
+
+Direcionado: quando as ligações têm sentido (ex.: seguidores no Instagram).
+
+🔹 Componentes principais:
+
+Vértices (ou nós): pontos de conexão.
+
+Arestas: linhas que conectam dois vértices.
+
+Grau de um vértice: número de arestas que incidem sobre ele.
+
+Caminho: sequência de vértices conectados por arestas.
+
+Ciclo: caminho que começa e termina no mesmo vértice.
+
+Grafo conexo: quando existe um caminho entre todos os vértices.
+
+🔹 Representações de um grafo:
+
+Lista de adjacência: mostra os vértices e suas conexões;
+
+Matriz de adjacência: usa uma tabela com 0 e 1 para indicar ligações.
+
+Essas representações são muito usadas em programação e algoritmos, pois permitem que o computador analise relações e distâncias entre pontos.
+
+🔹 Aplicações práticas em Programação e IA:
+
+Redes sociais: análise de conexões entre usuários;
+
+Mapas e GPS: cálculo de rotas mais curtas (algoritmo de Dijkstra);
+
+IA e aprendizado de máquina: redes neurais e modelos de grafos probabilísticos;
+
+Análise de dados: detecção de comunidades, relações e influências.
+
+🔹 Curiosidades:
+
+O conceito de grafo surgiu em 1736 com o problema das Pontes de Königsberg, resolvido por Leonhard Euler — considerado o pai da Teoria dos Grafos.
+
+O Google Maps, Instagram e até o YouTube utilizam algoritmos baseados em grafos para sugerir rotas, conexões e recomendações.
+
+🔹 Resumo:
+A Teoria dos Grafos é a base para entender relações complexas entre elementos interconectados.
+Compreender vértices, arestas, caminhos e ciclos permite representar e resolver problemas reais de forma lógica, visual e eficiente — uma habilidade essencial para programadores, matemáticos e cientistas de dados.
+
+
 ###SEMANA 10
  **CONTEÚDO:** MAPA DE KARNAUGH
 
@@ -590,6 +1811,125 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1KKeCXVjl0-6sRnzwrT1xX6EpDs0ra0iX/view?usp=drive_link
  **DESCRIÇÃO:**Álgebra Booleana e Circuitos Lógicos
+
+ **CONTEÚDO EXTRA - SEMANA 10**
+ **TIPO:** Texto
+ **TEMA:** MAPA DE KARNAUGH
+ **CONTEÚDO:** Nesta semana, exploraremos o Mapa de Karnaugh, uma ferramenta visual usada para simplificar expressões da Álgebra Booleana e otimizar circuitos lógicos.
+Com ele, é possível reduzir o número de portas lógicas em um circuito, tornando os sistemas digitais mais simples, rápidos e econômicos.
+
+🔹 Álgebra Booleana e Circuitos Lógicos
+A Álgebra Booleana é um sistema matemático que trabalha com dois valores possíveis:
+
+1 (Verdadeiro / Ligado)
+
+0 (Falso / Desligado)
+
+Ela é a base de toda eletrônica digital e lógica computacional, pois permite representar e combinar condições usando operadores como:
+
+AND (E)
+
+OR (OU)
+
+NOT (NÃO)
+
+Essas operações formam o núcleo dos circuitos lógicos em computadores, processadores e sistemas embarcados.
+
+🔹 O que é o Mapa de Karnaugh
+O Mapa de Karnaugh é uma tabela organizada que ajuda a encontrar simplificações visuais de expressões booleanas.
+Ele elimina a necessidade de aplicar manualmente todas as leis da Álgebra Booleana, permitindo agrupar termos equivalentes de maneira intuitiva.
+
+Cada célula do mapa representa uma combinação possível de variáveis (verdadeiras ou falsas). Ao marcar as células onde a função vale 1, é possível identificar padrões e grupos que podem ser simplificados.
+
+🔹 Mapa de Karnaugh de 3 variáveis
+Quando temos 3 variáveis (A, B e C), o mapa tem 8 células, correspondentes às
+2
+3
+=
+8
+2
+3
+=8 combinações possíveis de valores.
+
+O arranjo das células segue uma ordem de Gray, onde apenas uma variável muda de um quadrado para o outro, garantindo a coerência visual dos agrupamentos:
+
+AB\C	0	1
+00
+01
+11
+10
+
+Os valores “1” são colocados nas células correspondentes às combinações que tornam a expressão verdadeira.
+Depois, agrupa-se os 1’s em blocos de 1, 2, 4 ou 8 células (sempre potências de 2).
+
+🔹 Exemplo prático
+Suponha a expressão:
+
+𝐹
+(
+𝐴
+,
+𝐵
+,
+𝐶
+)
+=
+𝐴
+′
+𝐵
+𝐶
++
+𝐴
+𝐵
+′
+𝐶
++
+𝐴
+𝐵
+𝐶
+′
+F(A,B,C)=A
+′
+BC+AB
+′
+C+ABC
+′
+
+Preencha o mapa com 1 nas posições correspondentes.
+
+Agrupe os 1’s adjacentes.
+
+Identifique os termos comuns.
+
+Escreva a forma simplificada.
+
+Resultado possível:
+
+𝐹
+=
+𝐴
+𝐶
++
+𝐵
+𝐶
+F=AC+BC
+
+Essa forma reduzida usa menos operações lógicas, otimizando o circuito.
+
+🔹 Aplicações práticas:
+
+Projetos de circuitos digitais e microprocessadores;
+
+Sistemas embarcados e automação;
+
+Simplificação de condições lógicas em código-fonte;
+
+Análise de expressões booleanas em IA e aprendizado de máquina.
+
+🔹 Resumo:
+O Mapa de Karnaugh é uma ferramenta visual que transforma expressões lógicas complexas em formas simples e eficientes.
+Ele une matemática, lógica e engenharia — tornando-se essencial para quem deseja compreender como os computadores “pensam” e processam decisões.
+
 
 ----------------------------------------------------------------
 
@@ -618,6 +1958,240 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1yq_1M88eagAKYIKmQ-duPXS_W9IKiEDh/view?usp=drive_link
  **DESCRIÇÃO:** SISTEMA DE NUMERAÇÃO
 
+ **CONTEÚDO EXTRA - SEMANA 01 **
+ **TIPO:** Texto
+ **TEMA:** SISTEMA DE NUMERAÇÃO
+ **CONTEÚDO:** Nesta semana, vamos estudar o Sistema de Numeração, um dos fundamentos da computação.
+Ele explica como os números são representados e interpretados pelos computadores, permitindo que dados e instruções sejam armazenados e processados de forma lógica e padronizada.
+
+Enquanto nós, humanos, utilizamos o sistema decimal (base 10) no dia a dia, os computadores trabalham com sistemas como o binário (base 2), octal (base 8) e hexadecimal (base 16).
+
+🔹 O que é um Sistema de Numeração
+Um sistema de numeração é um conjunto de símbolos e regras usados para representar quantidades.
+Cada sistema tem uma base, que define quantos símbolos são usados antes de ocorrer uma “mudança de casa”.
+
+A forma geral de um número é:
+
+(
+d
+ı
+ˊ
+gitos
+)
+base
+(d
+ı
+ˊ
+gitos)
+base
+	​
+
+
+Por exemplo:
+
+(
+1011
+)
+2
+significa um n
+u
+ˊ
+mero em base 2 (bin
+a
+ˊ
+rio)
+(1011)
+2
+	​
+
+significa um n
+u
+ˊ
+mero em base 2 (bin
+a
+ˊ
+rio)
+
+🔹 Principais sistemas numéricos utilizados em computação:
+
+Decimal (Base 10):
+
+Símbolos: 0 a 9
+
+Usado no cotidiano humano.
+
+Exemplo:
+(
+245
+)
+10
+(245)
+10
+	​
+
+
+Binário (Base 2):
+
+Símbolos: 0 e 1
+
+É o sistema nativo dos computadores — cada dígito é chamado de bit.
+
+Exemplo:
+(
+1010
+)
+2
+=
+(
+10
+)
+10
+(1010)
+2
+	​
+
+=(10)
+10
+	​
+
+
+Octal (Base 8):
+
+Símbolos: 0 a 7
+
+Muito usado em sistemas mais antigos ou compactos.
+
+Exemplo:
+(
+17
+)
+8
+=
+(
+15
+)
+10
+(17)
+8
+	​
+
+=(15)
+10
+	​
+
+
+Hexadecimal (Base 16):
+
+Símbolos: 0–9 e A–F (onde A=10, B=11, ..., F=15).
+
+Usado para representar endereços de memória, cores e instruções de máquina.
+
+Exemplo:
+(
+1
+𝐹
+)
+16
+=
+(
+31
+)
+10
+(1F)
+16
+	​
+
+=(31)
+10
+	​
+
+
+🔹 Conversões entre sistemas
+A conversão entre bases é uma habilidade importante em programação e arquitetura de computadores:
+
+Decimal → Binário: divida sucessivamente por 2, anotando os restos.
+
+Binário → Decimal: multiplique cada dígito por uma potência de 2 e some.
+
+Binário ↔ Hexadecimal: agrupe os bits em blocos de 4 (um “nibble”) e substitua pelos equivalentes hexadecimais.
+
+Exemplo:
+
+(
+101101
+)
+2
+=
+1
+×
+2
+5
++
+0
+×
+2
+4
++
+1
+×
+2
+3
++
+1
+×
+2
+2
++
+0
+×
+2
+1
++
+1
+×
+2
+0
+=
+(
+45
+)
+10
+(101101)
+2
+	​
+
+=1×2
+5
++0×2
+4
++1×2
+3
++1×2
+2
++0×2
+1
++1×2
+0
+=(45)
+10
+	​
+
+
+🔹 Aplicações práticas:
+
+Representação de dados e instruções no hardware;
+
+Codificação de cores (ex.: #FF0000 no HTML);
+
+Endereçamento de memória e portas lógicas;
+
+Interpretação de valores binários em lógica booleana e circuitos digitais.
+
+🔹 Resumo:
+Os sistemas de numeração são a linguagem base da computação.
+Compreender binário, octal, decimal e hexadecimal é essencial para entender como os computadores armazenam, processam e transmitem informações — transformando simples números em informação digital inteligente.
+
+
 ###SEMANA 02
  **CONTEÚDO:** PYTHON/ VARIAVEIS E TIPOS DE DADOS
 
@@ -630,6 +2204,86 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/115VFtTG5gZkjnfJe4y-WIgz3NTbUMiWv/view?usp=drive_link
  **DESCRIÇÃO:** DADOS DE ENTRADA E SAIDA
+
+ **CONTEÚDO EXTRA - SEMANA 02**
+ **TIPO:** Texto
+ **TEMA:** PYTHON/ VARIAVEIS E TIPOS DE DADOS
+ **CONTEÚDO:** Nesta semana, o foco é entender os conceitos fundamentais de variáveis e tipos de dados em Python, que formam a base de qualquer programa.
+Esses conceitos determinam como as informações são armazenadas, processadas e manipuladas pelo computador.
+
+🔹 O que são variáveis
+Uma variável é como uma “caixa” que guarda um valor na memória do computador.
+Ela possui um nome (identificador) e um valor atribuído, podendo mudar ao longo da execução do programa.
+
+👉 Exemplo:
+
+nome = "Mateus"
+idade = 22
+altura = 1.75
+
+
+Aqui, nome, idade e altura são variáveis.
+O Python guarda automaticamente o tipo de cada dado conforme o valor atribuído.
+
+🔹 Regras básicas para criar variáveis:
+
+O nome deve começar com uma letra ou sublinhado (_);
+
+Não pode começar com número;
+
+Não pode conter espaços nem caracteres especiais;
+
+Python diferencia maiúsculas e minúsculas (idade ≠ Idade);
+
+Use nomes claros e descritivos.
+
+🔹 Tipos de dados em Python
+
+Python é uma linguagem dinamicamente tipada, ou seja, você não precisa declarar o tipo do dado — ele é identificado automaticamente.
+
+Os principais tipos são:
+
+Tipo	Exemplo	Descrição
+int	10, -5	Números inteiros
+float	3.14, -0.5	Números decimais (reais)
+str	"Olá", 'Python'	Cadeias de caracteres (textos)
+bool	True, False	Valores lógicos (booleanos)
+list	[1, 2, 3]	Lista mutável de elementos
+tuple	(1, 2, 3)	Sequência imutável de elementos
+dict	{"nome": "Ana", "idade": 25}	Dicionário (pares chave: valor)
+set	{1, 2, 3}	Conjunto (sem elementos repetidos)
+
+🔹 Verificando o tipo de dado
+Para descobrir o tipo de uma variável, usamos a função type():
+
+x = 10
+print(type(x))  # <class 'int'>
+
+
+🔹 Conversão de tipos (Casting)
+É possível transformar dados de um tipo em outro:
+
+x = "20"
+y = int(x)  # converte string para inteiro
+z = float(y)  # converte inteiro para decimal
+
+
+Essas conversões são úteis quando se trabalha com entradas de usuário, já que o Python interpreta tudo digitado como texto (str).
+
+🔹 Aplicações práticas:
+
+Manipular e armazenar dados em programas e sistemas;
+
+Criar variáveis dinâmicas em algoritmos e IA;
+
+Tratar informações de sensores, bancos de dados ou formulários;
+
+Desenvolver lógica condicional e matemática em softwares.
+
+🔹 Resumo:
+As variáveis são os recipientes de dados, e os tipos de dados definem a natureza das informações armazenadas.
+Dominar esses conceitos é essencial para construir programas funcionais, organizados e eficientes em Python — a linguagem mais usada em Inteligência Artificial e Ciência de Dados.
+
 
 ###SEMANA 03
  **CONTEÚDO:** ARQUITETURA DE COMPUTADORES
@@ -649,13 +2303,114 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1gX92SelFBrf5E-k3ZNatubfP4iT9TiGI/view?usp=drive_link
  **DESCRIÇÃO:** Arquitetura de Computadores: Componentes Principais
 
-###SEMANA 
+ **CONTEÚDO EXTRA - SEMANA 03**
+ **TIPO:** Texto
+ **TEMA:** ARQUITETURA DE COMPUTADORES
+ **CONTEÚDO:** Nesta semana, exploraremos o fascinante campo da Arquitetura de Computadores, que estuda a estrutura interna e o funcionamento dos sistemas computacionais.
+Ela busca entender como o hardware e o software interagem para executar tarefas de forma rápida, eficiente e organizada.
+
+🔹 O que é Arquitetura de Computadores
+A arquitetura de computadores é o projeto lógico e funcional de um sistema computacional.
+Ela define como os componentes físicos (hardware) e as instruções do software se comunicam para processar dados.
+
+Em outras palavras, é a “engenharia interna” do computador — o que determina sua velocidade, desempenho e capacidade de executar programas complexos.
+
+🔹 Principais componentes de um computador:
+De forma geral, a estrutura básica de um computador é dividida em três grandes blocos:
+
+Unidade Central de Processamento (CPU):
+
+É o “cérebro” do computador.
+
+Responsável por executar instruções e processar dados.
+
+Divide-se em:
+
+ULA (Unidade Lógica e Aritmética): realiza operações matemáticas e lógicas.
+
+UC (Unidade de Controle): interpreta e coordena as instruções.
+
+Registradores: pequenas memórias internas de alta velocidade.
+
+Memória:
+
+Armazena dados e programas temporária ou permanentemente.
+
+Tipos principais:
+
+RAM: memória volátil usada durante a execução.
+
+ROM: contém instruções fixas do sistema.
+
+Cache: memória ultrarrápida dentro do processador.
+
+Armazenamento secundário: HDs, SSDs e mídias externas.
+
+Dispositivos de Entrada e Saída (I/O):
+
+Entrada: teclado, mouse, microfone, sensores.
+
+Saída: monitor, impressora, alto-falantes.
+
+Permitem a comunicação entre o usuário e o sistema.
+
+🔹 O ciclo de instrução
+O funcionamento da CPU segue um ciclo conhecido como Ciclo de Máquina ou Ciclo de Instrução, composto por três etapas:
+
+Busca (Fetch): a instrução é buscada na memória.
+
+Decodificação (Decode): a CPU interpreta o comando.
+
+Execução (Execute): a instrução é executada e o resultado é armazenado.
+
+Esse processo ocorre milhões ou bilhões de vezes por segundo, dependendo da capacidade do processador.
+
+🔹 Tipos de Arquitetura
+
+Arquitetura Von Neumann:
+
+Usa a mesma memória para dados e instruções.
+
+Mais simples e usada na maioria dos computadores pessoais.
+
+Arquitetura Harvard:
+
+Separa memória de dados e memória de instruções, o que aumenta o desempenho.
+
+Usada em microcontroladores e sistemas embarcados.
+
+🔹 Aplicações práticas:
+
+Desenvolvimento de hardware e processadores;
+
+Otimização de desempenho em softwares;
+
+Inteligência Artificial e processamento paralelo (GPUs, TPUs);
+
+Robótica, IoT e automação industrial;
+
+Entendimento do funcionamento de linguagens de programação em baixo nível.
+
+🔹 Curiosidades:
+
+O termo “arquitetura de computadores” foi popularizado por John von Neumann, em 1945.
+
+O primeiro computador eletrônico, ENIAC, pesava 30 toneladas e tinha mais de 17 mil válvulas.
+
+Hoje, um smartphone moderno supera em desempenho os supercomputadores das décadas passadas.
+
+🔹 Resumo:
+A Arquitetura de Computadores é o elo entre hardware e software, unindo conceitos de eletrônica, lógica e programação.
+Compreender essa estrutura é essencial para quem deseja entender como a tecnologia realmente funciona por dentro — e como projetar sistemas mais rápidos e inteligentes.
+
+
+###SEMANA 04
  **CONTEÚDO:** ESTRUTURA DOS SISTEMAS OPERACIONAIS
 
  **MATERIAL 1**
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/yjfB-asZVF4?si=Yevi1QHs-XLBab_9
- **DESCRIÇÃO:** O que é um sistema operacional e exemplos 
+ **DESCRIÇÃO:** O que é um sistema operacional e exemplos
 
  **MATERIAL 2**
  **TIPO:** VIDEO
@@ -667,10 +2422,122 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1m_GkaImYUO2NdS_yPFpKu66IEW2qwZ-4/view?usp=drive_link
  **DESCRIÇÃO:** SISTEMAS OPERACIONAIS
 
+ **CONTEÚDO EXTRA - SEMANA 04 **
+ **TIPO:** Texto
+ **TEMA:** ESTRUTURA DOS SISTEMAS OPERACIONAIS
+ **CONTEÚDO:** Nesta semana, abordaremos a Estrutura dos Sistemas Operacionais, entendendo como eles são organizados internamente e como gerenciam os recursos do computador — processador, memória, dispositivos e programas.
+O sistema operacional (SO) é o “cérebro organizacional” da máquina, responsável por coordenar todas as atividades e permitir que o usuário interaja com o hardware de forma simples e eficiente.
+
+🔹 O que é um Sistema Operacional (SO)
+O Sistema Operacional é um conjunto de programas que atua como intermediário entre o usuário e o hardware.
+Ele controla a execução dos programas, aloca recursos, gerencia arquivos, memória, dispositivos e permite a comunicação entre software e hardware.
+
+Exemplos de sistemas operacionais: Windows, Linux, macOS, Android, iOS.
+
+🔹 Funções principais do Sistema Operacional:
+
+Gerenciamento de Processos:
+
+Controla a execução dos programas, definindo quais tarefas serão executadas e em que ordem.
+
+Faz o escalonamento da CPU, garantindo que cada processo receba tempo de execução.
+
+Gerenciamento de Memória:
+
+Controla a alocação e liberação da memória RAM para os programas.
+
+Evita conflitos e melhora o desempenho geral.
+
+Gerenciamento de Dispositivos:
+
+Administra os dispositivos de entrada e saída (teclado, impressora, mouse etc.).
+
+Usa drivers para traduzir comandos do sistema em ações de hardware.
+
+Gerenciamento de Arquivos:
+
+Organiza dados e programas em estruturas de diretórios.
+
+Define permissões de acesso, leitura e escrita.
+
+Gerenciamento de Usuários e Segurança:
+
+Controla quem acessa o sistema, aplicando autenticação e níveis de permissão.
+
+Protege contra acessos indevidos e falhas.
+
+🔹 Estrutura Interna de um Sistema Operacional
+
+Os sistemas operacionais podem ser organizados de diferentes formas, chamadas de arquiteturas ou estruturas:
+
+Monolítica:
+
+Todos os serviços do SO (gerenciamento de memória, arquivos, dispositivos, etc.) estão integrados em um único bloco de código.
+
+Vantagem: mais rápida.
+
+Desvantagem: difícil de manter e atualizar.
+
+Exemplo: versões antigas do UNIX e MS-DOS.
+
+Em Camadas (Layered):
+
+O sistema é dividido em camadas hierárquicas, onde cada uma depende da anterior.
+
+Facilita a manutenção e o isolamento de erros.
+
+Exemplo: THE System, Windows NT.
+
+Microkernel:
+
+Apenas as funções essenciais ficam no núcleo (kernel), como gerenciamento de processos e comunicação.
+
+Os outros serviços (drivers, sistemas de arquivos) ficam fora do kernel.
+
+Mais seguro e modular.
+
+Exemplo: Minix, macOS, QNX.
+
+Máquinas Virtuais:
+
+Permitem rodar múltiplos sistemas operacionais sobre uma mesma máquina física.
+
+Exemplo: VMware, VirtualBox, Hyper-V.
+
+🔹 Componentes principais do Sistema Operacional:
+
+Kernel: núcleo central que controla todo o hardware.
+
+Shell: interface que interpreta os comandos do usuário.
+
+Sistema de Arquivos: organiza e gerencia os dados armazenados.
+
+Gerenciadores: módulos que controlam memória, processos, dispositivos e usuários.
+
+🔹 Modos de operação:
+
+Modo Usuário: limita o acesso a recursos críticos, usado por aplicativos.
+
+Modo Kernel: possui controle total do sistema, usado pelo SO.
+
+🔹 Curiosidades:
+
+O Linux é um dos sistemas operacionais mais usados em servidores e dispositivos IoT.
+
+O Windows é dominante em desktops, enquanto o Android reina nos smartphones.
+
+O conceito de kernel modular revolucionou a forma de atualizar sistemas sem precisar reiniciar completamente o computador.
+
+🔹 Resumo:
+A Estrutura dos Sistemas Operacionais define como o sistema é organizado, como ele se comunica com o hardware e como garante a execução segura e eficiente dos programas.
+Compreender essa estrutura é essencial para quem estuda Arquitetura de Computadores, Engenharia de Software e Inteligência Artificial, pois ela revela como o computador realmente trabalha “por trás da tela”.
+
+---
+
 ##CICLO: 02
 
 ###SEMANA 05
- **CONTEÚDO:**
+ **CONTEÚDO:** SISTEMAS DE ARQUIVOS
 
  **MATERIAL 1**
  **TIPO:** VIDEO
@@ -681,6 +2548,104 @@ Ciclo 1; Avaliação 360°; 9,30;
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1SPakkYbSAtFNshpog1_-aQbZYrCZHDfE/view?usp=drive_link
  **DESCRIÇÃO:** SISTEMA DE ARQUIVOS E INTRODUÇÃO AO LINUX
+
+ **CONTEÚDO EXTRA - SEMANA 05**
+ **TIPO:** Texto
+ **TEMA:**SISTEMAS DE ARQUIVOS
+ **CONTEÚDO:** Nesta semana, estudaremos os Sistemas de Arquivos, um dos componentes mais importantes de um Sistema Operacional.
+Eles são responsáveis por organizar, armazenar, recuperar e controlar o acesso aos dados dentro dos dispositivos de armazenamento — como HDs, SSDs, pendrives e cartões de memória.
+
+Compreender como funcionam os sistemas de arquivos é essencial para entender como o computador “enxerga” e administra suas informações.
+
+🔹 O que é um Sistema de Arquivos?
+Um Sistema de Arquivos (File System) é o método e a estrutura de dados que um sistema operacional utiliza para armazenar e gerenciar arquivos em um dispositivo de armazenamento.
+Ele define como os dados são organizados em pastas, como são acessados e como são protegidos.
+
+Sem um sistema de arquivos, o armazenamento seria apenas um grande bloco de dados sem estrutura, impossibilitando identificar onde começa e termina cada arquivo.
+
+🔹 Funções principais de um Sistema de Arquivos:
+
+Organização: cria uma estrutura lógica (pastas, subpastas e arquivos).
+
+Identificação: cada arquivo recebe um nome e uma extensão (.txt, .jpg, .py).
+
+Controle de acesso: define quem pode ler, gravar, executar ou excluir arquivos.
+
+Gerenciamento de espaço: controla quais blocos de memória estão livres ou ocupados.
+
+Recuperação de dados: permite localizar e abrir arquivos de forma eficiente.
+
+Segurança: protege informações contra acessos indevidos ou perdas.
+
+🔹 Estrutura interna de um Sistema de Arquivos:
+
+Os sistemas de arquivos geralmente são divididos em partes:
+
+Boot Block: contém as instruções de inicialização do sistema.
+
+Superblock: guarda informações sobre o próprio sistema de arquivos (tamanho, número de blocos, área livre etc.).
+
+Inodes (ou FCB – File Control Blocks): estruturas que armazenam metadados dos arquivos (tamanho, dono, permissões, localização).
+
+Área de Dados: local onde o conteúdo real dos arquivos é gravado.
+
+🔹 Tipos de Sistemas de Arquivos mais comuns:
+
+FAT (File Allocation Table)
+
+Usado em dispositivos simples (pendrives, cartões SD).
+
+Estrutura leve, mas com limitações de tamanho.
+
+Versões: FAT16, FAT32, exFAT.
+
+NTFS (New Technology File System)
+
+Padrão do Windows.
+
+Suporta grandes volumes de dados, permissões de usuário, criptografia e registro de logs.
+
+EXT (Extended File System)
+
+Usado no Linux (EXT2, EXT3, EXT4).
+
+Suporta journaling, controle de permissões, links simbólicos e recuperação mais rápida após falhas.
+
+HFS+ / APFS (Apple File Systems)
+
+Usados pelo macOS.
+
+Foco em velocidade, integridade de dados e criptografia.
+
+ReFS (Resilient File System)
+
+Sistema mais recente da Microsoft, voltado para alta disponibilidade e tolerância a falhas, usado em servidores e data centers.
+
+🔹 Journaling — o “diário” dos sistemas modernos:
+Muitos sistemas modernos (como NTFS, EXT4 e APFS) utilizam o journaling, um recurso que registra as alterações antes de executá-las.
+Isso evita corrupção de dados em caso de falhas ou quedas de energia.
+
+🔹 Sistemas de Arquivos em Rede:
+Além dos sistemas locais, existem também sistemas voltados para o armazenamento em rede, como:
+
+NFS (Network File System): usado em redes Linux/Unix.
+
+SMB/CIFS: padrão usado pelo Windows.
+
+DFS (Distributed File System): permite dividir o armazenamento em vários servidores como se fosse um só.
+
+🔹 Curiosidades:
+
+O NTFS pode armazenar arquivos de até 16 TB em partições de até 256 TB.
+
+O EXT4, usado no Linux, pode lidar com volumes de até 1 exabyte.
+
+Em sistemas de smartphones, o F2FS foi projetado especialmente para memórias flash, otimizando a velocidade de leitura e gravação.
+
+🔹 Resumo:
+O Sistema de Arquivos é o responsável pela estrutura lógica do armazenamento digital, organizando dados, controlando o acesso e garantindo a integridade das informações.
+Ele é o elo fundamental entre hardware (discos e memórias) e software (usuários e programas), sendo essencial para o funcionamento eficiente de qualquer sistema operacional.
+
 
 ###SEMANA 06
  **CONTEÚDO:** SISTEMA LINUX
@@ -693,12 +2658,140 @@ Ciclo 1; Avaliação 360°; 9,30;
  **MATERIAL 2**
  **TIPO:** VIDEO
  **LINK:** https://youtu.be/6FW3L-NePUI?si=oIWec1HTd4z3b9k3
- **DESCRIÇÃO:** WSL 2 (O Linux definitivamente faz parte do Windows) 
+ **DESCRIÇÃO:** WSL 2 (O Linux definitivamente faz parte do Windows)
 
  **MATERIAL 3**
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/122_dlEN730n-nrr4Qi-v_GbZUBHiQ2Gk/view?usp=drive_link
  **DESCRIÇÃO:** INTRODUÇÃO AO LINUX E WSL
+
+ **CONTEÚDO EXTRA - SEMANA 06**
+ **TIPO:** Texto
+ **TEMA:** SISTEMA LINUX E WSL
+ **CONTEÚDO:** Nesta semana, estudaremos o Sistema Linux, um dos sistemas operacionais mais poderosos, seguros e flexíveis do mundo.
+O Linux está presente em computadores, servidores, smartphones, supercomputadores, roteadores e até sistemas embarcados.
+Além disso, veremos também o WSL (Windows Subsystem for Linux) — uma ferramenta que une o melhor do Linux e do Windows no mesmo ambiente.
+
+🔹 O que é o Linux?
+O Linux é um sistema operacional de código aberto criado por Linus Torvalds, em 1991.
+Ele foi inspirado no UNIX, mas é totalmente gratuito e colaborativo.
+Sua estrutura baseia-se em dois elementos principais:
+
+O Kernel: núcleo que gerencia hardware, processos e memória.
+
+As Distribuições (Distros): versões personalizadas do Linux, como Ubuntu, Debian, Fedora, Mint, Arch, Red Hat e muitas outras.
+
+O Linux é usado tanto em servidores e data centers quanto em ambientes de desenvolvimento e aprendizado por sua estabilidade e liberdade de configuração.
+
+🔹 Características principais do Linux:
+
+Código Aberto (Open Source):
+
+Qualquer pessoa pode usar, modificar e distribuir.
+
+Garante transparência e segurança.
+
+Multitarefa e Multiusuário:
+
+Permite executar vários processos e usuários simultaneamente sem conflitos.
+
+Segurança e Estabilidade:
+
+Sistema robusto e altamente protegido contra falhas e vírus.
+
+Desempenho e Eficiência:
+
+Ideal para computadores com poucos recursos e servidores de alto desempenho.
+
+Personalização Completa:
+
+Do kernel à interface gráfica, tudo pode ser ajustado conforme as necessidades.
+
+Comunidade Ativa:
+
+Milhares de desenvolvedores no mundo mantêm e melhoram o sistema constantemente.
+
+🔹 Estrutura do Linux:
+O Linux é composto por camadas:
+
+Kernel: núcleo central do sistema, responsável pelo controle do hardware.
+
+Shell: interface que interpreta comandos digitados pelo usuário.
+
+Sistema de Arquivos: organiza dados em diretórios e subdiretórios.
+
+Ambiente Gráfico (opcional): interfaces como GNOME, KDE ou XFCE.
+
+Aplicativos e Pacotes: ferramentas instaladas conforme o uso (programação, rede, segurança, etc.).
+
+🔹 Distribuições Linux mais populares:
+
+Ubuntu: voltado para iniciantes e desenvolvedores.
+
+Debian: base de muitas outras distribuições.
+
+Fedora: ideal para uso corporativo e inovação.
+
+Kali Linux: voltado para segurança e testes de invasão.
+
+Arch Linux: minimalista e altamente personalizável.
+
+🔹 O que é o WSL (Windows Subsystem for Linux)?
+O WSL é uma tecnologia criada pela Microsoft que permite executar o Linux diretamente dentro do Windows, sem precisar de máquina virtual ou dual boot.
+
+👉 Em outras palavras:
+Você pode instalar e usar distribuições Linux (como Ubuntu, Debian ou Kali) diretamente no Windows, usando o terminal, com acesso completo a ferramentas e comandos Linux.
+
+🔹 Vantagens do WSL:
+
+Integração total com o Windows:
+
+Acesso direto aos arquivos e pastas do Windows pelo Linux e vice-versa.
+
+Sem precisar de máquina virtual:
+
+Roda leve, rápido e ocupa pouco espaço.
+
+Ideal para programadores:
+
+Permite usar Git, Python, Node.js, Docker, e servidores Linux sem sair do Windows.
+
+Compatibilidade com IDEs como PyCharm, VS Code e IntelliJ.
+
+Versão mais recente (WSL 2) usa um kernel Linux real, oferecendo desempenho nativo.
+
+🔹 Como usar o WSL:
+
+Ative o recurso no Windows:
+
+Vá em Painel de Controle → Programas e Recursos → Ativar Recursos do Windows → Subsistema do Windows para Linux.
+
+Instale uma distribuição:
+
+No Microsoft Store, procure “Ubuntu” (ou outra distro) e instale.
+
+Acesse pelo terminal:
+
+Digite wsl no Prompt de Comando ou PowerShell.
+
+Use comandos Linux normalmente:
+
+ls, cd, sudo apt update, python3, etc.
+
+🔹 Curiosidades:
+
+O Android é baseado no kernel Linux.
+
+Mais de 90% dos servidores da internet usam Linux.
+
+Supercomputadores e centros de IA também são baseados nesse sistema.
+
+O WSL facilita o ensino de Linux em ambientes Windows, muito usado em faculdades e empresas.
+
+🔹 Resumo:
+O Linux é um sistema operacional poderoso, aberto e flexível, que se adapta a qualquer necessidade — do uso pessoal à infraestrutura de nuvem.
+Com o WSL, tornou-se possível aprender, programar e desenvolver em Linux sem abandonar o ambiente Windows, unindo o melhor dos dois mundos.
+
 
 ###SEMANA 07
  **CONTEÚDO:** VIRTUALIZAÇÃO
@@ -718,6 +2811,164 @@ Ciclo 1; Avaliação 360°; 9,30;
  **LINK:** https://drive.google.com/file/d/1N0vDYGc8-c4SCfmrOs2Tl5bFmGi3gMoX/view?usp=drive_link
  **DESCRIÇÃO:** INTRODUÇÃO A VIRTUALIZAÇÃO
 
+ **CONTEÚDO EXTRA - SEMANA 07**
+ **TIPO:** Texto
+ **TEMA:** VIRTUALIZAÇÃO
+ **CONTEÚDO:** Nesta semana, estudaremos a Introdução à Virtualização, entendendo o que é, como funciona e por que se tornou uma das bases da computação moderna.
+A virtualização é o que permite que um único computador físico se comporte como vários computadores independentes, otimizando recursos e reduzindo custos.
+
+🔹 O que é Virtualização?
+A virtualização é uma tecnologia que permite criar versões virtuais de recursos físicos, como servidores, sistemas operacionais, redes e dispositivos de armazenamento.
+Em vez de precisar de várias máquinas físicas, a virtualização permite que múltiplos sistemas operacionais rodem ao mesmo tempo em um único hardware.
+💡 Exemplo:
+Um computador com Windows pode executar uma máquina virtual com Linux, outra com macOS e até uma com servidor de banco de dados — tudo ao mesmo tempo, de forma isolada.
+
+🔹 Como funciona a Virtualização:
+O coração da virtualização é o hipervisor, um software que gerencia os recursos físicos (CPU, memória, disco e rede) e os distribui entre as máquinas virtuais (VMs).
+Cada máquina virtual tem:
+
+
+Seu próprio sistema operacional (Windows, Linux, etc.);
+
+
+Programas e configurações independentes;
+
+
+Acesso controlado ao hardware real.
+
+
+
+🔹 Tipos de Virtualização:
+
+
+Virtualização de Servidores:
+
+
+Permite rodar vários servidores virtuais em um único servidor físico.
+
+
+Aumenta a eficiência e reduz custos com hardware.
+
+
+Exemplo: VMware ESXi, Microsoft Hyper-V, Proxmox.
+
+
+
+
+Virtualização de Sistemas Operacionais (Desktop):
+
+
+Cria ambientes isolados dentro de um mesmo computador.
+
+
+Exemplo: VirtualBox, VMware Workstation, WSL (Windows Subsystem for Linux).
+
+
+
+
+Virtualização de Armazenamento:
+
+
+Combina vários dispositivos físicos em um único sistema lógico de armazenamento.
+
+
+
+
+Virtualização de Rede:
+
+
+Cria redes virtuais independentes sobre uma infraestrutura física.
+
+
+Exemplo: SDN (Software Defined Networking).
+
+
+
+
+Virtualização de Aplicações:
+
+
+Permite executar aplicativos em ambientes isolados, sem instalar diretamente no sistema.
+
+
+Exemplo: Docker, Containers, Kubernetes.
+
+
+
+
+
+🔹 Hipervisores — o núcleo da virtualização:
+Os hipervisores são responsáveis por criar e gerenciar máquinas virtuais. Existem dois tipos principais:
+
+
+Tipo 1 (bare-metal): roda direto no hardware, sem sistema operacional intermediário.
+
+
+Exemplo: VMware ESXi, Microsoft Hyper-V Server, Xen.
+
+
+Usado em servidores e data centers.
+
+
+
+
+Tipo 2 (hosted): roda dentro de um sistema operacional existente.
+
+
+Exemplo: VirtualBox, VMware Workstation.
+
+
+Usado em PCs pessoais e ambientes de teste.
+
+
+
+
+
+🔹 Vantagens da Virtualização:
+✅ Redução de custos com hardware físico.
+✅ Melhor aproveitamento dos recursos da máquina.
+✅ Facilidade para criar e restaurar ambientes de teste.
+✅ Maior segurança e isolamento entre sistemas.
+✅ Escalabilidade — ideal para servidores em nuvem.
+✅ Backup e migração simplificados.
+
+🔹 Virtualização e Computação em Nuvem:
+A nuvem (cloud computing) é construída sobre o conceito de virtualização.
+Serviços como AWS, Azure e Google Cloud usam hipervisores para criar e gerenciar máquinas virtuais sob demanda, permitindo que usuários paguem apenas pelo que utilizam.
+Sem a virtualização, a nuvem moderna simplesmente não existiria.
+
+🔹 Diferença entre Virtualização e Containers:
+
+
+Virtualização: cria máquinas virtuais completas, com sistemas operacionais independentes.
+
+
+Containers: compartilham o mesmo kernel do sistema, sendo mais leves e rápidos (ex: Docker).
+
+
+Ambas as tecnologias são complementares — a virtualização garante isolamento total, enquanto os containers oferecem agilidade e eficiência.
+
+🔹 Curiosidades:
+
+
+O termo “virtualização” existe desde os anos 1960, quando a IBM criou sistemas para dividir grandes mainframes em partes menores.
+
+
+Hoje, praticamente todos os servidores modernos utilizam virtualização.
+
+
+Ferramentas como VirtualBox e Hyper-V permitem aprender e praticar virtualização em casa.
+
+
+
+🔹 Resumo:
+A Virtualização é a base da infraestrutura moderna de TI.
+Ela permite que um único computador execute vários sistemas ao mesmo tempo, oferecendo eficiência, segurança e flexibilidade.
+Seja em nuvens, laboratórios, desenvolvimento ou ensino, a virtualização é uma das tecnologias mais indispensáveis da era digital.
+
+Quer que eu acrescente ao final um exemplo prático mostrando como criar uma máquina virtual no VirtualBox ou Hyper-V (passo a passo resumido)? Isso deixaria o conteúdo mChat de voz finalizado VC
+
+
 
 ###SEMANA 08
  **CONTEÚDO:** CONTEINERESE E INTRODUÇÃO AO DOCKERS
@@ -730,8 +2981,134 @@ Ciclo 1; Avaliação 360°; 9,30;
  **MATERIAL 2**
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1sfZ_BdP2Jo2pooMC6oGuVEi1eUtyreyu/view?usp=drive_link
- **DESCRIÇÃO:** Contêineres e Introdução ao
-Docker
+ **DESCRIÇÃO:** Contêineres e Introdução ao Docker
+
+ **CONTEÚDO EXTRA - SEMANA 08**
+ **TIPO:** Texto
+ **TEMA:** CONTEINERESE E INTRODUÇÃO AO DOCKERS
+ **CONTEÚDO:** Nesta semana, vamos estudar Containers e a Introdução ao Docker, tecnologias que revolucionaram a forma como os sistemas e aplicações são criados, executados e distribuídos.
+Os containers permitem executar aplicações isoladas e portáteis, de maneira leve, rápida e eficiente — ideais para desenvolvedores, administradores de sistemas e profissionais de nuvem.
+
+🔹 O que são Containers?
+Um container é um ambiente isolado que contém tudo o que uma aplicação precisa para funcionar: código, bibliotecas, dependências e configurações.
+Diferente das máquinas virtuais, os containers não precisam de um sistema operacional completo, pois compartilham o kernel do sistema hospedeiro.
+
+💡 Em resumo:
+Enquanto uma máquina virtual imita um computador inteiro, um container isola apenas o que a aplicação precisa, tornando-se muito mais leve e rápido.
+
+🔹 Como os Containers funcionam:
+Os containers utilizam tecnologias do sistema operacional (como namespaces e cgroups no Linux) para criar isolamento entre processos.
+Cada container parece um sistema independente, mas na verdade compartilha o mesmo kernel com o host.
+
+Isso permite que centenas de containers sejam executados no mesmo computador sem sobrecarregar o sistema.
+
+🔹 Vantagens dos Containers:
+✅ Leves e rápidos: iniciam em segundos e consomem poucos recursos.
+✅ Portáteis: funcionam da mesma forma em qualquer sistema (Windows, Linux, macOS).
+✅ Isolados: cada container tem seu próprio ambiente, sem interferir nos outros.
+✅ Escaláveis: fáceis de replicar e distribuir em servidores ou nuvens.
+✅ Facilitam o desenvolvimento e a implantação contínua (DevOps).
+
+🔹 Diferença entre Containers e Máquinas Virtuais:
+
+Característica	Containers	Máquinas Virtuais
+Sistema Operacional	Compartilham o kernel do host	Cada VM tem seu próprio SO
+Desempenho	Leves e rápidos	Mais pesadas e lentas
+Isolamento	Processo isolado	Total, via hipervisor
+Início	Segundos	Minutos
+Uso ideal	Desenvolvimento, microserviços, nuvem	Ambientes complexos e legados
+
+🔹 O que é o Docker?
+O Docker é a plataforma mais popular para criar, executar e gerenciar containers.
+Ele automatiza todo o processo — desde o empacotamento da aplicação até sua execução — garantindo que ela funcione da mesma forma em qualquer lugar.
+
+Com o Docker, você pode:
+
+Criar containers com um simples arquivo de configuração (Dockerfile);
+
+Executar comandos simples para iniciar, parar e remover containers;
+
+Compartilhar imagens prontas de aplicações no Docker Hub (repositório oficial).
+
+🔹 Componentes principais do Docker:
+
+Docker Engine:
+
+O motor principal que cria e executa containers.
+
+Docker Image:
+
+Um “modelo” pronto de um container, contendo o sistema e os programas necessários.
+
+Docker Container:
+
+A instância em execução da imagem — como um “clone ativo” da aplicação.
+
+Dockerfile:
+
+Um arquivo de texto com instruções para montar uma imagem personalizada.
+
+Docker Hub:
+
+Plataforma online com milhares de imagens públicas de sistemas e aplicações prontas para uso.
+
+🔹 Exemplo simples de uso:
+
+Instale o Docker no Windows, Linux ou macOS.
+
+Baixe uma imagem pronta:
+
+docker pull ubuntu
+
+
+Execute um container:
+
+docker run -it ubuntu
+
+
+(Esse comando abre um terminal dentro do container Ubuntu.)
+
+Crie sua própria imagem:
+
+Escreva um arquivo chamado Dockerfile com o conteúdo:
+
+FROM python:3.12
+COPY . /app
+WORKDIR /app
+RUN pip install -r requirements.txt
+CMD ["python", "app.py"]
+
+
+E depois construa sua imagem com:
+
+docker build -t minhaaplicacao .
+
+
+🔹 Aplicações do Docker e Containers:
+
+Desenvolvimento: criar ambientes idênticos em qualquer computador.
+
+DevOps: automatizar testes, integrações e implantações.
+
+Servidores: rodar múltiplos serviços isolados em um único host.
+
+Nuvem: base para microserviços, Kubernetes e infraestruturas escaláveis.
+
+🔹 Curiosidades:
+
+O nome Docker vem do termo “dock” (porto), pois ele “embarca” aplicações em containers.
+
+O Docker Hub possui mais de 10 milhões de imagens públicas disponíveis.
+
+A combinação Docker + WSL 2 (no Windows) permite rodar containers Linux com desempenho quase nativo.
+
+🔹 Resumo:
+Os Containers representam uma evolução da virtualização, oferecendo isolamento, rapidez e portabilidade.
+Com o Docker, o processo de criar, empacotar e executar aplicações ficou simples e padronizado.
+Hoje, containers e Docker são ferramentas essenciais para quem deseja trabalhar com nuvem, desenvolvimento de software, IA e DevOps.
+
+Quer que eu acrescente ao final uma introdução rápida ao Docker Compose (para orquestrar múltiplos containers)? É uma continuação natural deste tema e ajuda a entender o próximo nível da virtualização leve.
+
 
 ---
 
@@ -749,6 +3126,12 @@ Docker
  **TIPO:** SLIDE
  **LINK:** https://drive.google.com/file/d/1cPZxkwqzSr5M45JCYKeFr9kbGpbNjWGo/view?usp=drive_link
  **DESCRIÇÃO:** Ambientes Computacionais Modernos
+
+ **CONTEÚDO EXTRA - SEMANA 09 **
+ **TIPO:** Texto
+ **TEMA:** AMBIENTES COMPUTACIONAIS MODERNOS
+ **CONTEÚDO:**
+
 
 
 ###SEMANA 10
@@ -768,6 +3151,99 @@ Docker
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1G3eUNYpLT4fYXE3pA74FJc40opXbgv-4/view?usp=drive_link
  **DESCRIÇÃO:** COMPUTAÇÃO EM NUVEM
+
+ **CONTEÚDO EXTRA - SEMANA 10 **
+ **TIPO:** Texto
+ **TEMA:** COMPUTAÇÃO EM NUVEM
+ **CONTEÚDO:** Nesta semana, vamos explorar o conceito de Ambientes Computacionais Modernos, entendendo como a tecnologia, a infraestrutura e as ferramentas atuais se integram para criar ecossistemas ágeis, escaláveis e inteligentes.
+
+Esses ambientes representam a base sobre a qual aplicações, sistemas e serviços digitais são desenvolvidos, implantados e mantidos atualmente.
+
+🔹 O que são Ambientes Computacionais Modernos?
+São estruturas tecnológicas integradas que combinam recursos de hardware, software, redes, armazenamento e virtualização para fornecer serviços computacionais eficientes e flexíveis.
+
+Eles se destacam por características como:
+
+Virtualização e Containers (para isolamento e portabilidade);
+
+Computação em Nuvem (para escalabilidade sob demanda);
+
+Automação e DevOps (para integração e entrega contínua);
+
+Inteligência Artificial e Big Data (para análise e otimização).
+
+Em resumo, os ambientes modernos são dinâmicos, distribuídos e inteligentes, substituindo os antigos modelos centralizados e rígidos.
+
+🔹 Evolução dos Ambientes Computacionais:
+
+Era	Características
+Mainframes (anos 60–80)	 - Computadores centrais com terminais conectados; processamento centralizado.
+Cliente-Servidor (anos 90) - Computadores pessoais conectados a servidores dedicados.
+Internet e Web (2000–2010) - Ambientes distribuídos, conectados globalmente.
+Nuvem e Virtualização (2010–2020) - Criação de ambientes escaláveis sob demanda.
+Containers, DevOps e IA (2020–atual) - Computação ágil, modular e orientada a dados.
+
+🔹 Componentes de um Ambiente Computacional Moderno:
+
+Computação em Nuvem (Cloud Computing):
+Serviços como AWS, Azure e Google Cloud oferecem infraestrutura, plataforma e software como serviço.
+Isso permite que empresas criem soluções sem precisar manter servidores físicos, pagando apenas pelo uso.
+
+Virtualização e Containers:
+Tornam os ambientes mais eficientes e portáteis, com ferramentas como VMware, VirtualBox e Docker.
+Essas tecnologias possibilitam rodar múltiplos sistemas isolados no mesmo hardware.
+
+DevOps e Automação:
+Integram equipes de desenvolvimento e operação, automatizando testes, implantação e monitoramento.
+Ferramentas comuns: Jenkins, GitHub Actions, Kubernetes, Terraform.
+
+Infraestrutura como Código (IaC):
+A infraestrutura é criada e gerenciada por meio de scripts e arquivos de configuração, garantindo consistência.
+
+Sistemas Operacionais Modernos:
+O Linux domina ambientes de servidores e containers, enquanto o WSL (Windows Subsystem for Linux) integra o ecossistema no Windows.
+
+Inteligência Artificial e Análise de Dados:
+Ambientes modernos incorporam IA, aprendizado de máquina e análise preditiva, aproveitando dados em tempo real.
+
+🔹 Características dos Ambientes Modernos:
+✅ Escalabilidade: adaptam-se automaticamente à demanda.
+✅ Elasticidade: liberam recursos quando não são mais necessários.
+✅ Segurança: camadas de proteção e isolamento de dados.
+✅ Automação: reduz erros humanos e acelera entregas.
+✅ Portabilidade: funcionam em qualquer sistema ou nuvem.
+
+🔹 Exemplo prático:
+Um ambiente computacional moderno pode incluir:
+
+Aplicações rodando em containers Docker;
+
+Gerenciamento via Kubernetes;
+
+Armazenamento em nuvem (como S3 ou Azure Blob);
+
+Pipelines automatizados de integração contínua (CI/CD);
+
+Monitoramento inteligente com IA detectando falhas ou gargalos.
+
+🔹 Benefícios dos Ambientes Computacionais Modernos:
+
+Reduzem custos com infraestrutura física.
+
+Aumentam a velocidade de desenvolvimento.
+
+Melhoram a confiabilidade e a escalabilidade dos sistemas.
+
+Permitem a adoção de novas tecnologias com facilidade.
+
+🔹 Desafios e Cuidados:
+Apesar das vantagens, esses ambientes exigem profissionais capacitados e boa gestão de segurança e custos.
+Além disso, é essencial garantir compatibilidade entre sistemas, monitoramento constante e políticas claras de backup e recuperação.
+
+🔹 Resumo:
+Os Ambientes Computacionais Modernos representam o auge da evolução tecnológica: sistemas inteligentes, flexíveis e integrados que unem virtualização, nuvem, automação e inteligência artificial.
+Eles estão moldando o presente e o futuro da computação, permitindo que empresas e desenvolvedores criem soluções mais rápidas, seguras e inovadoras.
+
 
 ----------------------------------------------------------------
 #FUNDAMENTOS DE ENGENHARIA DE DADOS
@@ -790,6 +3266,127 @@ Docker
  **LINK:** https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link
  **DESCRIÇÃO:** CONTEXTUALIZAR A ENGENHARIA DE DADOS
 
+ **CONTEÚDO EXTRA - SEMANA 01**
+ **TIPO:** Texto
+ **TEMA:** DADOS
+ **CONTEÚDO:** Nesta semana, o foco é compreender os tipos de dados — estruturados, semiestruturados e não estruturados — e como eles se relacionam com o campo da Engenharia de Dados, área essencial para o funcionamento de empresas orientadas por informação e inteligência artificial.
+
+🔹 O que são Dados?
+Dados são informações brutas, registradas a partir de observações, medições ou interações.
+Eles são a matéria-prima da informação e do conhecimento — tudo o que os sistemas computacionais processam, armazenam e analisam.
+
+A forma como esses dados são organizados e interpretados define sua utilidade e complexidade.
+Por isso, eles são classificados em três grandes categorias: estruturados, semiestruturados e não estruturados.
+
+🔸 1. Dados Estruturados
+
+São aqueles organizados de maneira fixa e padronizada, geralmente em tabelas (linhas e colunas).
+Cada campo tem um tipo específico (texto, número, data etc.), o que facilita o armazenamento e a busca.
+
+📊 Exemplos:
+
+Bancos de dados relacionais (MySQL, PostgreSQL, Oracle).
+
+Planilhas Excel.
+
+Tabelas de vendas, registros de clientes, transações financeiras.
+
+💡 Vantagens:
+
+Fáceis de consultar com linguagens como SQL.
+
+Alto desempenho em sistemas transacionais.
+
+Estrutura consistente e previsível.
+
+🚫 Limitações:
+
+Pouca flexibilidade para armazenar dados complexos, como vídeos, áudios ou documentos livres.
+
+🔸 2. Dados Semiestruturados
+
+Possuem organização parcial, com elementos que seguem uma estrutura, mas sem um formato fixo como as tabelas.
+São muito comuns na web e em integrações de sistemas.
+
+📦 Exemplos:
+
+Arquivos JSON, XML, YAML.
+
+Logs de aplicações.
+
+Dados vindos de APIs ou sensores IoT.
+
+💡 Vantagens:
+
+Flexíveis e adaptáveis a diferentes formatos.
+
+Fáceis de transportar entre sistemas.
+
+🚫 Desafios:
+
+Mais complexos de consultar.
+
+Requerem ferramentas específicas de leitura e parsing.
+
+🔸 3. Dados Não Estruturados
+
+São os mais abundantes na era digital — não possuem formato fixo nem estrutura definida.
+Incluem textos livres, imagens, vídeos, áudios, publicações em redes sociais e e-mails.
+
+🎥 Exemplos:
+
+Posts em redes sociais.
+
+Vídeos, fotos, gravações de voz.
+
+E-mails, PDFs, documentos de texto.
+
+💡 Vantagens:
+
+Contêm informações ricas e contextuais.
+
+Essenciais para análises de sentimento, visão computacional e IA.
+
+🚫 Desafios:
+
+Difíceis de armazenar e indexar.
+
+Requerem técnicas de Big Data e Machine Learning para análise.
+
+🔹 Conectando com a Engenharia de Dados
+
+A Engenharia de Dados é a área responsável por coletar, processar, organizar e disponibilizar dados — de qualquer tipo — para que possam ser utilizados por analistas e cientistas de dados.
+
+🔧 Principais atividades do engenheiro de dados:
+
+Criar pipelines de dados (fluxos automáticos de coleta e transformação).
+
+Integrar dados de várias fontes (bancos, APIs, sensores, redes sociais).
+
+Tratar e padronizar dados estruturados, semiestruturados e não estruturados.
+
+Armazenar em Data Lakes e Data Warehouses.
+
+Garantir qualidade, segurança e governança das informações.
+
+🔹 Onde cada tipo de dado entra na Engenharia de Dados:
+Tipo de Dado	Onde é Usado	Ferramentas Comuns
+Estruturado	Bancos relacionais e relatórios empresariais	SQL, PostgreSQL, BigQuery
+Semiestruturado	APIs, logs, integrações	Spark, Kafka, MongoDB
+Não Estruturado	Mídias, documentos, IA	Hadoop, Data Lake, NLP
+🔹 Por que isso é importante hoje?
+
+Vivemos na era do dado — praticamente tudo gera informação: compras, redes sociais, dispositivos inteligentes, sensores, veículos, câmeras, etc.
+
+A Engenharia de Dados organiza esse oceano de informações, tornando possível a criação de modelos de inteligência artificial, painéis de BI, e análises preditivas que orientam decisões estratégicas.
+
+🔹 Resumo:
+Os tipos de dados definem a forma como a informação é armazenada, tratada e analisada.
+Enquanto os dados estruturados são ideais para sistemas tradicionais, os semiestruturados e não estruturados são essenciais para aplicações modernas, como IA e Big Data.
+
+A Engenharia de Dados é a ponte entre esses mundos, garantindo que cada tipo de dado seja coletado, processado e transformado em conhecimento útil.
+
+
 ###SEMANA 02
  **CONTEÚDO:** LEITURA, COLETA E EXPLORAÇÃO DE DADOS
 
@@ -802,6 +3399,135 @@ Docker
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link
  **DESCRIÇÃO:** COLETA E EXPLORAÇÃO DE DADOS EM ARQUIVOS E PLANILHAS
+
+ **CONTEÚDO EXTRA - SEMANA 02 **
+ **TIPO:** Texto
+ **TEMA:** LEITURA, COLETA E EXPLORAÇÃO DE DADOS
+ **CONTEÚDO:** Nesta semana, vamos estudar um dos pilares da Engenharia e da Ciência de Dados: Leitura, Coleta e Exploração de Dados.
+Essas três etapas formam a base de qualquer análise ou modelo preditivo, pois permitem compreender de onde vêm os dados, como são estruturados e quais informações podem ser extraídas deles.
+
+🔹 1. Leitura de Dados
+
+A leitura de dados é o processo de importar informações de diferentes fontes para um ambiente de análise, como Python, R ou plataformas de BI.
+
+Esses dados podem estar em diversos formatos:
+
+Estruturados: tabelas, planilhas, bancos de dados SQL.
+
+Semiestruturados: JSON, XML, arquivos de log.
+
+Não estruturados: textos, imagens, áudios, vídeos.
+
+💡 Principais formatos de leitura em Python:
+
+import pandas as pd
+
+# Leitura de arquivo CSV
+df = pd.read_csv("dados.csv")
+
+# Leitura de arquivo Excel
+df = pd.read_excel("planilha.xlsx")
+
+# Leitura de arquivo JSON
+df = pd.read_json("dados.json")
+
+
+Essas funções fazem parte da biblioteca Pandas, amplamente usada para manipulação e análise de dados.
+
+🔹 2. Coleta de Dados
+
+A coleta de dados é o ato de obter informações de diferentes fontes, de forma manual ou automatizada.
+É o primeiro passo de qualquer projeto de dados e pode ocorrer em diversos contextos:
+
+📦 Fontes comuns de coleta:
+
+APIs públicas e privadas (como Twitter, OpenWeather, Google Maps).
+
+Bancos de dados corporativos.
+
+Web Scraping (extração de informações de sites).
+
+Sensores IoT e logs de sistemas.
+
+Arquivos enviados manualmente (CSV, Excel, JSON, etc.).
+
+💡 Ferramentas e bibliotecas úteis:
+
+requests → para coletar dados de APIs.
+
+BeautifulSoup e Selenium → para web scraping.
+
+PySpark → para coletar dados em larga escala.
+
+🧠 Boas práticas:
+
+Validar a origem e confiabilidade dos dados.
+
+Garantir permissão legal e ética para a coleta.
+
+Armazenar os dados de forma organizada (data lake, bancos, diretórios).
+
+🔹 3. Exploração de Dados (EDA - Exploratory Data Analysis)
+
+A exploração de dados consiste em compreender o conteúdo e as características do conjunto de dados coletados.
+É uma etapa analítica, onde o profissional busca identificar padrões, inconsistências, valores ausentes e insights iniciais.
+
+📊 Etapas da análise exploratória:
+
+Entender a estrutura: número de colunas, tipos de dados, registros.
+
+df.info()
+df.describe()
+
+
+Verificar valores ausentes e duplicados:
+
+df.isnull().sum()
+df.duplicated().sum()
+
+
+Explorar distribuições e relações:
+
+df.hist()
+df.corr()
+
+
+Visualizar padrões:
+Gráficos ajudam a compreender tendências e relações entre variáveis.
+Ferramentas: Matplotlib, Seaborn, Plotly.
+
+💬 Exemplo de insight:
+
+Ao explorar os dados de vendas, podemos descobrir que um determinado produto tem alta demanda apenas em certos períodos do ano — informação valiosa para planejamento logístico e marketing.
+
+🔹 Por que essas etapas são importantes?
+
+Sem uma boa leitura, coleta e exploração, qualquer análise pode ser enviesada ou incorreta.
+Essas etapas garantem:
+✅ Qualidade e consistência dos dados.
+✅ Identificação de erros antes de análises complexas.
+✅ Entendimento profundo do contexto e das relações entre variáveis.
+
+🔹 Conexão com a Engenharia de Dados
+
+Na Engenharia de Dados, essas etapas fazem parte do processo conhecido como pipeline de dados, que envolve:
+
+Ingestão (coleta e leitura);
+
+Transformação (limpeza e padronização);
+
+Armazenamento (data lakes e data warehouses);
+
+Disponibilização (para analistas e cientistas de dados).
+
+Esses pipelines automatizados garantem que os dados estejam sempre atualizados, confiáveis e prontos para análise.
+
+🔹 Resumo:
+
+A leitura, coleta e exploração de dados são etapas essenciais no ciclo de vida da informação.
+São elas que transformam dados brutos em conhecimento e permitem decisões baseadas em evidências.
+Com ferramentas modernas e boas práticas, o profissional de dados consegue transformar informações dispersas em valor estratégico para empresas e projetos.
+
 
 ###SEMANA 03
  **CONTEÚDO:** BANCO DE DADOS E COLETA DE DADOS
@@ -821,17 +3547,238 @@ Docker
  **LINK:** https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link
  **DESCRIÇÃO:** COLETA DE DADOS EM BANCOS RELACIONAIS E NOSQL
 
+ **CONTEÚDO EXTRA - SEMANA 03**
+ **TIPO:** Texto
+ **TEMA:** BANCO DE DADOS E COLETA DE DADOS
+ **CONTEÚDO:** Nesta semana, vamos compreender como os Bancos de Dados se relacionam com a Coleta de Dados, formando a base da organização da informação em qualquer sistema moderno.
+Esses dois conceitos são fundamentais para a Engenharia de Dados e para o funcionamento de aplicações que dependem de informações estruturadas e seguras.
+
+🔹 O que é um Banco de Dados?
+
+Um banco de dados (BD) é um conjunto organizado de informações armazenadas de forma eletrônica, com o objetivo de facilitar o acesso, a atualização e o gerenciamento dos dados.
+
+Os bancos de dados são administrados por sistemas chamados SGBDs (Sistemas de Gerenciamento de Banco de Dados), que controlam a criação, a leitura, a atualização e a exclusão de informações — o famoso conjunto de operações CRUD (Create, Read, Update, Delete).
+
+💡 Exemplos de SGBDs populares:
+
+Relacionais (SQL): MySQL, PostgreSQL, Oracle, SQL Server.
+
+Não Relacionais (NoSQL): MongoDB, Cassandra, Redis, Firebase.
+
+🔹 Bancos de Dados Relacionais (SQL)
+
+São os bancos mais tradicionais. Armazenam dados em tabelas com linhas e colunas, seguindo uma estrutura bem definida.
+Usam a linguagem SQL (Structured Query Language) para consultas e manipulação de dados.
+
+📊 Exemplo de tabela (Clientes):
+
+ID	Nome	Idade	Cidade
+1	Ana Souza	28	Goiânia
+2	Carlos Lima	35	Anápolis
+
+📜 Exemplo de consulta SQL:
+
+SELECT Nome, Cidade FROM Clientes WHERE Idade > 30;
+
+
+✅ Vantagens:
+
+Estrutura organizada e consistente.
+
+Suporte a transações seguras.
+
+Excelente para sistemas empresariais e financeiros.
+
+🚫 Desvantagens:
+
+Pouco flexível para dados sem estrutura (como imagens, vídeos e textos livres).
+
+🔹 Bancos de Dados Não Relacionais (NoSQL)
+
+Foram criados para lidar com grandes volumes de dados e formatos variados.
+Em vez de tabelas, armazenam dados como documentos, pares chave-valor, grafos ou colunas.
+
+📦 Exemplo (JSON – MongoDB):
+
+{
+  "nome": "Ana Souza",
+  "idade": 28,
+  "cidade": "Goiânia"
+}
+
+
+💡 Tipos de bancos NoSQL:
+
+Documentos: MongoDB, CouchDB.
+
+Chave-valor: Redis.
+
+Colunar: Cassandra.
+
+Grafos: Neo4j.
+
+✅ Vantagens:
+
+Alta performance e escalabilidade.
+
+Ideal para dados semiestruturados e não estruturados.
+
+Muito usado em aplicações web e big data.
+
+🚫 Desvantagens:
+
+Menos padronização e consistência que os bancos SQL.
+
+🔹 A Relação entre Coleta e Banco de Dados
+
+Após coletar dados de diversas fontes — como APIs, sensores, planilhas ou web scraping — é essencial armazená-los de forma estruturada.
+Os bancos de dados são justamente o destino final desses dados, permitindo:
+
+Armazenamento persistente;
+
+Organização e padronização;
+
+Consulta eficiente;
+
+Segurança e controle de acesso.
+
+🧩 Fluxo comum:
+
+Coleta: dados vêm de APIs, formulários, sistemas IoT, logs, etc.
+
+Tratamento: os dados são limpos e transformados (ETL/ELT).
+
+Armazenamento: enviados para um banco de dados relacional ou NoSQL.
+
+Consulta e Análise: usados por cientistas, analistas ou aplicações.
+
+🔹 Ferramentas e Tecnologias Usadas:
+
+SQL + Python: integração com bibliotecas como sqlite3, SQLAlchemy e pymysql.
+
+NoSQL + APIs: integração com pymongo (para MongoDB) ou firebase_admin (para Firebase).
+
+ETL Tools: Apache Airflow, Talend, Pentaho.
+
+💻 Exemplo prático com Python (SQLite):
+
+import sqlite3
+
+# Criar banco e tabela
+con = sqlite3.connect('empresa.db')
+cur = con.cursor()
+cur.execute("CREATE TABLE IF NOT EXISTS clientes (id INTEGER, nome TEXT, cidade TEXT)")
+
+# Inserir dados
+cur.execute("INSERT INTO clientes VALUES (1, 'João', 'Anápolis')")
+con.commit()
+
+# Consultar dados
+for row in cur.execute("SELECT * FROM clientes"):
+    print(row)
+
+🔹 Conexão com a Engenharia de Dados
+
+Na Engenharia de Dados, os bancos de dados são o centro da arquitetura.
+Eles recebem os dados coletados, passam por processos de transformação e alimentam Data Warehouses e Data Lakes.
+
+🔧 O engenheiro de dados precisa dominar:
+
+Modelagem de dados (entidades, relacionamentos e chaves).
+
+Criação de pipelines de ingestão.
+
+Otimização de consultas e índices.
+
+Integração entre bancos SQL e NoSQL.
+
+🔹 Resumo:
+
+Os Bancos de Dados são essenciais para armazenar e organizar informações coletadas de diversas fontes.
+A Coleta de Dados é o primeiro passo do ciclo, garantindo que as informações cheguem de forma confiável ao sistema.
+Juntos, esses dois processos sustentam toda a estrutura da Engenharia de Dados, permitindo análises, integrações e tomadas de decisão inteligentes.
+
+
 ###SEMANA 04
- **CONTEÚDO:** INGESTÃO DE DADOS 
+ **CONTEÚDO:** INGESTÃO DE DADOS
 
  **MATERIAL 1**
  **TIPO:** SLIDE
  **LINK:** https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link
  **DESCRIÇÃO:**APROFUNDAMENTO EM INGESTÃO DE DADOS
 
+ **CONTEÚDO EXTRA - SEMANA 04**
+ **TIPO:** Texto
+ **TEMA:** INGESTÃO DE DADOS
+ **CONTEÚDO:** Nesta semana, o foco será a Ingestão de Dados, uma das etapas mais importantes do ciclo de vida da informação em sistemas de análise e Big Data.
+Ela é responsável por trazer os dados de diversas fontes para dentro do ambiente de processamento, onde serão limpos, transformados e utilizados em relatórios, modelos ou aplicações.
+
+🔹 O que é Ingestão de Dados?
+
+A Ingestão de Dados é o processo de importar, mover e integrar dados de várias origens — bancos de dados, APIs, planilhas, sensores IoT, logs de sistemas, entre outros — para um destino central, como um Data Lake, Data Warehouse ou pipeline de processamento.
+
+Ela é o primeiro passo da engenharia de dados moderna, garantindo que as informações certas cheguem ao lugar certo, no formato certo e no tempo certo.
+
+🔹 Principais Tipos de Ingestão de Dados:
+
+Ingestão em Lote (Batch):
+
+Os dados são coletados e enviados em blocos, de tempos em tempos (por exemplo, uma vez por dia ou por hora).
+
+Usada quando não há necessidade de atualização em tempo real.
+
+💡 Exemplo: importar relatórios diários de vendas para um banco analítico.
+
+Ingestão em Tempo Real (Streaming):
+
+Os dados são enviados continuamente conforme são gerados.
+
+Ideal para sistemas que exigem monitoramento e decisões instantâneas, como detecção de fraudes ou análise de tráfego.
+
+💡 Exemplo: captar dados de sensores ou mensagens de usuários em tempo real.
+
+Ingestão Híbrida:
+
+Combina batch e streaming.
+
+Muito utilizada em arquiteturas modernas que precisam de dados consolidados (batch) e eventos recentes (stream).
+
+🔹 Ferramentas e Tecnologias Comuns:
+
+Apache Kafka: para ingestão e transmissão em tempo real.
+
+Apache NiFi: para automação de fluxos de dados.
+
+AWS Glue / Azure Data Factory / Google Dataflow: soluções em nuvem para pipelines gerenciados.
+
+Python + Pandas: em projetos menores ou protótipos, pode-se usar scripts para ingestão manual.
+
+🔹 Desafios da Ingestão de Dados:
+
+Garantir qualidade (dados completos, sem duplicidade).
+
+Lidar com formatos diferentes (CSV, JSON, XML, bancos SQL e NoSQL).
+
+Garantir segurança e conformidade (LGPD e políticas de privacidade).
+
+Manter disponibilidade e resiliência dos pipelines.
+
+🔹 Na Prática da Engenharia de Dados:
+
+A ingestão é o primeiro elo do pipeline de dados.
+Após ela, os dados passam por etapas de limpeza, transformação (ETL/ELT) e, por fim, são armazenados em estruturas analíticas.
+Sem uma ingestão bem planejada, todo o processo posterior fica comprometido — é como tentar construir um prédio com material defeituoso.
+
+🧠 Resumo Final:
+
+A Ingestão de Dados é a porta de entrada da informação nas empresas modernas.
+Ela conecta sistemas diversos, garante o fluxo contínuo de dados e serve de base para análises, relatórios e modelos de Inteligência Artificial.
+Uma boa estratégia de ingestão é aquela que equilibra desempenho, custo e confiabilidade, permitindo que o dado esteja disponível, acessível e útil.
+
+
 ##CICLO: 02
 
-###SEMANA 05 
+###SEMANA 05
  **CONTEÚDO:** ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHÃO)
 
  **MATERIAL 1**
@@ -849,6 +3796,75 @@ Docker
  **LINK:** https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link
  **DESCRIÇÃO:** COLETA DE DADOS
 
+ **CONTEÚDO EXTRA - SEMANA 05**
+ **TIPO:** Texto
+ **TEMA:** ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHÃO)
+ **CONTEÚDO:** Nesta semana, estudaremos a Arquitetura de Dados e suas Camadas — Modelo Medalhão, um conceito moderno e essencial para a organização e a governança de dados em larga escala.
+Essa arquitetura é amplamente utilizada em Data Lakes e Data Lakehouses, especialmente em plataformas como Databricks, Azure, AWS e GCP, por sua clareza, escalabilidade e controle de qualidade.
+
+🔹 O que é Arquitetura de Dados?
+
+A Arquitetura de Dados define como os dados são coletados, processados, armazenados e disponibilizados dentro de uma organização.
+Ela funciona como o “esqueleto” que sustenta o ecossistema de dados, garantindo qualidade, segurança e eficiência no fluxo de informações.
+
+🔹 O Modelo Medalhão (Medallion Architecture):
+
+O Modelo Medalhão organiza os dados em camadas progressivas de qualidade e tratamento, representadas por três níveis principais:
+
+🥉 Camada Bronze (Dados Brutos):
+
+É a primeira camada, onde os dados são armazenados exatamente como chegam da fonte, sem limpeza ou transformação.
+
+Contém erros, duplicidades e formatos variados (CSV, JSON, logs, APIs etc.).
+
+Serve como registro histórico e ponto de auditoria.
+
+💡 Exemplo: dados de sensores IoT ou arquivos de logs recebidos diariamente.
+
+🥈 Camada Prata (Dados Tratados):
+
+Aqui os dados passam por limpeza, padronização e integração.
+
+Os diferentes formatos são unificados, erros são corrigidos e os dados começam a ganhar estrutura e consistência.
+
+É a camada usada por analistas e engenheiros para modelagem e validação.
+
+💡 Exemplo: tabelas de clientes, produtos e vendas integradas e com nomes padronizados.
+
+🥇 Camada Ouro (Dados Prontos para Consumo):
+
+Contém dados refinados e otimizados para uso direto em dashboards, relatórios e modelos de Machine Learning.
+
+Possui alta confiabilidade e desempenho.
+
+💡 Exemplo: visualizações no Power BI, métricas de desempenho ou modelos preditivos.
+
+🔹 Benefícios da Arquitetura em Camadas (Medalhão):
+
+Rastreabilidade completa: é possível acompanhar cada transformação do dado.
+
+Maior qualidade e consistência: os dados passam por níveis de verificação antes do uso.
+
+Segurança e governança: dados sensíveis podem ser controlados em cada etapa.
+
+Escalabilidade: permite o crescimento do volume de dados sem comprometer o desempenho.
+
+Reutilização: as camadas intermediárias podem alimentar diversos projetos ao mesmo tempo.
+
+🔹 Aplicação na Engenharia de Dados:
+
+Na prática, o engenheiro de dados cria pipelines automatizados que movem as informações entre as camadas:
+
+Da ingestão (Bronze) → para a transformação (Prata) → até a entrega (Ouro).
+Esses pipelines são construídos com ferramentas como Apache Spark, Databricks, Airflow, Glue, Azure Synapse ou scripts em Python e SQL.
+
+🧠 Resumo Final:
+
+A Arquitetura Medalhão é uma forma moderna e eficiente de gerenciar dados em larga escala.
+Ela garante que a jornada do dado — da origem ao insight — seja organizada, segura e transparente.
+Seguir esse modelo permite às empresas transformar dados crus em informações valiosas, sustentando decisões estratégicas e soluções baseadas em IA.
+
+
 ###SEMANA 06
  **CONTEÚDO:** LIMPEZA DE DADOS
 
@@ -862,6 +3878,87 @@ Docker
  **LINK:** https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link
  **DESCRIÇÃO:** LIMPEZA E PREPARAÇÃO DE DADOS
 
+ **CONTEÚDO EXTRA - SEMANA **
+ **TIPO:** Texto
+ **TEMA:** LIMPEZA DE DADOS
+ **CONTEÚDO:** Nesta semana, o foco é a Limpeza de Dados, etapa fundamental dentro do processo de engenharia de dados e ciência de dados.
+Ela garante que os dados coletados estejam consistentes, corretos e prontos para análise, evitando decisões equivocadas ou resultados enganosos.
+
+🔹 O que é Limpeza de Dados?
+
+A Limpeza de Dados é o processo de identificação, correção ou remoção de inconsistências, erros e valores ausentes nos conjuntos de dados.
+Sem essa etapa, dados brutos podem gerar informações imprecisas, comprometendo relatórios, dashboards e modelos preditivos.
+
+🔹 Principais problemas encontrados nos dados:
+
+Valores ausentes (Missing Values): campos vazios ou nulos.
+
+Duplicidades: registros repetidos que podem inflar resultados.
+
+Dados inconsistentes: formatos diferentes para o mesmo tipo de informação (ex.: datas ou nomes).
+
+Erros de digitação ou entrada manual: “João” e “Jão” sendo tratados como pessoas diferentes.
+
+Valores fora do intervalo esperado: números negativos em quantidade de vendas, idades impossíveis, etc.
+
+Dados irrelevantes: informações que não contribuem para o objetivo da análise.
+
+🔹 Técnicas de Limpeza de Dados:
+
+Remoção de duplicatas:
+
+import pandas as pd
+df = df.drop_duplicates()
+
+
+Preenchimento de valores ausentes:
+
+Substituir por média, mediana ou moda:
+
+df['idade'].fillna(df['idade'].mean(), inplace=True)
+
+
+Correção de formatos e padronização:
+
+Unificar datas, nomes e categorias:
+
+df['data'] = pd.to_datetime(df['data'])
+df['cidade'] = df['cidade'].str.title()
+
+
+Remoção ou correção de outliers:
+
+Detectar valores fora do padrão e tratá-los:
+
+df = df[df['vendas'] >= 0]
+
+
+Filtragem de dados irrelevantes:
+
+Selecionar apenas colunas ou linhas necessárias para a análise.
+
+🔹 Boas práticas na Limpeza de Dados:
+
+Documentar todas as transformações feitas no dataset.
+
+Manter uma cópia do dado bruto (Bronze layer) antes de alterar.
+
+Automatizar processos sempre que possível, garantindo repetibilidade.
+
+Validar os dados após limpeza, conferindo se os problemas foram resolvidos.
+
+🔹 Conexão com a Engenharia de Dados:
+
+Na Arquitetura Medalhão, a limpeza de dados é a principal função da Camada Prata (Silver Layer).
+Ela transforma dados brutos (Bronze) em dados confiáveis e consistentes, prontos para consumo em relatórios ou modelos (Ouro).
+
+🔹 Resumo Final:
+
+A Limpeza de Dados é indispensável para garantir qualidade, precisão e confiabilidade em qualquer projeto de dados.
+Sem essa etapa, decisões estratégicas e análises podem ser inconsistentes ou enganosas.
+Portanto, dominar técnicas de limpeza é essencial para qualquer engenheiro ou analista de dados.
+
+
 ###SEMANA 07
  **CONTEÚDO:** TRATAMENTO DE DADOS
 
@@ -870,7 +3967,86 @@ Docker
  **LINK:** https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing
  **DESCRIÇÃO:** INCONSISTÊNCIA E DUPLICADAS
 
-###SEMANA 08 
+ **CONTEÚDO EXTRA - SEMANA 07**
+ **TIPO:** Texto
+ **TEMA:** TRATAMENTO DE DADOS
+ **CONTEÚDO:** Nesta semana, o foco é o Tratamento de Dados, etapa essencial na Engenharia de Dados, que transforma dados limpos em informações estruturadas e prontas para análise.
+Enquanto a limpeza corrige erros e inconsistências, o tratamento padroniza, transforma e organiza os dados de acordo com os objetivos do negócio.
+
+🔹 O que é Tratamento de Dados?
+
+O Tratamento de Dados é o processo de organizar, transformar, enriquecer e integrar os dados após sua coleta e limpeza, tornando-os utilizáveis para análises, dashboards ou modelos de Machine Learning.
+
+Ele garante que os dados:
+
+Sigam padrões consistentes;
+
+Estejam estruturados de forma adequada;
+
+Possam ser integrados com outras fontes;
+
+Sejam confiáveis e prontos para consumo.
+
+🔹 Principais etapas do tratamento:
+
+Padronização de dados:
+
+Uniformizar formatos de data, moeda, texto e códigos.
+
+Exemplo: transformar datas em “YYYY-MM-DD” ou nomes de cidades para capitalização correta.
+
+Transformações e derivação de variáveis:
+
+Criar novas colunas a partir de dados existentes.
+
+Exemplo: calcular “idade a partir da data de nascimento” ou “média de vendas por mês”.
+
+Integração de dados:
+
+Combinar dados de múltiplas fontes (SQL, NoSQL, APIs, planilhas) em uma visão unificada.
+
+Exemplo: juntar dados de clientes e transações para análise de comportamento de compra.
+
+Normalização e escalonamento:
+
+Ajustar os dados para que estejam em faixas comparáveis (útil para análises estatísticas e Machine Learning).
+
+Enriquecimento de dados:
+
+Adicionar informações externas relevantes, como dados geográficos, econômicos ou demográficos.
+
+🔹 Ferramentas e Tecnologias Comuns:
+
+Python / Pandas / NumPy: manipulação, agregação e transformação de dados.
+
+SQL: integração e transformação de tabelas em bancos relacionais.
+
+ETL Tools: Apache Spark, Airflow, Talend, Azure Data Factory, AWS Glue.
+
+Power Query / BI Tools: transformação de dados diretamente em dashboards.
+
+🔹 Conexão com a Arquitetura Medalhão:
+
+Na camada Prata (Silver Layer), o tratamento consolida os dados limpos da camada Bronze, criando datasets padronizados, consistentes e enriquecidos.
+Esses dados tratados alimentam a Camada Ouro (Gold Layer), pronta para análises estratégicas, relatórios ou modelos preditivos.
+
+🔹 Benefícios do Tratamento de Dados:
+
+Melhoria da qualidade e confiabilidade da informação.
+
+Integração eficiente de múltiplas fontes de dados.
+
+Redução de erros e inconsistências em análises.
+
+Preparação de dados para Machine Learning e Big Data.
+
+🔹 Resumo Final:
+
+O Tratamento de Dados é a etapa que transforma dados limpos em informações estruturadas, integradas e úteis, garantindo que possam ser analisadas com confiança e utilizadas para tomada de decisão, dashboards ou modelos inteligentes.
+É a ponte entre a limpeza e o consumo de dados, consolidando o trabalho de engenharia em resultados aplicáveis.
+
+
+###SEMANA 08
  **CONTEÚDO:**  BANCO DE DADOS
 
  **MATERIAL 1**
@@ -887,6 +4063,90 @@ Docker
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link
  **DESCRIÇÃO:** ARMAZENAMENTO E ORGANIZAÇÃO PARA IA
+
+ **CONTEÚDO EXTRA - SEMANA 08**
+ **TIPO:** Texto
+ **TEMA:** BANCO DE DADOS
+ **CONTEÚDO:** Nesta semana, estudaremos o armazenamento e organização de dados para Inteligência Artificial, explorando quando usar bancos de dados SQL ou NoSQL.
+A forma como os dados são armazenados afeta diretamente a velocidade, a escalabilidade e a eficácia dos modelos de IA, pois modelos de Machine Learning e Deep Learning dependem de dados consistentes, completos e acessíveis.
+
+🔹 Armazenamento de Dados para IA
+
+Para projetos de IA, o armazenamento deve considerar:
+
+Volume: grandes quantidades de dados (Big Data) são comuns em IA.
+
+Velocidade: capacidade de ingestão rápida e processamento em tempo real.
+
+Variedade: dados estruturados, semiestruturados e não estruturados (imagens, textos, áudio, vídeo).
+
+Qualidade: dados limpos, tratados e padronizados para treinamento de modelos.
+
+Os dados podem ser armazenados em bancos relacionais (SQL) ou bancos não relacionais (NoSQL), dependendo das necessidades do projeto.
+
+🔹 Quando usar SQL (Relacional)
+
+Use SQL quando:
+
+Os dados são estruturados e com relações fixas, como tabelas de clientes, produtos ou vendas.
+
+Você precisa de transações seguras e consistentes (ACID).
+
+A aplicação requer consultas complexas e relatórios precisos.
+
+Exemplo em IA: datasets tabulares usados em Machine Learning supervisionado (ex.: classificação ou regressão).
+
+Vantagens:
+
+Estrutura consistente e confiável.
+
+Suporte a consultas complexas e agregações.
+
+Fácil integração com ferramentas de análise.
+
+Exemplo:
+
+Um modelo de previsão de churn que utiliza informações históricas de clientes armazenadas em um banco SQL.
+
+🔹 Quando usar NoSQL (Não Relacional)
+
+Use NoSQL quando:
+
+Os dados são grandes, diversos ou dinâmicos, como logs, redes sociais, sensores IoT, imagens ou vídeos.
+
+O sistema precisa de alta escalabilidade e flexibilidade.
+
+O projeto exige processamento em tempo real ou armazenar dados de formatos variados.
+
+Exemplo em IA: imagens para redes neurais, textos para NLP (Processamento de Linguagem Natural) ou dados de sensores em tempo real.
+
+Vantagens:
+
+Armazena dados de forma flexível e escalável.
+
+Ideal para Big Data e sistemas distribuídos.
+
+Permite ingestão rápida e integração com pipelines de IA.
+
+Exemplo:
+
+Um modelo de IA que realiza reconhecimento de imagens armazenadas em MongoDB ou objetos em um Data Lake.
+
+🔹 Como SQL e NoSQL se complementam em IA
+
+Em projetos reais de IA, SQL e NoSQL costumam trabalhar juntos:
+
+SQL: para dados estruturados e confiáveis usados em treinamento de modelos tabulares.
+
+NoSQL: para dados não estruturados ou semiestruturados, como imagens, textos, logs e métricas em tempo real.
+
+Ambos alimentam pipelines de dados, que tratam, transformam e preparam os dados para modelos de Machine Learning e Deep Learning.
+
+🔹 Resumo Final:
+
+A escolha entre SQL e NoSQL depende do tipo de dado, volume, velocidade de ingestão e finalidade da análise.
+Para projetos de Inteligência Artificial, é essencial combinar os dois tipos, garantindo que os modelos recebam dados confiáveis, consistentes e no formato ideal, otimizando a performance e os resultados.
+
 
 ---
 
@@ -905,6 +4165,82 @@ Docker
  **LINK:** https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link
  **DESCRIÇÃO:** FUNDAMENTOS DE ENGENHARIA DE DADOS
 
+ **CONTEÚDO EXTRA - SEMANA 09**
+ **TIPO:** Texto
+ **TEMA:** DATA WAREHOUSE
+ **CONTEÚDO:** Nesta semana, estudaremos o Data Warehouse (DW) e sua arquitetura clássica, um conceito fundamental para centralizar dados corporativos e possibilitar análises estratégicas e tomadas de decisão.
+
+🔹 O que é Data Warehouse?
+
+O Data Warehouse é um banco de dados especializado em análise, projetado para armazenar grandes volumes de dados integrados, históricos e consolidados.
+Diferente dos bancos de dados transacionais (OLTP), que focam em operações do dia a dia, o DW é otimizado para:
+
+Consultas complexas;
+
+Análises estratégicas;
+
+Relatórios e dashboards;
+
+Apoio à tomada de decisão.
+
+🔹 Características do Data Warehouse:
+
+Integrado: reúne dados de diferentes fontes (bancos SQL, NoSQL, planilhas, sistemas legados).
+
+Orientado a assuntos: organiza dados por áreas de negócio (vendas, finanças, marketing).
+
+Não volátil: os dados não são alterados ou deletados rotineiramente; registram histórico.
+
+Variável no tempo: mantém histórico detalhado, permitindo análises temporais.
+
+🔹 Arquitetura Clássica do Data Warehouse
+
+A arquitetura clássica é geralmente dividida em três camadas principais:
+
+Camada de Fonte (Source Layer):
+
+Contém os sistemas operacionais e fontes de dados da empresa, como ERP, CRM, bancos SQL/NoSQL e arquivos externos.
+
+Os dados são extraídos para o DW por processos de ETL (Extract, Transform, Load).
+
+Camada de Staging (Área de Preparação):
+
+Local temporário para armazenar dados brutos antes de serem tratados.
+
+Permite limpeza, transformação e integração sem afetar os sistemas de origem.
+
+Camada de Data Warehouse (Camada de Apresentação / Storage):
+
+Contém os dados consolidados, integrados e prontos para análise.
+
+Estrutura otimizada para consultas analíticas e relatórios (OLAP).
+
+Pode ser organizada em esquemas estrela (star schema) ou floco de neve (snowflake) para facilitar a análise multidimensional.
+
+🔹 Benefícios do Data Warehouse:
+
+Centralização de dados: acesso a informações consistentes de toda a empresa.
+
+Histórico de dados: possibilita análises de tendências e comportamento ao longo do tempo.
+
+Suporte a decisões estratégicas: fornece base confiável para BI e dashboards.
+
+Performance de consultas: otimizado para grandes volumes de dados e análises complexas.
+
+🔹 Exemplo de Fluxo Clássico de DW:
+
+Dados de ERP, CRM e arquivos externos → Extração (ETL)
+
+Dados brutos → Staging (limpeza e transformação)
+
+Dados tratados → Data Warehouse
+
+Dados analíticos → Dashboards, relatórios e análises de BI
+
+🔹 Resumo Final:
+
+O Data Warehouse centraliza e organiza dados históricos e consolidados, permitindo que empresas tomem decisões estratégicas baseadas em informações confiáveis.
+Sua arquitetura clássica em camadas garante que os dados sejam extraídos, limpos, transformados e armazenados de forma eficiente, tornando o DW uma peça fundamental na Engenharia de Dados e Business Intelligence.
 
 ###SEMANA 10
  **CONTEÚDO:** PIPELINE DE DADOS, ETL E MACHINE LEARNING
@@ -923,3 +4259,74 @@ Docker
  **TIPO:** SLIDES
  **LINK:** https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link
  **DESCRIÇÃO:** ARQUITETURAS DE DADOS PARA BIG DATA
+
+ **CONTEÚDO EXTRA - SEMANA 10 **
+ **TIPO:** Texto
+ **TEMA:** PIPELINE DE DADOS, ETL E MACHINE LEARNING
+ **CONTEÚDO:** Nesta semana, estudaremos o Pipeline de Dados, seu papel no ETL (Extract, Transform, Load) e como ele sustenta projetos de Machine Learning (ML).
+Entender esse fluxo é essencial para garantir que os modelos recebam dados limpos, estruturados e confiáveis, aumentando a qualidade das previsões e análises.
+
+🔹 O que é Pipeline de Dados?
+
+Um Pipeline de Dados é um conjunto de processos automatizados que movem os dados de suas fontes até o destino final, passando por etapas de limpeza, transformação e integração.
+Ele garante eficiência, confiabilidade e escalabilidade, permitindo que grandes volumes de dados sejam processados continuamente.
+
+💡 Exemplo:
+
+Coleta de dados de sensores e APIs.
+
+Limpeza e padronização (remover duplicatas, tratar valores ausentes).
+
+Transformações (criar variáveis, agregações).
+
+Armazenamento em Data Warehouse ou Data Lake.
+
+Consumo para relatórios, dashboards ou modelos de ML.
+
+🔹 ETL (Extract, Transform, Load)
+
+O ETL é a espinha dorsal de qualquer pipeline de dados. Ele envolve três etapas principais:
+
+Extract (Extração):
+
+Coleta dados de diferentes fontes (SQL, NoSQL, planilhas, APIs).
+
+Mantém os dados originais para auditoria.
+
+Transform (Transformação):
+
+Limpeza, padronização e enriquecimento dos dados.
+
+Preparação de features para Machine Learning (normalização, codificação de categorias, cálculo de métricas).
+
+Load (Carga):
+
+Armazena os dados transformados em Data Warehouse, Data Lake ou banco de dados para ML.
+
+Garante que estejam prontos para análise ou uso em modelos.
+
+💻 Ferramentas populares de ETL: Apache Airflow, Talend, Pentaho, AWS Glue, Azure Data Factory.
+
+🔹 Pipeline de Dados para Machine Learning
+
+No contexto de Machine Learning, o pipeline não apenas move os dados, mas prepara-os para treinamento e inferência:
+
+Ingestão: captura dados brutos (Bronze).
+
+Limpeza e tratamento: remove inconsistências e outliers (Prata).
+
+Transformação de features: gera variáveis relevantes para o modelo.
+
+Armazenamento final: dados prontos para treinamento (Ouro).
+
+Treinamento do modelo: ML usa os dados limpos e tratados para aprender padrões.
+
+Inferência: previsões ou recomendações usando o modelo treinado.
+
+💡 Benefício: pipelines automatizados permitem que os modelos de ML sejam atualizados com dados novos em tempo real ou quase real, garantindo previsões precisas e atualizadas.
+
+🔹 Resumo Final:
+
+O Pipeline de Dados organiza o fluxo de informação da coleta ao consumo, garantindo qualidade, consistência e confiabilidade.
+O ETL estrutura o pipeline, transformando dados brutos em dados prontos para análise.
+Na Machine Learning, pipelines bem construídos são essenciais para que os modelos recebam dados limpos, tratados e estruturados, maximizando a performance e a precisão das previsões.

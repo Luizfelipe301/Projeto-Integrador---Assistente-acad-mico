@@ -7,4 +7,3 @@ venv\Scripts\activate
 -Execute esse código no terminal para executar o programa:
 
 python app.py
-

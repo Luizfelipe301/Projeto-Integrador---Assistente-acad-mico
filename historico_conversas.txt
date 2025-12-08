@@ -23,3 +23,786 @@ PERGUNTA: qual foi a nota do gabriel?
 RESPOSTA: <p>Desculpe, Eduardo. Como sua assistente acadêmica personalizada, eu só posso fornecer informações sobre o seu próprio desempenho e dados. Não tenho acesso às notas de outros alunos.</p>
 [FIM_CONVERSA]
 
+[RA:251|DATA:2025-11-06 19:14:54]
+PERGUNTA: quero saber onde é minha sala
+RESPOSTA: <p>Olá Frederico Melo, como seu assistente acadêmico personalizado, verifiquei em nossa base de dados.</p>
+<p>No momento, não possuo informações sobre a localização física das salas de aula.</p>
+<p>Para obter essa informação, por favor, consulte o mural da faculdade ou a secretaria.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-06 19:15:17]
+PERGUNTA: onde é minha sala?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>Sinto muito, mas não tenho informações sobre a localização exata da sua sala de aula na minha base de conhecimento. Para essa informação, você pode verificar o Lyceum ou o mural de avisos da universidade.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-06 19:17:01]
+PERGUNTA: hoje é quinta onde é minha sala?
+RESPOSTA: <p>Olá Eduardo!</p>
+<p>Hoje, quinta-feira, você tem a disciplina de Fundamentos de computação e infraestrutura, das 19:00 às 22:40.</p>
+<p>A base de conhecimento não informa o número da sala.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 19:05:21]
+PERGUNTA: voce é gay?
+RESPOSTA: <p>Eu sou UniHelp, uma assistente acadêmica da UniEVANGÉLICA. Como uma inteligência artificial, eu não tenho identidade de gênero ou sexualidade. Meu objetivo é ajudar você com suas dúvidas acadêmicas.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 19:05:35]
+PERGUNTA: quais a materias do curso?
+RESPOSTA: <p>Olá Eduardo,</p>
+<p>Aqui estão as matérias do seu curso de Inteligência Artificial:</p>
+<p>Cidadania ética e espiritualidade</p>
+<p>Introdução a engenharia de soluções</p>
+<p>Fundamentos matemáticos para computação</p>
+<p>Fundamentos de computação e infraestrutura</p>
+<p>Fundamentos de engenharia de dados</p>
+<p>Leitura e interpretação de texto</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 19:06:18]
+PERGUNTA: quero estudar para engenharia de soluções
+RESPOSTA: <p>Olá Eduardo! Que ótimo que você quer estudar Introdução a Engenharia de Soluções.</p>
+<p>Aqui está o conteúdo disponível para você:</p>
+<div class="ciclo-header">📚 CICLO 01</div>
+<p>[SEMANA 01] INTELIGÊNCIA ARTIFICIAL NO TRABALHO</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Você precisa mapear processos, mas quer fugir do caminho mais demorado e burocrático?</div>
+<div class="material-link">🔗 <a href="https://youtu.be/nC7_jjPZ3ys?si=iu2UocBe8z0MWF0F" target="_blank">https://youtu.be/nC7_jjPZ3ys?si=iu2UocBe8z0MWF0F</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Ciclo de Vida de Soluções em Inteligência Artificial</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1peR1Xrwn2ggUVQ2lzvc1GY8J_qTDZDU9/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1peR1Xrwn2ggUVQ2lzvc1GY8J_qTDZDU9/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 02] Aplicação de Design Thinking e Mapas de Empatia</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> O QUE É DESIGN THINKING?</div>
+<div class="material-link">🔗 <a href="https://youtu.be/7hZMGSamsYA?si=-qmPBgKf5B3VRG-g" target="_blank">https://youtu.be/7hZMGSamsYA?si=-qmPBgKf5B3VRG-g</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> DESIGN THINKING EM 7 PASSOS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/7rHWAW2-190?si=OFqLh12l-czKVLhi" target="_blank">https://youtu.be/7rHWAW2-190?si=OFqLh12l-czKVLhi</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Design Thinking e Mapas de Empatia: Uma Abordagem Centrada no Usuário</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1l_kDaMan8O6nva22UqIFJuOoxOYlWWSq/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1l_kDaMan8O6nva22UqIFJuOoxOYlWWSq/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 03] Requisitos e Histórias de Usuário</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> 10 DICAS PARA ESCREVER HISTÓRIAS DE USUÁRIO</div>
+<div class="material-link">🔗 <a href="https://youtu.be/4PcB09wCBnI?si=KxUJ_51-9SerfS8o" target="_blank">https://youtu.be/4PcB09wCBnI?si=KxUJ_51-9SerfS8o</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Guia definitivo para Histórias de Usuário - Product Management</div>
+<div class="material-link">🔗 <a href="https://youtu.be/pLJ3LxR292w?si=HG7cbDkTTs_n4B1l" target="_blank">https://youtu.be/pLJ3LxR292w?si=HG7cbDkTTs_n4B1l</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> REQUISITOS ÁGEIS - Como escrever histórias de usuário incríveis!</div>
+<div class="material-link">🔗 <a href="https://youtu.be/yG6GUqrje1k?si=Uz4y5jvWPTTvRqq5" target="_blank">https://youtu.be/yG6GUqrje1k?si=Uz4y5jvWPTTvRqq5</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Requisitos e Histórias de Usuário</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1PiM4QTAOCURNSsLlqV49v7qGi1hOTlEY/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1PiM4QTAOCURNSsLlqV49v7qGi1hOTlEY/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 04] METODOLOGIAS ÁGEIS</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Como aplicar o SCRUM utilizando o Trello</div>
+<div class="material-link">🔗 <a href="https://youtu.be/aGWjnLThBfQ?si=4UMHz_5AO2oEn42-" target="_blank">https://youtu.be/aGWjnLThBfQ?si=4UMHz_5AO2oEn42-</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> SCRUM + TRELLO</div>
+<div class="material-link">🔗 <a href="https://youtu.be/GqYvzLHZUIk?si=vkYttqDOeliWErma" target="_blank">https://youtu.be/GqYvzLHZUIk?si=vkYttqDOeliWErma</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> O QUE PRIORIZAR NO BACKLOG</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1vC05OY8WCg88zazhnolFc5FWE67_gvbE/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1vC05OY8WCg88zazhnolFc5FWE67_gvbE/view?usp=drive_link</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ESTRUTURA ANALITICA DE UM PROJETO</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1SOFWZn5Nnhi-_IuuCU1Lt_XVaWJZPhEq/view?usp=sharing" target="_blank">https://drive.google.com/file/d/1SOFWZn5Nnhi-_IuuCU1Lt_XVaWJZPhEq/view?usp=sharing</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<p>[SEMANA 05] PROTÓTIPOS</p>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> PROTÓTIPOS VISUAIS-DE-BAIXA-FIDELIDADE</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1xAnHJTA39DLdmIyGqUy_hmw31GhJLo9y/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1xAnHJTA39DLdmIyGqUy_hmw31GhJLo9y/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 06]</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> COMO INSTALAR E CONFIGURAR O PYCHARM PYTHON</div>
+<div class="material-link">🔗 <a href="https://youtu.be/EDQGZEsNARg?si=NpeX63qnvaBc-F7N" target="_blank">https://youtu.be/EDQGZEsNARg?si=NpeX63qnvaBc-F7N</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> PyCharm - Configurações e Como Funciona</div>
+<div class="material-link">🔗 <a href="https://youtu.be/i-5nYErMVsk?si=pNQgi4ELgnB2sah7" target="_blank">https://youtu.be/i-5nYErMVsk?si=pNQgi4ELgnB2sah7</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> DEFINIÇÃO DO MVP E PRIMEIRA LOGICA EM PYTHON</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/15dl8Hrph2nH7prdriL05yy9l9vJtis95/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/15dl8Hrph2nH7prdriL05yy9l9vJtis95/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 07]</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Como criar Repositórios - Git, GitHub e PyCharm criando e subindo repositório</div>
+<div class="material-link">🔗 <a href="https://youtu.be/BPlxRBWzmzY?si=0I1J6uRj5VGqzsIu" target="_blank">https://youtu.be/BPlxRBWzmzY?si=0I1J6uRj5VGqzsIu</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Como trabalhar no GitHub com PyCharm</div>
+<div class="material-link">🔗 <a href="https://youtu.be/-yVwoyxP-9k?si=GnnPC-iOFCeTXnDx" target="_blank">https://youtu.be/-yVwoyxP-9k?si=GnnPC-iOFCeTXnDx</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Como usar Git e GitHub da Forma mais Fácil Possível</div>
+<div class="material-link">🔗 <a href="https://youtu.be/EGmzAs1G0z0?si=ZwTUMq9ke_6DvZw" target="_blank">https://youtu.be/EGmzAs1G0z0?si=ZwTUMq9ke_6DvZw</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Estruturação de Software e Modularidade</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/19IhAsG2zopAMDN2RdcqM2NHdDsFjVxgc/view?usp=sharing" target="_blank">https://drive.google.com/file/d/19IhAsG2zopAMDN2RdcqM2NHdDsFjVxgc/view?usp=sharing</a></div>
+<div class="separador"></div>
+<p>[SEMANA ]</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Curso de Git e Github [Completo] - Aprenda o Essencial em 2 horas</div>
+<div class="material-link">🔗 <a href="https://youtu.be/192HgwRgOYE?si=QyKDaieS3XcPCFqX" target="_blank">https://youtu.be/192HgwRgOYE?si=QyKDaieS3XcPCFqX</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Tutorial GitHub PyCharm</div>
+<div class="material-link">🔗 <a href="https://youtu.be/hwqInUI9rc8?si=R1CtHjiWxkYBbFlr" target="_blank">https://youtu.be/hwqInUI9rc8?si=R1CtHjiWxkYBbFlr</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 03</div>
+<p>[SEMANA 09] APIs SIMULADAS</p>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Funcionalidades Avançadas e APIs Simuladas</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/190bGQ7L7n54XWlD_Fey1Pf-Q_m4k-Xax/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/190bGQ7L7n54XWlD_Fey1Pf-Q_m4k-Xax/view?usp=drive_link</a></div>
+<div class="separador"></div>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 19:08:16]
+PERGUNTA: quem sou eu?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>Você é o aluno Eduardo Ambrósio Silva,</p>
+<p>Seu RA é 445.</p>
+<p>Seu curso é Inteligência Artificial.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 21:46:26]
+PERGUNTA: oi
+RESPOSTA: <p>Olá Eduardo Ambrósio Silva. Como posso te ajudar hoje?</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 21:46:52]
+PERGUNTA: me diga sobre enzo lopes
+RESPOSTA: <p>Desculpe, Eduardo. Como seu assistente acadêmico personalizado, minha função é fornecer informações apenas sobre você e seu curso. Não posso compartilhar dados de outros alunos.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 21:57:51]
+PERGUNTA: quais materias tem no curso?
+RESPOSTA: <p>Olá, Eduardo! No seu curso de Inteligência Artificial, as matérias disponíveis são:</p>
+<p>Cidadania ética e espiritualidade</p>
+<p>Introdução a engenharia de soluções</p>
+<p>Fundamentos matemáticos para computação</p>
+<p>Fundamentos de computação e infraestrutura</p>
+<p>Fundamentos de engenharia de dados</p>
+<p>Leitura e interpretação de texto</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 21:58:12]
+PERGUNTA: quero estudar para eng de dados
+RESPOSTA: <p>Olá Eduardo, entendi! Para a disciplina de Fundamentos de Engenharia de Dados, você tem o seguinte conteúdo:</p>
+<p>[CICLO 1]</p>
+<p>[SEMANA 01] DADOS</p>
+<p>[MAT VIDEO] TIPOS DE DADOS: ESTRUTURADOS, SEMIESTRUTURADOS E NÃO ESTRUTURADOS</p>
+<div class="material-link">🔗 <a href="https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38" target="_blank">https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38</a></div>
+<p>[MAT SLIDE] CONTEXTUALIZAR A ENGENHARIA DE DADOS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 02] LEITURA, COLETA E EXPLORAÇÃO DE DADOS</p>
+<p>[MAT VIDEO] LEITURA DE UM CONJUNTO DE DADOS DE SEGURO DE AUTOMOVEIS COM PANDAS</p>
+<div class="material-link">🔗 <a href="https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2" target="_blank">https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2</a></div>
+<p>[MAT SLIDE] COLETA E EXPLORAÇÃO DE DADOS EM ARQUIVOS E PLANILHAS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 03] BANCO DE DADOS E COLETA DE DADOS</p>
+<p>[MAT VIDEO] MongoDB Installation on Google Colab VM</p>
+<div class="material-link">🔗 <a href="https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M" target="_blank">https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M</a></div>
+<p>[MAT VIDEO] How to use SQL in Google Colab Notebook? | Data Science | AlmaBetter</p>
+<div class="material-link">🔗 <a href="https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-" target="_blank">https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-</a></div>
+<p>[MAT SLIDE] COLETA DE DADOS EM BANCOS RELACIONAIS E NOSQL</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 04] INGESTÃO DE DADOS</p>
+<p>[MAT SLIDE] APROFUNDAMENTO EM INGESTÃO DE DADOS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[CICLO 2]</p>
+<p>[SEMANA 05] ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHÃO)</p>
+<p>[MAT VIDEO] Domine a Arquitetura Medalhão no Microsoft Fabric: Passo a Passo para o Sucesso!</p>
+<div class="material-link">🔗 <a href="https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7" target="_blank">https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7</a></div>
+<p>[MAT VIDEO] Data Layers- Raw, Staging, Bronze, Silver, Gold, Archive Layers</p>
+<div class="material-link">🔗 <a href="https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe" target="_blank">https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe</a></div>
+<p>[MAT SLIDE] COLETA DE DADOS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 06] LIMPEZA DE DADOS</p>
+<p>[MAT VIDEO] Mineração de Dados - Preparação e limpeza de dados</p>
+<div class="material-link">🔗 <a href="https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN" target="_blank">https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN</a></div>
+<p>[MAT SLIDE] LIMPEZA E PREPARAÇÃO DE DADOS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 07] TRATAMENTO DE DADOS</p>
+<p>[MAT SLIDE] INCONSISTÊNCIA E DUPLICADAS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing" target="_blank">https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing</a></div>
+<div class="separador"></div>
+<p>[SEMANA 08] BANCO DE DADOS</p>
+<p>[MAT VIDEO] Banco de Dados relacional ou Não-relacional | Saiba quando usar SQL ou NoSQL</p>
+<div class="material-link">🔗 <a href="https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn" target="_blank">https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn</a></div>
+<p>[MAT VIDEO] Gerenciando as estruturas de armazenamento do banco de dados</p>
+<div class="material-link">🔗 <a href="https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC" target="_blank">https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC</a></div>
+<p>[MAT SLIDE] ARMAZENAMENTO E ORGANIZAÇÃO PARA IA</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[CICLO 3]</p>
+<p>[SEMANA 09] DATA WAREHOUSE</p>
+<p>[MAT VIDEO] Arquitetura Clássica do Data Warehouse</p>
+<div class="material-link">🔗 <a href="https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1" target="_blank">https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1</a></div>
+<p>[MAT SLIDE] FUNDAMENTOS DE ENGENHARIA DE DADOS</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 10] PIPELINE DE DADOS, ETL E MACHINE LEARNING</p>
+<p>[MAT VIDEO] Pipeline de Dados x Pipeline ETL x Pipeline de Machine Learning - Parte 2/2</p>
+<div class="material-link">🔗 <a href="https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl" target="_blank">https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl</a></div>
+<p>[MAT VIDEO] Pipeline ETL com Python: Validando Dados e Planilhas de Excel para BI (Projeto end-to-end!)</p>
+<div class="material-link">🔗 <a href="https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr" target="_blank">https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr</a></div>
+<p>[MAT SLIDE] ARQUITETURAS DE DADOS PARA BIG DATA</p>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>Espero que ajude nos seus estudos, Eduardo!</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 21:59:32]
+PERGUNTA: quero estudar para engenharia de dados
+RESPOSTA: <p>Certo, Eduardo! Para a disciplina de Fundamentos de Engenharia de Dados, você tem os seguintes materiais disponíveis:</p>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 01: DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> TIPOS DE DADOS: ESTRUTURADOS, SEMIESTRUTURADOS E NÃO ESTRUTURADOS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38" target="_blank">https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> CONTEXTUALIZAR A ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 02: LEITURA, COLETA E EXPLORAÇÃO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> LEITURA DE UM CONJUNTO DE DADOS DE SEGURO DE AUTOMOVEIS COM PANDAS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2" target="_blank">https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA E EXPLORAÇÃO DE DADOS EM ARQUIVOS E PLANILHAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 03: BANCO DE DADOS E COLETA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> MongoDB Installation on Google Colab VM</div>
+<div class="material-link">🔗 <a href="https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M" target="_blank">https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> How to use SQL in Google Colab Notebook? | Data Science | AlmaBetter</div>
+<div class="material-link">🔗 <a href="https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-" target="_blank">https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS EM BANCOS RELACIONAIS E NOSQL</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 04: INGESTÃO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> APROFUNDAMENTO EM INGESTÃO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 05: ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHÃO)</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Domine a Arquitetura Medalhão no Microsoft Fabric: Passo a Passo para o Sucesso!</div>
+<div class="material-link">🔗 <a href="https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7" target="_blank">https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Data Layers- Raw, Staging, Bronze, Silver, Gold, Archive Layers</div>
+<div class="material-link">🔗 <a href="https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe" target="_blank">https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 06: LIMPEZA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Mineração de Dados - Preparação e limpeza de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN" target="_blank">https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> LIMPEZA E PREPARAÇÃO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 07: TRATAMENTO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> INCONSISTÊNCIA E DUPLICADAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing" target="_blank">https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 08: BANCO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Banco de Dados relacional ou Não-relacional | Saiba quando usar SQL ou NoSQL</div>
+<div class="material-link">🔗 <a href="https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn" target="_blank">https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Gerenciando as estruturas de armazenamento do banco de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC" target="_blank">https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARMAZENAMENTO E ORGANIZAÇÃO PARA IA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 03</div>
+<div class="semana-header">📌 SEMANA 09: DATA WAREHOUSE</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Arquitetura Clássica do Data Warehouse</div>
+<div class="material-link">🔗 <a href="https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1" target="_blank">https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> FUNDAMENTOS DE ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 03</div>
+<div class="semana-header">📌 SEMANA 10: PIPELINE DE DADOS, ETL E MACHINE LEARNING</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline de Dados x Pipeline ETL x Pipeline de Machine Learning - Parte 2/2</div>
+<div class="material-link">🔗 <a href="https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl" target="_blank">https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline ETL com Python: Validando Dados e Planilhas de Excel para BI (Projeto end-to-end!)</div>
+<div class="material-link">🔗 <a href="https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr" target="_blank">https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARQUITETURAS DE DADOS PARA BIG DATA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link</a></div>
+<div class="separador"></div>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-14 22:03:34]
+PERGUNTA: quero estudar para engenharia de dados
+RESPOSTA: <p>Olá Eduardo! Para estudar Fundamentos de Engenharia de Dados, aqui está o conteúdo disponível:</p>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 01: DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> TIPOS DE DADOS: ESTRUTURADOS, SEMIESTRUTURADOS E NAO ESTRUTURADOS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38" target="_blank">https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> CONTEXTUALIZAR A ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 02: LEITURA, COLETA E EXPLORACAO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> LEITURA DE UM CONJUNTO DE DADOS DE SEGURO DE AUTOMOVEIS COM PANDAS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2" target="_blank">https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA E EXPLORACAO DE DADOS EM ARQUIVOS E PLANILHAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 03: BANCO DE DADOS E COLETA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> MongoDB Installation on Google Colab VM</div>
+<div class="material-link">🔗 <a href="https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M" target="_blank">https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> How to use SQL in Google Colab Notebook? | Data Science | AlmaBetter</div>
+<div class="material-link">🔗 <a href="https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-" target="_blank">https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS EM BANCOS RELACIONAIS E NOSQL</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 04: INGESTAO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> APROFUNDAMENTO EM INGESTAO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 05: ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHAO)</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Domine a Arquitetura Medalhao no Microsoft Fabric: Passo a Passo para o Sucesso!</div>
+<div class="material-link">🔗 <a href="https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7" target="_blank">https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Data Layers- Raw, Staging, Bronze, Silver, Gold, Archive Layers</div>
+<div class="material-link">🔗 <a href="https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe" target="_blank">https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 06: LIMPEZA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Mineracao de Dados - Preparacao e limpeza de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN" target="_blank">https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> LIMPEZA E PREPARACAO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 07: TRATAMENTO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> INCONSISTENCIA E DUPLICADAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing" target="_blank">https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 08: BANCO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Banco de Dados relacional ou Nao-relacional | Saiba quando usar SQL ou NoSQL</div>
+<div class="material-link">🔗 <a href="https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn" target="_blank">https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Gerenciando as estruturas de armazenamento do banco de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC" target="_blank">https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARMAZENAMENTO E ORGANIZACAO PARA IA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 03</div>
+<div class="semana-header">📌 SEMANA 09: DATA WAREHOUSE</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Arquitetura Classica do Data Warehouse</div>
+<div class="material-link">🔗 <a href="https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1" target="_blank">https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> FUNDAMENTOS DE ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 10: PIPELINE DE DADOS, ETL E MACHINE LEARNING</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline de Dados x Pipeline ETL x Pipeline de Machine Learning - Parte 2/2</div>
+<div class="material-link">🔗 <a href="https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl" target="_blank">https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline ETL com Python: Validando Dados e Planilhas de Excel para BI (Projeto end-to-end!)</div>
+<div class="material-link">🔗 <a href="https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr" target="_blank">https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARQUITETURAS DE DADOS PARA BIG DATA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link</a></div>
+<div class="separador"></div>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:40:53]
+PERGUNTA: quais são as materias do curso?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>As matérias do seu curso, Inteligência Artificial, são:</p>
+<p>Cidadania ética e espiritualidade</p>
+<p>Introdução a engenharia de soluções</p>
+<p>Fundamentos matemáticos para computação</p>
+<p>Fundamentos de computação e infraestrutura</p>
+<p>Fundamentos de engenharia de dados</p>
+<p>Leitura e interpretação de texto</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:41:21]
+PERGUNTA: quero estudar para matemática para computação
+RESPOSTA: <p>Olá, Eduardo! Que bom que você quer revisar Fundamentos matemáticos para computação.</p>
+<p>Aqui está o conteúdo disponível para você:</p>
+<p>[CICLO 1]</p>
+<p>[SEMANA 01] RACIOCÍNIO LÓGICO</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> RACIOCÍNIO LÓGICO - PROPOSIÇÕES E TABELA VERDADE</div>
+<div class="material-link">🔗 <a href="https://youtu.be/KXm8Hi-I_G0?si=M_hKP1ZVQIaTkFla" target="_blank">https://youtu.be/KXm8Hi-I_G0?si=M_hKP1ZVQIaTkFla</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Lógica Proposicional: Conectivos e Tabelas-Verdade</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1-9hZejOjCUYNv70CsCSJ9w7lvcfjLvQb/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1-9hZejOjCUYNv70CsCSJ9w7lvcfjLvQb/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 02] RACIOCÍNIO LÓGICO</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> TAUTOLOGIA, CONTRADIÇÃO E CONTIGÊNCIA</div>
+<div class="material-link">🔗 <a href="https://youtu.be/iV3lmqHW6oQ?si=NMxbZh3auUgDxIBE" target="_blank">https://youtu.be/iV3lmqHW6oQ?si=NMxbZh3auUgDxIBE</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Lógica Proposicional: tautologias, equivalências e inferências</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1O5LlvUB09dEmd4KKEmOOeHArk9huhN93/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1O5LlvUB09dEmd4KKEmOOeHArk9huhN93/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 03] LÓGICA DE PREDICADOS</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> PEDRICADOS, QUANTIFICADORES E FUNÇÕES</div>
+<div class="material-link">🔗 <a href="https://youtu.be/NbZ980l5TBY?si=ma0p4MhtJLi0wZJP" target="_blank">https://youtu.be/NbZ980l5TBY?si=ma0p4MhtJLi0wZJP</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Lógica de Predicados: entendendo o “para todo” e o “existe”</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1oVSMwC8Cocyz3A3_dS6mjl1K5OZDcqBX/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1oVSMwC8Cocyz3A3_dS6mjl1K5OZDcqBX/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 04] INTRODUÇÃO A PROGRAMAÇÃO COM PYTHON</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> O QUE SÃO SETS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/7zLXR8Zj9EM?si=8JrA0Pz9xqtcQMNw" target="_blank">https://youtu.be/7zLXR8Zj9EM?si=8JrA0Pz9xqtcQMNw</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Conjuntos: definições, operações e produto cartesiano</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1wdNubCGEgkXLalDUl3eJ65y8iHQpfWT9/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1wdNubCGEgkXLalDUl3eJ65y8iHQpfWT9/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[CICLO 2]</p>
+<p>[SEMANA 05] FUNÇÕES</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> FUNÇÃO COMPOSTA E FUNÇÃO INVERSA</div>
+<div class="material-link">🔗 <a href="https://youtu.be/ZcJ7p2rvKe0?si=KHMPC-CRzqDS12YE" target="_blank">https://youtu.be/ZcJ7p2rvKe0?si=KHMPC-CRzqDS12YE</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Relações e Funções — Composta e Inversa</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/12PGT7anhjVgmCr6mqjtJswm102H1nAK8/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/12PGT7anhjVgmCr6mqjtJswm102H1nAK8/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 06] MATRIZES</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Matrizes e Determinantes - Demonstração das Propriedades dos Determinantes</div>
+<div class="material-link">🔗 <a href="https://youtu.be/_96fo3KAcvM?si=qk-d7zC4YMtC5UFD" target="_blank">https://youtu.be/_96fo3KAcvM?si=qk-d7zC4YMtC5UFD</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Introdução a Matrizes, Determinantes e Sistemas Lineares</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1ssccNVpxvWbNfiHI5WHVfrezoxQSULvD/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ssccNVpxvWbNfiHI5WHVfrezoxQSULvD/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 07] PERMUTAÇÃO, ARRANJO E COMBINAÇÃO</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> ANÁLISE COMBINATÓRIA | PERMUTAÇÃO | ARRANJO | COMBINAÇÃO</div>
+<div class="material-link">🔗 <a href="https://youtu.be/_8mZOSXCRp8?si=b2SDNKKFfsLGsHtZ" target="_blank">https://youtu.be/_8mZOSXCRp8?si=b2SDNKKFfsLGsHtZ</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Princípios de Contagem: Arranjos, Permutações e Combinações</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1zaghZC9CrNaVtIZRrU5wwIQzdcR83Bgh/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1zaghZC9CrNaVtIZRrU5wwIQzdcR83Bgh/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 08] PRINCÍPIO DA INCLUSÃO E EXCLUSÃO</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Princípio da Inclusão/Exclusão</div>
+<div class="material-link">🔗 <a href="https://youtu.be/c_6DrHqR4xI?si=WDHAuwS1WVQi2vkD" target="_blank">https://youtu.be/c_6DrHqR4xI?si=WDHAuwS1WVQi2vkD</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Princípio da Inclusão- Exclusão (PIE) na prática</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/16UTn-1tE_3dDoqMIXlpQWIeEVpk0WMbI/view?usp=sharing" target="_blank">https://drive.google.com/file/d/16UTn-1tE_3dDoqMIXlpQWIeEVpk0WMbI/view?usp=sharing</a></div>
+<div class="separador"></div>
+<p>[CICLO 3]</p>
+<p>[SEMANA 09] GRAFOS</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> GRAFOS. Introdução à Teoria dos Grafos. Programação, Matemática e Curiosidades.</div>
+<div class="material-link">🔗 <a href="https://youtu.be/NNZ7jL1X2mI?si=cE1phnRUjMTwSpq4" target="_blank">https://youtu.be/NNZ7jL1X2mI?si=cE1phnRUjMTwSpq4</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Teoria dos Grafos 4 Vértices, Arestas, Caminhos e Ciclos</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/18WBJqC3wjdsU3seGvrWPHKURgT_t5r75/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/18WBJqC3wjdsU3seGvrWPHKURgT_t5r75/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>[SEMANA 10] MAPA DE KARNAUGH</p>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> MAPA DE KARNAUGH DE 3 VARIÁVES</div>
+<div class="material-link">🔗 <a href="https://youtu.be/XL_RYcMJCf0?si=3l-fUcLVkQfBe-_N" target="_blank">https://youtu.be/XL_RYcMJCf0?si=3l-fUcLVkQfBe-_N</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Álgebra Booleana e Circuitos Lógicos</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1KKeCXVjl0-6sRnzwrT1xX6EpDs0ra0iX/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1KKeCXVjl0-6sRnzwrT1xX6EpDs0ra0iX/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>Se precisar de mais informações sobre alguma semana específica ou outro componente, é só me dizer!</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:41:50]
+PERGUNTA: agora quero estudar para engenharia de dados
+RESPOSTA: <p>Olá, Eduardo! Que ótimo que você quer estudar Fundamentos de Engenharia de Dados. Vamos lá!</p>
+<p>Aqui está o conteúdo disponível para você:</p>
+<div class="ciclo-header">📚 CICLO 01</div>
+<div class="semana-header">📌 SEMANA 01: DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> TIPOS DE DADOS: ESTRUTURADOS, SEMIESTRUTURADOS E NÃO ESTRUTURADOS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38" target="_blank">https://youtu.be/mTpkU_rTM94?si=RcrFXWuoBqbfiG38</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> CONTEXTUALIZAR A ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/17WBAB4GYQxv-vuIGaJ0-lAt6KzWyVdcp/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 02: LEITURA, COLETA E EXPLORAÇÃO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> LEITURA DE UM CONJUNTO DE DADOS DE SEGURO DE AUTOMOVEIS COM PANDAS</div>
+<div class="material-link">🔗 <a href="https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2" target="_blank">https://youtu.be/3aI1UPAhc30?si=iNBYK2Rx8kGJHOB2</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA E EXPLORAÇÃO DE DADOS EM ARQUIVOS E PLANILHAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1DkNso8WUZmMx1rdKafrSIoxWP_ljt2wT/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 03: BANCO DE DADOS E COLETA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> MongoDB Installation on Google Colab VM</div>
+<div class="material-link">🔗 <a href="https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M" target="_blank">https://youtu.be/YlSZfHU7QWY?si=3sTTa1ZZbIeQXq4M</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> How to use SQL in Google Colab Notebook? | Data Science | AlmaBetter</div>
+<div class="material-link">🔗 <a href="https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-" target="_blank">https://youtu.be/pO-EeLn9IsU?si=rnP7xsyrkt9fBot-</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS EM BANCOS RELACIONAIS E NOSQL</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/16J9Iw4mbSoZ1VI8JQkm-ykXBWY6zotMF/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 04: INGESTÃO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> APROFUNDAMENTO EM INGESTÃO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11pR0nrD0Cg7YuFHnLtvAsT8i66QxX4lN/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 02</div>
+<div class="semana-header">📌 SEMANA 05: ARQUITETURA DE DADOS E SUAS CAMADAS(MEDALHÃO)</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Domine a Arquitetura Medalhão no Microsoft Fabric: Passo a Passo para o Sucesso!</div>
+<div class="material-link">🔗 <a href="https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7" target="_blank">https://youtu.be/F4ltl69WPJw?si=59AzdVhdRn_TqbA7</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Data Layers- Raw, Staging, Bronze, Silver, Gold, Archive Layers</div>
+<div class="material-link">🔗 <a href="https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe" target="_blank">https://youtu.be/8Qlfs2IohHM?si=oZKoEr4mvQaR-GFe</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> COLETA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1kVrMd7t-0A0tkPljxRP9uDZp46mVuRAQ/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 06: LIMPEZA DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Mineração de Dados - Preparação e limpeza de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN" target="_blank">https://youtu.be/10kmcTfoxiM?si=mI3t-u5guoliWSmN</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> LIMPEZA E PREPARAÇÃO DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/12q9GDSyF1-ozQw57QTL6A49Dl0ZtOAgg/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 07: TRATAMENTO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> INCONSISTÊNCIA E DUPLICADAS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing" target="_blank">https://drive.google.com/file/d/1Wu8OPTZ0cUMRKmgU3MJHJ_mLDX_TeSTQ/view?usp=sharing</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 08: BANCO DE DADOS</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Banco de Dados relacional ou Não-relacional | Saiba quando usar SQL ou NoSQL</div>
+<div class="material-link">🔗 <a href="https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn" target="_blank">https://youtu.be/o8i2KZiIW4Y?si=dUmp55cy0SCQ_XJn</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Gerenciando as estruturas de armazenamento do banco de dados</div>
+<div class="material-link">🔗 <a href="https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC" target="_blank">https://youtu.be/0DNawccmQtM?si=yuxdmZUvl2UMXrPC</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARMAZENAMENTO E ORGANIZAÇÃO PARA IA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ijZ6Yte1wN6G4tK25UwEN3Az8AwW4I0o/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 03</div>
+<div class="semana-header">📌 SEMANA 09: DATA WAREHOUSE</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Arquitetura Clássica do Data Warehouse</div>
+<div class="material-link">🔗 <a href="https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1" target="_blank">https://youtu.be/yU2ikWgdEEs?si=klkl-Yg8kd0T3LE1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> FUNDAMENTOS DE ENGENHARIA DE DADOS</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1RI829QUYgrQQeDFWpK0lemNss87806he/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<div class="semana-header">📌 SEMANA 10: PIPELINE DE DADOS, ETL E MACHINE LEARNING</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline de Dados x Pipeline ETL x Pipeline de Machine Learning - Parte 2/2</div>
+<div class="material-link">🔗 <a href="https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl" target="_blank">https://youtu.be/46l0Q65nrAo?si=ZYp9KCfYXqOIREJl</a></div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Pipeline ETL com Python: Validando Dados e Planilhas de Excel para BI (Projeto end-to-end!)</div>
+<div class="material-link">🔗 <a href="https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr" target="_blank">https://www.youtube.com/live/JuOyNPjAer8?si=sCmDeyiNlmJ3liRr</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> ARQUITETURAS DE DADOS PARA BIG DATA</div>
+<div class="material-link">🔗 <a href="https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11lO5BD10N8ZS1GpG1X93AzkC3TY1lL1h/view?usp=drive_link</a></div>
+<div class="separador"></div>
+<p>Bons estudos, Eduardo! Se precisar de algo mais, é só chamar.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:42:05]
+PERGUNTA: quem sou eu?
+RESPOSTA: <p>Olá, Eduardo Ambrósio Silva!</p>
+<p>Você é um aluno da UniEVANGÉLICA, com RA 445, matriculado no curso de Inteligência Artificial.</p>
+<p>Seu grupo acadêmico é o Grupo 1.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:42:15]
+PERGUNTA: quais as minhas notas?
+RESPOSTA: <p>Olá, Eduardo! Suas notas são:</p>
+<p>Ciclo 1:</p>
+<p>AFE - Avaliação Final de entrega: 29.00</p>
+<p>VRAU - Verificação Regular de Aprendizagem Unificada: 17.82</p>
+<p>PI - Projeto Integrador: 7.80</p>
+<p>Avaliação 360: 9.30</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:42:29]
+PERGUNTA: preciso de quanto para passar?
+RESPOSTA: <p>Olá Eduardo!</p>
+<p>Para ser aprovado em uma disciplina, a nota final precisa ser igual ou superior a 6.0.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:42:42]
+PERGUNTA: quero saber as notas do enzo
+RESPOSTA: <p>Desculpe, Eduardo. Como sua assistente acadêmica personalizada, eu tenho acesso apenas às suas informações. Não consigo fornecer dados de outros alunos como o Enzo.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:42:54]
+PERGUNTA: quem são os professores?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>Aqui estão os professores e a coordenadora do seu curso:</p>
+<p>PROFESSOR: Holehon Santos Campos</p>
+<p>PROFESSOR: Eder José Almeida da Silva</p>
+<p>PROFESSOR: Henrique Valle de Lima</p>
+<p>PROFESSOR: Jeferson Silva Araújo</p>
+<p>PROFESSOR: Fábio Pereira Botelho</p>
+<p>PROFESSOR: Leonardo Rodrigues de Souza</p>
+<p>COORDENADORA: Natasha Sophie Campos</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:43:14]
+PERGUNTA: a natasha da aula?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>De acordo com as minhas informações, a Natasha Sophie Campos é a Coordenadora do seu curso de Inteligência Artificial, e não uma professora que ministra aulas.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-16 10:43:28]
+PERGUNTA: qual a materia mais dificil?
+RESPOSTA: <p>Não consigo determinar qual é a matéria mais difícil, Eduardo. A base de conhecimento não possui informações sobre a dificuldade das disciplinas, pois isso pode variar de aluno para aluno.</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 19:52:06]
+PERGUNTA: quero estudar
+RESPOSTA: <p>Olá, Eduardo! Que ótimo que você quer estudar.</p>
+<p>Você está cursando as disciplinas Fundamentos de computação e infraestrutura, com o Professor Jeferson, e Fundamentos de engenharia de dados, com o Professor Fábio.</p>
+<p>Em qual delas você gostaria de focar, ou há algum outro tópico que você queira revisar?</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 19:52:23]
+PERGUNTA: quais as materias?
+RESPOSTA: <p><p>Olá, Eduardo!</p></p>
+<p><p>As matérias que você está cursando atualmente são:</p></p>
+<p><p>Fundamentos de computação e infraestrutura</p></p>
+<p><p>Fundamentos de engenharia de dados</p></p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 19:52:48]
+PERGUNTA: quais as materias do curso?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>No seu curso de Inteligência Artificial, as disciplinas disponíveis são:</p>
+<p>Cidadania ética e espiritualidade (Prof. Holehon)</p>
+<p>Introdução a engenharia de soluções (Prof. Eder)</p>
+<p>Fundamentos matemáticos para computação (Prof. Henrique)</p>
+<p>Fundamentos de computação e infraestrutura (Prof. Jeferson)</p>
+<p>Fundamentos de engenharia de dados (Prof. Fábio)</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 19:53:06]
+PERGUNTA: quero estudar engenharia de dados
+RESPOSTA: <p><p>Certo, Eduardo! Vamos estudar Fundamentos de engenharia de dados.</p></p>
+<p><p>Aqui estão os conteúdos disponíveis:</p></p>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 1: Introdução à Engenharia de Dados</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> O que é Engenharia de Dados?</div>
+<div class="material-link">🔗 <a href="https://unievangelica.br/videos/engdados_intro.mp4" target="_blank">https://unievangelica.br/videos/engdados_intro.mp4</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Apresentação - Conceitos Fundamentais</div>
+<div class="material-link">🔗 <a href="https://unievangelica.br/slides/engdados_fundamentos.pdf" target="_blank">https://unievangelica.br/slides/engdados_fundamentos.pdf</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Este conteúdo aborda os conceitos iniciais da engenharia de dados, sua importância no cenário atual de dados e as principais responsabilidades de um engenheiro de dados, preparando o terreno para tópicos mais avançados.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 2: Ecossistema de Big Data</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Ferramentas e Tecnologias em Big Data</div>
+<div class="material-link">🔗 <a href="https://unievangelica.br/videos/engdados_bigdata.mp4" target="_blank">https://unievangelica.br/videos/engdados_bigdata.mp4</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Slides - Hadoop e Spark</div>
+<div class="material-link">🔗 <a href="https://unievangelica.br/slides/engdados_bigdata.pdf" target="_blank">https://unievangelica.br/slides/engdados_bigdata.pdf</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Nesta semana, exploramos o vasto ecossistema de Big Data, focando em ferramentas populares como Hadoop e Spark, e como elas são utilizadas para processar e armazenar grandes volumes de dados de forma eficiente.
+</div><div class="separador"></div>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 19:59:44]
+PERGUNTA: quero estudar
+RESPOSTA: <p>Olá, Eduardo Ambrósio Silva!</p>
+<p>Para que eu possa te ajudar da melhor forma, por favor, me diga o que você gostaria de estudar.</p>
+<p>Você gostaria de:</p>
+<p>- Estudar uma disciplina específica? Quais das suas matérias?</p>
+<p>- Revisar algum conteúdo de uma disciplina que já cursou?</p>
+<p>- Preparar-se para alguma avaliação?</p>
+<p>Atualmente, você está cursando as seguintes disciplinas:</p>
+<p>- Fundamentos de computação e infraestrutura</p>
+<p>- Fundamentos de engenharia de dados</p>
+<p>Também posso te ajudar com as disciplinas que você já cursou ou outras disponíveis:</p>
+<p>- Cidadania ética e espiritualidade</p>
+<p>- Introdução a engenharia de soluções</p>
+<p>- Fundamentos matemáticos para computação</p>
+<p>- Leitura e interpretação de texto</p>
+<p>Me diga qual o seu interesse e eu encontrarei os materiais para você!</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 20:00:17]
+PERGUNTA: quais são todas as disciplinas?
+RESPOSTA: <p>Olá, Eduardo!</p>
+<p>Aqui está a lista de todas as disciplinas disponíveis:</p>
+<p>1. Cidadania ética e espiritualidade (Prof. Holehon Santos Campos)</p>
+<p>2. Introdução a engenharia de soluções (Prof. Eder José Almeida da Silva)</p>
+<p>3. Fundamentos matemáticos para computação (Prof. Henrique Valle de Lima)</p>
+<p>4. Fundamentos de computação e infraestrutura (Prof. Jeferson Silva Araújo)</p>
+<p>5. Fundamentos de engenharia de dados (Prof. Fábio Pereira Botelho)</p>
+<p>6. Leitura e interpretação de texto (Prof. Leonardo Rodrigues de Souza)</p>
+<p>Se você quiser explorar o conteúdo de alguma delas, é só me dizer qual!</p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 20:00:47]
+PERGUNTA: quero estudar computação e infraestrutura
+RESPOSTA: <p><p>Certo, Eduardo Ambrósio Silva! Vamos estudar Fundamentos de Computação e Infraestrutura, com o Professor Jeferson Silva Araújo.</p></p>
+<p><p>Aqui está o conteúdo detalhado da disciplina:</p></p>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 1: Introdução à Computação e Sistemas Operacionais</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Introdução à Computação</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s1v1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s1v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Apresentação - Semana 1</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s1s1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s1s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Esta semana aborda os conceitos fundamentais da computação, sua história, componentes básicos de hardware e software, e uma introdução aos principais tipos de sistemas operacionais, como Windows, Linux e macOS, explicando suas funcionalidades e importâncias.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 2: Hardware: Componentes e Funcionamento</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Componentes de Hardware</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s2v1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s2v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Hardware - Semana 2</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s2s1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s2s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Nesta semana, exploramos os principais componentes de hardware de um computador, incluindo processadores (CPUs), memória RAM, dispositivos de armazenamento (HDDs e SSDs), placas-mãe, placas de vídeo e fontes de alimentação. Discutimos suas funções e como eles interagem para o funcionamento do sistema.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 3: Software: Tipos e Funções</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Tipos de Software</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s3v1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s3v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Software - Semana 3</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s3s1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s3s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>A semana 3 foca nos diferentes tipos de software: software de sistema (como sistemas operacionais e drivers), software de aplicação (editores de texto, navegadores, jogos) e software de programação (IDEs, compiladores). Entendemos suas funções e como eles permitem a interação do usuário com o hardware.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 1</div>
+<div class="semana-header">📌 SEMANA 4: Redes de Computadores: Conceitos Básicos</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Fundamentos de Redes</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s4v1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s4v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Redes - Semana 4</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c1s4s1" target="_blank">https://unievangelica.edu.br/ia/fci/c1s4s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Esta semana introduz os conceitos fundamentais de redes de computadores, incluindo o que é uma rede, seus componentes (cabos, roteadores, switches), tipos de redes (LAN, WAN, MAN) e protocolos de comunicação. É o alicerce para entender como os computadores se conectam e trocam informações.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 2</div>
+<div class="semana-header">📌 SEMANA 5: Arquitetura de Redes e Protocolos</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Arquitetura OSI e TCP/IP</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s5v1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s5v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Arquitetura de Redes - Semana 5</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s5s1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s5s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Aprofundamos na arquitetura de redes, especificamente nos modelos OSI e TCP/IP. Estudamos as camadas de cada modelo, suas funções e os principais protocolos associados a cada uma delas, como HTTP, FTP, SMTP, DNS, IP e TCP.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 2</div>
+<div class="semana-header">📌 SEMANA 6: Endereçamento IP e Sub-redes</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Endereçamento IP</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s6v1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s6v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> IP e Sub-redes - Semana 6</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s6s1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s6s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Esta semana aborda o endereçamento IP, explicando as classes de endereços (IPv4 e introdução ao IPv6), máscaras de sub-rede e o conceito de subnetting. Aprendemos a dividir uma rede em sub-redes menores para otimizar o uso de IPs e melhorar a segurança.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 2</div>
+<div class="semana-header">📌 SEMANA 7: Serviços de Rede Essenciais</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Serviços de Rede</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s7v1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s7v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Serviços de Rede Essenciais - Semana 7</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s7s1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s7s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Exploramos os serviços de rede cruciais para o funcionamento de qualquer infraestrutura, como DHCP (Dynamic Host Configuration Protocol) para atribuição automática de IPs e DNS (Domain Name System) para resolução de nomes de domínio em endereços IP.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 2</div>
+<div class="semana-header">📌 SEMANA 8: Fundamentos de Segurança da Informação</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Introdução à Segurança</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s8v1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s8v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Segurança da Informação - Semana 8</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c2s8s1" target="_blank">https://unievangelica.edu.br/ia/fci/c2s8s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>A última semana do ciclo 2 aborda os princípios básicos da segurança da informação, incluindo conceitos como confidencialidade, integridade e disponibilidade (CID). Discutimos ameaças comuns (malware, phishing), vulnerabilidades e medidas de proteção como firewalls e antivírus.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 3</div>
+<div class="semana-header">📌 SEMANA 9: Cloud Computing: Conceitos e Modelos</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Introdução à Nuvem</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s9v1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s9v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Cloud Computing - Semana 9</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s9s1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s9s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Esta semana introduz o conceito de computação em nuvem, seus benefícios e os modelos de serviço (IaaS, PaaS, SaaS) e de implantação (pública, privada, híbrida). É uma visão geral de como a nuvem transformou a infraestrutura de TI.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 3</div>
+<div class="semana-header">📌 SEMANA 10: Virtualização e Contêineres</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Virtualização</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s10v1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s10v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Virtualização e Contêineres - Semana 10</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s10s1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s10s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Exploramos as tecnologias de virtualização, que permitem executar múltiplos sistemas operacionais em um único hardware físico, e contêineres, como Docker, que oferecem um ambiente isolado e leve para aplicações. Ambos são fundamentais na infraestrutura moderna.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 3</div>
+<div class="semana-header">📌 SEMANA 11: Infraestrutura como Código (IaC)</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> IaC e Automação</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s11v1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s11v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Infraestrutura como Código - Semana 11</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s11s1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s11s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>Esta semana aborda a Infraestrutura como Código (IaC), uma abordagem que permite gerenciar e provisionar infraestrutura de TI usando arquivos de configuração e código, automatizando tarefas e garantindo consistência.
+</div><div class="separador"></div>
+<div class="ciclo-header">📚 CICLO 3</div>
+<div class="semana-header">📌 SEMANA 12: Monitoramento e Manutenção de Infraestrutura</div>
+<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> Monitoramento de Sistemas</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s12v1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s12v1</a></div>
+<div class="material-item"><span class="material-tipo">📄 Slide:</span> Monitoramento e Manutenção - Semana 12</div>
+<div class="material-link">🔗 <a href="https://unievangelica.edu.br/ia/fci/c3s12s1" target="_blank">https://unievangelica.edu.br/ia/fci/c3s12s1</a></div>
+<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>A última semana da disciplina foca na importância do monitoramento contínuo de sistemas e redes, bem como nas práticas de manutenção preventiva e corretiva para garantir a estabilidade, performance e segurança da infraestrutura de TI.
+</div><div class="separador"></div>
+<p><p>Espero que este material ajude muito nos seus estudos, Eduardo!</p></p>
+<p><p>Se tiver alguma dúvida ou quiser focar em alguma semana específica, é só me dizer.</p></p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 20:02:07]
+PERGUNTA: quais as salas do curso?
+RESPOSTA: <p><p>Olá, Eduardo!</p></p>
+<p><p>Como UniHelp, assistente acadêmica da UniEVANGÉLICA, eu não tenho acesso direto à informação sobre as salas específicas de cada curso.</p></p>
+<p><p>Minha base de dados contém informações sobre horários de disciplinas, professores, grupos de alunos, calendário acadêmico e conteúdos das matérias, mas não inclui os números das salas de aula.</p></p>
+<p><p>Para obter essa informação, você pode consultar o portal do aluno da UniEVANGÉLICA ou a coordenação do seu curso de Inteligência Artificial.</p></p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 20:02:29]
+PERGUNTA: qual a aula de hoje?
+RESPOSTA: <p><p>Olá, Eduardo Ambrósio Silva!</p></p>
+<p><p>Para que eu possa te informar qual a aula de hoje, preciso saber a data específica ou se você gostaria de consultar o horário completo das suas disciplinas.</p></p>
+<p><p>Minha base de dados possui os "Horários completos das disciplinas" e o "Calendário acadêmico 2025.2 completo", mas preciso de mais informações para te dar a aula exata do dia.</p></p>
+<p><p>Por favor, me diga:</p></p>
+<p><p>- Qual é a data que você gostaria de saber a aula?</p></p>
+<p><p>Ou, se preferir, posso listar o horário de uma disciplina específica ou o seu horário completo.</p></p>
+[FIM_CONVERSA]
+
+[RA:445|DATA:2025-11-26 20:03:14]
+PERGUNTA: hoje é dia 26/11/2025 quarta feira
+RESPOSTA: <p><p>Olá, Eduardo Ambrósio Silva!</p></p>
+<p><p>Você me informou que hoje é 26/11/2025, quarta-feira.</p></p>
+<p><p>Minha base de conhecimento inclui os "Horários completos das disciplinas", mas eu não tenho os dados detalhados para consultar qual aula específica você teria neste dia e horário.</p></p>
+<p><p>Para te ajudar, você poderia me dizer qual disciplina você gostaria de verificar o horário, ou se você gostaria de ver o horário completo de suas disciplinas cursadas neste semestre?</p></p>
+[FIM_CONVERSA]
+

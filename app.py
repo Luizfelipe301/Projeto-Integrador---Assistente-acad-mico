@@ -2,8 +2,7 @@ import os
 import hashlib
 from datetime import datetime
 import google.generativeai as genai
-from flask import Flask, render_template, request, session, redirect, url_for, jsonify, Response
-import json
+from flask import Flask, render_template, request, session, redirect, url_for, jsonify
 
 # ============================================================================
 # CONFIGURAÇÕES INICIAIS DO SERVIDOR FLASK
@@ -96,13 +95,14 @@ def carregar_historico_aluno(ra, limite=20):
 # FUNÇÕES AUXILIARES - GERENCIAMENTO DE DADOS
 # ============================================================================
 
-def carregar_contexto():
+def carregar_contexto_completo():
+    """Carrega o contexto completo do banco de dados"""
     try:
         with open(NOME_ARQUIVO_CONTEXTO, 'r', encoding='utf-8') as f:
             return f.read()
     except FileNotFoundError:
         print(f"AVISO: Arquivo '{NOME_ARQUIVO_CONTEXTO}' não encontrado.")
-        return "Nenhum contexto específico fornecido."
+        return ""
 
 
 def carregar_dados_aluno(ra):
@@ -235,11 +235,69 @@ def validar_login(ra, senha):
 
 
 # ============================================================================
+# FUNÇÕES AUXILIARES - BUSCA INTELIGENTE DE CONTEÚDO
+# ============================================================================
+
+def buscar_conteudo_materia(materia_keyword):
+    """Busca conteúdo COMPLETO de uma matéria no banco de dados"""
+    try:
+        with open(NOME_ARQUIVO_CONTEXTO, 'r', encoding='utf-8') as f:
+            conteudo = f.read()
+
+        # Mapeia palavras-chave para marcadores exatos no arquivo
+        mapeamento = {
+            'cidadania': '#COMPONENTE: Cidadania ética e espiritualidade',
+            'ética': '#COMPONENTE: Cidadania ética e espiritualidade',
+            'espiritualidade': '#COMPONENTE: Cidadania ética e espiritualidade',
+            'engenharia': '#INTRODUÇÃO A ENGENHARIA DE SOLUÇÕES',
+            'soluções': '#INTRODUÇÃO A ENGENHARIA DE SOLUÇÕES',
+            'matemática': '#FUNDAMENTOS MATEMÁTICOS PARA COMPUTAÇÃO',
+            'matemáticos': '#FUNDAMENTOS MATEMÁTICOS PARA COMPUTAÇÃO',
+            'computação': '#FUNDAMENTOS DE COMPUTAÇÃO E INFRAESTRUTURA',
+            'infraestrutura': '#FUNDAMENTOS DE COMPUTAÇÃO E INFRAESTRUTURA',
+            'dados': '#FUNDAMENTOS DE ENGENHARIA DE DADOS',
+        }
+
+        # Busca o marcador correto
+        marcador = None
+        for palavra, marca in mapeamento.items():
+            if palavra in materia_keyword.lower():
+                marcador = marca
+                break
+
+        if not marcador:
+            return ""
+
+        # Localiza a seção da matéria
+        inicio = conteudo.find(marcador)
+        if inicio == -1:
+            return ""
+
+        # Busca o fim da seção (próxima linha com separador ou fim do arquivo)
+        # Procura por "----------------------------------------------------------------"
+        fim = conteudo.find("\n----------------------------------------------------------------",
+                            inicio + len(marcador))
+
+        if fim == -1:
+            # Se não encontrou separador, pega até o final do arquivo
+            secao_materia = conteudo[inicio:]
+        else:
+            secao_materia = conteudo[inicio:fim]
+
+        print(f"✅ Conteúdo encontrado: {len(secao_materia)} caracteres para {marcador}")
+        return secao_materia
+
+    except Exception as e:
+        print(f"❌ Erro ao buscar conteúdo: {e}")
+        return ""
+
+
+# ============================================================================
 # FUNÇÕES AUXILIARES - INTELIGÊNCIA ARTIFICIAL
 # ============================================================================
 
 def construir_prompt_sistema(ra_usuario):
-    contexto_geral = carregar_contexto()
+    """Versão com contexto básico - conteúdo específico é injetado sob demanda"""
     dados_aluno = carregar_dados_aluno(ra_usuario)
     usuario = buscar_usuario(ra_usuario)
     nome_usuario = usuario['nome'] if usuario else "Aluno"
@@ -247,41 +305,56 @@ def construir_prompt_sistema(ra_usuario):
 
     prompt = f"""Você é UniHelp, assistente acadêmica PERSONALIZADA da UniEVANGÉLICA.
 
-INFORMAÇÕES DO USUÁRIO LOGADO:
+INFORMAÇÕES DO USUÁRIO:
 Nome: {nome_usuario}
 RA: {ra_usuario}
 Curso: {curso_usuario}
 
-BASE DE CONHECIMENTO GERAL:
-{contexto_geral}
-
 DADOS ESPECÍFICOS DESTE ALUNO:
-{dados_aluno if dados_aluno else "Nenhum dado específico cadastrado ainda."}
+{dados_aluno if dados_aluno else "Nenhum dado específico cadastrado."}
 
-REGRAS IMPORTANTES:
-1. Use APENAS informações da base de conhecimento e dos dados específicos deste aluno
-2. Quando o aluno perguntar sobre NOTAS, HISTÓRICO ou GRUPO, use APENAS os dados da seção "DADOS ESPECÍFICOS DESTE ALUNO"
-3. NÃO forneça dados de outros alunos
-4. NÃO use asteriscos, markdown ou negrito
-5. Organize as respostas com estrutura clara
-6. Seja pessoal e se refira ao aluno pelo nome quando apropriado
+VOCÊ TEM ACESSO A:
+- Horários completos das disciplinas
+- Lista de todos os professores e coordenação
+- Grupos de alunos (Grupo 1, 2, 3, 4)
+- Calendário acadêmico 2025.2 completo
+- Conteúdos detalhados de TODAS as matérias (por ciclo e semana)
+- Todos os materiais (vídeos, slides, PDFs) com links
+- Conteúdo extra explicativo de cada semana
 
-FORMATO PARA LISTAR CONTEÚDOS:
+DISCIPLINAS DISPONÍVEIS:
+1. Cidadania ética e espiritualidade (Prof. Holehon Santos Campos)
+2. Introdução a engenharia de soluções (Prof. Eder José Almeida da Silva)
+3. Fundamentos matemáticos para computação (Prof. Henrique Valle de Lima)
+4. Fundamentos de computação e infraestrutura (Prof. Jeferson Silva Araújo)
+5. Fundamentos de engenharia de dados (Prof. Fábio Pereira Botelho)
+6. Leitura e interpretação de texto (Prof. Leonardo Rodrigues de Souza)
+
+FORMATO PARA LISTAR CONTEÚDOS (use exatamente assim):
 
 [CICLO_X]
-[SEMANA_Y] Título
+[SEMANA_Y] Título da Semana
 
 [MAT_VIDEO] Nome do vídeo
-[LINK] url
+[LINK] url_completa
 
-[MAT_SLIDE] Nome do slide  
-[LINK] url
+[MAT_SLIDE] Nome do slide
+[LINK] url_completa
+
+[CONTEUDO_EXTRA] Aqui vai o resumo/explicação do conteúdo da semana
 
 [SEPARADOR]
 
-IMPORTANTE: Seja concisa e objetiva
+REGRAS IMPORTANTES:
+1. Use APENAS dados da base de conhecimento e dados específicos deste aluno
+2. Para NOTAS/HISTÓRICO/GRUPO, use APENAS "DADOS ESPECÍFICOS DESTE ALUNO"
+3. NÃO forneça dados de outros alunos
+4. NÃO use markdown/negrito/asteriscos
+5. Quando pedir conteúdo de matéria, mostre TUDO: todos os ciclos, todas as semanas
+6. SEMPRE inclua os links dos materiais E o conteúdo extra quando disponível
+7. Se referir ao aluno pelo nome quando apropriado
+8. Seja organizada e estruturada nas respostas
 """
-
     return prompt
 
 
@@ -296,8 +369,16 @@ def formatar_resposta(texto):
                    r'<div class="material-item"><span class="material-tipo">🎥 Vídeo:</span> \1</div>', texto)
     texto = re.sub(r'\[MAT_SLIDE\]\s*([^\n]+)',
                    r'<div class="material-item"><span class="material-tipo">📄 Slide:</span> \1</div>', texto)
+    texto = re.sub(r'\[MAT_PDF\]\s*([^\n]+)',
+                   r'<div class="material-item"><span class="material-tipo">📕 PDF:</span> \1</div>', texto)
     texto = re.sub(r'\[LINK\]\s*(https?://[^\s<]+)',
                    r'<div class="material-link">🔗 <a href="\1" target="_blank">\1</a></div>', texto)
+
+    # Formatar conteúdo extra
+    texto = re.sub(r'\[CONTEUDO_EXTRA\]\s*([^\[]+)',
+                   r'<div class="conteudo-extra"><div class="conteudo-extra-titulo">📖 Resumo do Conteúdo:</div>\1</div>',
+                   texto)
+
     texto = re.sub(r'\[SEPARADOR\]', r'<div class="separador"></div>', texto)
 
     linhas = texto.split('\n')
@@ -441,7 +522,7 @@ def chat():
 
 @app.route('/enviar_mensagem', methods=['POST'])
 def enviar_mensagem():
-    """Rota que processa mensagens com efeito de streaming"""
+    """Rota que processa mensagens com injeção inteligente de contexto COMPLETO"""
     if 'usuario_logado' not in session:
         return jsonify({'erro': 'Não autorizado'}), 401
 
@@ -456,29 +537,54 @@ def enviar_mensagem():
         prompt_sistema = construir_prompt_sistema(ra_usuario)
         session['historico'] = [{"role": "system", "content": prompt_sistema}]
 
-    # Adiciona pergunta ao histórico
-    session['historico'].append({"role": "user", "content": pergunta})
+    # Detecta se está pedindo conteúdo de matéria específica
+    contexto_extra = ""
+    palavras_chave = ['conteúdo', 'matéria', 'material', 'semana', 'ciclo', 'aula', 'professor', 'mostre', 'quero ver']
 
-    # Obtém resposta COMPLETA (sem streaming no backend por enquanto)
+    pergunta_lower = pergunta.lower()
+
+    if any(palavra in pergunta_lower for palavra in palavras_chave):
+        # Lista de palavras-chave para cada matéria
+        materias_keywords = {
+            'cidadania': ['cidadania', 'ética', 'espiritualidade', 'holehon'],
+            'engenharia': ['engenharia', 'soluções', 'eder'],
+            'matemática': ['matemática', 'matemáticos', 'henrique'],
+            'computação': ['computação', 'infraestrutura', 'jeferson', 'jefferson'],
+            'dados': ['dados', 'engenharia de dados', 'fábio', 'fabio'],
+        }
+
+        # Verifica qual matéria foi mencionada
+        for materia_key, keywords in materias_keywords.items():
+            if any(keyword in pergunta_lower for keyword in keywords):
+                print(f"🔍 Buscando conteúdo COMPLETO de: {materia_key}")
+                conteudo_encontrado = buscar_conteudo_materia(materia_key)
+                if conteudo_encontrado:
+                    contexto_extra = f"\n\nCONTEXTO COMPLETO DA MATÉRIA SOLICITADA:\n{conteudo_encontrado}\n\nIMPORTANTE: Mostre TODO o conteúdo disponível desta matéria de forma organizada."
+                    print(f"✅ Contexto injetado: {len(contexto_extra)} caracteres")
+                break
+
+    # Adiciona pergunta + contexto extra se houver
+    pergunta_enriquecida = pergunta + contexto_extra
+    session['historico'].append({"role": "user", "content": pergunta_enriquecida})
+
+    # Obtém resposta
     resposta_texto = obter_resposta_gemini(session['historico'])
-
-    # Formata a resposta
     resposta_formatada = formatar_resposta(resposta_texto)
 
-    # Adiciona ao histórico
+    # Adiciona ao histórico (sem o contexto extra para não poluir)
+    session['historico'][-1]['content'] = pergunta
     session['historico'].append({"role": "assistant", "content": resposta_formatada})
 
-    # Salva a conversa
+    # Salva conversa
     salvar_conversa(ra_usuario, pergunta, resposta_formatada)
 
     # Limita histórico
-    if len(session['historico']) > 9:
+    if len(session['historico']) > 11:
         prompt_sistema = construir_prompt_sistema(ra_usuario)
-        session['historico'] = [{"role": "system", "content": prompt_sistema}] + session['historico'][-8:]
+        session['historico'] = [{"role": "system", "content": prompt_sistema}] + session['historico'][-10:]
 
     session.modified = True
 
-    # Retorna a resposta completa para o JavaScript simular o streaming
     return jsonify({
         'resposta': resposta_formatada,
         'sucesso': True
@@ -523,16 +629,13 @@ def logout():
 
 if __name__ == '__main__':
     print("=" * 70)
-    print("🎓 SISTEMA UNIHELP - ASSISTENTE PERSONALIZADA")
+    print("🎓 SISTEMA UNIHELP - ASSISTENTE PERSONALIZADA (SEM LIMITES)")
     print("=" * 70)
     print(f"✅ Modelo IA: {modelo_gemini.model_name}")
     print(f"✅ Base de conhecimento: {NOME_ARQUIVO_CONTEXTO}")
     print(f"✅ Banco de usuários: {NOME_ARQUIVO_USUARIOS}")
     print(f"✅ Dados personalizados: {NOME_ARQUIVO_DADOS_ALUNOS}")
     print(f"✅ Histórico de conversas: {NOME_ARQUIVO_HISTORICO}")
-
-    contexto = carregar_contexto()
-    print(f"✅ Contexto carregado: {len(contexto)} caracteres")
 
     if os.path.exists(NOME_ARQUIVO_USUARIOS):
         with open(NOME_ARQUIVO_USUARIOS, 'r', encoding='utf-8') as f:
@@ -544,7 +647,7 @@ if __name__ == '__main__':
     print("\n🌐 Servidor iniciado em: http://localhost:5000")
     print("   • /login     → Tela de login")
     print("   • /cadastro  → Tela de cadastro")
-    print("   • /chat      → Chat com efeito de digitação")
+    print("   • /chat      → Chat com conteúdo completo")
     print("   • /historico → Ver histórico de conversas")
     print("=" * 70)
 

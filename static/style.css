@@ -221,6 +221,28 @@ body {
     text-decoration: underline;
 }
 
+.conteudo-extra {
+    background: #f8f9fa;
+    border-left: 3px solid #6c757d;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 6px;
+    font-size: 0.92em;
+    line-height: 1.7;
+}
+
+.conteudo-extra-titulo {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 8px;
+    font-size: 0.95em;
+}
+
+.conteudo-extra p {
+    margin: 8px 0;
+    color: #212529;
+}
+
 .separador {
     height: 1px;
     background: linear-gradient(to right, transparent, #c5c5c5, transparent);
